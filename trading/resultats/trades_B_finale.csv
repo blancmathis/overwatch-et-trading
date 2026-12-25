@@ -1,0 +1,34 @@
+variante,periode,paire,date_entree,date_sortie,prix_entree,prix_sortie,quantite,mise_usdt,gain_net_usdt,gain_net_pct,duree_jours,raison_entree,raison_sortie
+B + régime,finale,ETH/USDT,2023-01-13,2023-06-13,1415.91,1742.57,0.6991,989.86,220.64,22.21,151,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,BTC/USDT,2023-01-14,2023-03-04,19930.01,22354.34,0.04967,989.92,113.07,11.38,49,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,BTC/USDT,2023-03-14,2023-05-02,24112.27,28068.26,0.04337,1045.75,163.65,15.59,49,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,BTC/USDT,2023-05-03,2023-05-14,28669.85,26775.27,0.0393,1126.73,-82.08,-7.26,11,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,BTC/USDT,2023-06-21,2023-08-18,28308.0,26623.41,0.04223,1195.45,-79.26,-6.61,58,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,Tendance : cours sous la moyenne 200 j
+B + régime,finale,ETH/USDT,2023-06-22,2023-08-17,1889.1,1807.81,0.6328,1195.42,-59.63,-4.97,56,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,BTC/USDT,2023-10-17,2024-01-24,28500.77,39897.59,0.03953,1126.64,441.05,39.01,99,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,ETH/USDT,2023-10-25,2023-10-28,1784.98,1779.41,0.6312,1126.68,-11.39,-1.01,3,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,Tendance : cours sous la moyenne 200 j
+B + régime,finale,ETH/USDT,2023-10-30,2024-01-27,1795.14,2267.67,0.6215,1115.68,284.84,25.44,89,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,BTC/USDT,2024-02-13,2024-04-18,49917.28,61277.38,0.02965,1480.05,325.29,21.9,65,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,ETH/USDT,2024-02-14,2024-04-03,2639.99,3278.96,0.5607,1480.24,346.65,23.34,49,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,ETH/USDT,2024-04-09,2024-04-12,3694.61,3502.52,0.4471,1651.86,-97.15,-5.86,3,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,BTC/USDT,2024-05-19,2024-06-22,66915.2,64143.56,0.02637,1764.55,-85.18,-4.81,34,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,ETH/USDT,2024-05-22,2024-06-24,3789.59,3420.91,0.4657,1764.81,-183.45,-10.36,33,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,BTC/USDT,2024-07-16,2024-08-03,64724.06,61498.34,0.02521,1631.69,-92.46,-5.65,18,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,ETH/USDT,2024-07-16,2024-07-17,3483.2,3444.14,0.4685,1631.88,-29.66,-1.81,1,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,ETH/USDT,2024-07-20,2024-07-25,3503.53,3335.82,0.4575,1602.86,-87.68,-5.45,5,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,BTC/USDT,2024-08-24,2024-08-27,64037.24,62834.0,0.02386,1527.93,-39.3,-2.56,3,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,Tendance : cours sous la moyenne 200 j
+B + régime,finale,BTC/USDT,2024-09-27,2024-10-01,65173.99,63327.6,0.02314,1508.13,-53.13,-3.51,4,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,Tendance : cours sous la moyenne 200 j
+B + régime,finale,BTC/USDT,2024-10-21,2024-12-28,69032.0,94299.03,0.02147,1482.12,530.21,35.65,68,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,ETH/USDT,2024-11-10,2024-12-22,3126.2,3338.92,0.4741,1482.13,90.12,6.06,42,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,ETH/USDT,2024-12-25,2024-12-27,3493.17,3335.04,0.4371,1526.86,-79.56,-5.19,2,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,BTC/USDT,2025-01-03,2025-02-06,96984.79,96612.44,0.01804,1749.61,-18.94,-1.08,34,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,ETH/USDT,2025-01-04,2025-01-08,3609.0,3381.31,0.4849,1750.0,-122.27,-6.96,4,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,BTC/USDT,2025-04-26,2025-08-20,94638.68,112872.95,0.01775,1679.84,310.77,18.44,116,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,ETH/USDT,2025-06-10,2025-06-13,2680.13,2642.66,0.6269,1680.17,-35.17,-2.09,3,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,Tendance : cours sous la moyenne 200 j
+B + régime,finale,ETH/USDT,2025-07-14,2025-09-26,2972.03,3874.35,0.5537,1645.61,486.35,29.45,74,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,BTC/USDT,2025-10-03,2025-10-11,120529.35,112774.49,0.01706,2056.23,-146.23,-7.09,8,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,ETH/USDT,2025-10-03,2025-10-10,4484.35,3587.49,0.4587,2056.97,-424.35,-20.56,7,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,Stop de sécurité -20 %
+B + régime,finale,BTC/USDT,2025-10-13,2025-10-15,114958.81,113028.13,0.01543,1773.81,-42.1,-2.37,2,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,BTC/USDT,2025-10-27,2025-10-28,114559.41,114107.65,0.01531,1753.9,-19.17,-1.09,1,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,BTC/USDT,2026-08-21,2026-11-01,73027.02,77582.02,0.02388,1743.89,96.19,5.5,72,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier
+B + régime,finale,ETH/USDT,2026-08-21,2026-10-09,2326.83,2474.88,0.7497,1744.42,98.39,5.62,49,Tendance : cours au-dessus de la moyenne 200 j + régime haussier,régime baissier

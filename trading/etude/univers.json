@@ -1,0 +1,281 @@
+{
+ "regle": "PROTOCOLE.md, partie 2 : volume en USDT de décembre, sans regarder les gains",
+ "choisi_le": "2026-12-25",
+ "fin_donnees": "2026-11",
+ "candidates_par_annee": {
+  "2018": 6,
+  "2019": 19,
+  "2020": 82,
+  "2021": 179,
+  "2022": 300,
+  "2023": 320,
+  "2024": 357,
+  "2025": 383,
+  "2026": 425
+ },
+ "k": 9,
+ "paires": {
+  "1000SATSUSDT": {
+   "entree": "2024-01-01",
+   "imposee": false
+  },
+  "ADAUSDT": {
+   "entree": "2019-01-01",
+   "imposee": false
+  },
+  "ASTERUSDT": {
+   "entree": "2026-01-01",
+   "imposee": false
+  },
+  "AVAXUSDT": {
+   "entree": "2024-01-01",
+   "imposee": false
+  },
+  "BCCUSDT": {
+   "entree": "2018-01-01",
+   "imposee": false
+  },
+  "BCHABCUSDT": {
+   "entree": "2019-01-01",
+   "imposee": false
+  },
+  "BCHSVUSDT": {
+   "entree": "2019-01-01",
+   "imposee": false
+  },
+  "BCHUSDT": {
+   "entree": "2020-01-01",
+   "imposee": false
+  },
+  "BNBUSDT": {
+   "entree": "2018-01-01",
+   "imposee": false
+  },
+  "BTCUSDT": {
+   "entree": "2018-01-01",
+   "imposee": false
+  },
+  "DOGEUSDT": {
+   "entree": "2023-01-01",
+   "imposee": false
+  },
+  "EOSUSDT": {
+   "entree": "2019-01-01",
+   "imposee": false
+  },
+  "ETHUSDT": {
+   "entree": "2018-01-01",
+   "imposee": false
+  },
+  "FTTUSDT": {
+   "entree": "2020-01-01",
+   "imposee": true
+  },
+  "GALAUSDT": {
+   "entree": "2022-01-01",
+   "imposee": false
+  },
+  "GRTUSDT": {
+   "entree": "2021-01-01",
+   "imposee": false
+  },
+  "HOOKUSDT": {
+   "entree": "2023-01-01",
+   "imposee": false
+  },
+  "LINKUSDT": {
+   "entree": "2021-01-01",
+   "imposee": false
+  },
+  "LTCUSDT": {
+   "entree": "2018-01-01",
+   "imposee": false
+  },
+  "LUNAUSDT": {
+   "entree": "2022-01-01",
+   "imposee": false
+  },
+  "MATICUSDT": {
+   "entree": "2020-01-01",
+   "imposee": false
+  },
+  "NEOUSDT": {
+   "entree": "2018-01-01",
+   "imposee": false
+  },
+  "ORDIUSDT": {
+   "entree": "2024-01-01",
+   "imposee": false
+  },
+  "PEPEUSDT": {
+   "entree": "2025-01-01",
+   "imposee": false
+  },
+  "SANDUSDT": {
+   "entree": "2022-01-01",
+   "imposee": false
+  },
+  "SHIBUSDT": {
+   "entree": "2022-01-01",
+   "imposee": false
+  },
+  "SOLUSDT": {
+   "entree": "2022-01-01",
+   "imposee": false
+  },
+  "SUIUSDT": {
+   "entree": "2025-01-01",
+   "imposee": false
+  },
+  "TRXUSDT": {
+   "entree": "2019-01-01",
+   "imposee": false
+  },
+  "XRPUSDT": {
+   "entree": "2019-01-01",
+   "imposee": false
+  },
+  "ZECUSDT": {
+   "entree": "2026-01-01",
+   "imposee": false
+  }
+ },
+ "classements": {
+  "2018": [
+   "BTCUSDT",
+   "ETHUSDT",
+   "BCCUSDT",
+   "NEOUSDT",
+   "BNBUSDT",
+   "LTCUSDT"
+  ],
+  "2019": [
+   "BTCUSDT",
+   "ETHUSDT",
+   "XRPUSDT",
+   "BCHABCUSDT",
+   "EOSUSDT",
+   "BCHSVUSDT",
+   "TRXUSDT",
+   "BNBUSDT",
+   "ADAUSDT",
+   "XLMUSDT",
+   "LTCUSDT",
+   "NEOUSDT",
+   "ETCUSDT",
+   "ONTUSDT"
+  ],
+  "2020": [
+   "BTCUSDT",
+   "ETHUSDT",
+   "MATICUSDT",
+   "BNBUSDT",
+   "TRXUSDT",
+   "XRPUSDT",
+   "EOSUSDT",
+   "LTCUSDT",
+   "BCHUSDT",
+   "VETUSDT",
+   "LINKUSDT",
+   "ATOMUSDT",
+   "BTTUSDT",
+   "TROYUSDT"
+  ],
+  "2021": [
+   "BTCUSDT",
+   "ETHUSDT",
+   "XRPUSDT",
+   "LTCUSDT",
+   "GRTUSDT",
+   "BCHUSDT",
+   "LINKUSDT",
+   "BNBUSDT",
+   "ADAUSDT",
+   "XLMUSDT",
+   "DOTUSDT",
+   "YFIUSDT",
+   "EOSUSDT",
+   "ZILUSDT"
+  ],
+  "2022": [
+   "BTCUSDT",
+   "ETHUSDT",
+   "BNBUSDT",
+   "LUNAUSDT",
+   "MATICUSDT",
+   "SANDUSDT",
+   "SHIBUSDT",
+   "SOLUSDT",
+   "GALAUSDT",
+   "AVAXUSDT",
+   "XRPUSDT",
+   "DOTUSDT",
+   "ADAUSDT",
+   "DOGEUSDT"
+  ],
+  "2023": [
+   "BTCUSDT",
+   "ETHUSDT",
+   "DOGEUSDT",
+   "XRPUSDT",
+   "BNBUSDT",
+   "LTCUSDT",
+   "MATICUSDT",
+   "SOLUSDT",
+   "HOOKUSDT",
+   "LINKUSDT",
+   "ADAUSDT",
+   "TWTUSDT",
+   "SHIBUSDT",
+   "APEUSDT"
+  ],
+  "2024": [
+   "BTCUSDT",
+   "ETHUSDT",
+   "SOLUSDT",
+   "ORDIUSDT",
+   "BNBUSDT",
+   "AVAXUSDT",
+   "XRPUSDT",
+   "DOGEUSDT",
+   "1000SATSUSDT",
+   "ADAUSDT",
+   "OPUSDT",
+   "MATICUSDT",
+   "ARBUSDT",
+   "JTOUSDT"
+  ],
+  "2025": [
+   "BTCUSDT",
+   "ETHUSDT",
+   "XRPUSDT",
+   "DOGEUSDT",
+   "SOLUSDT",
+   "PEPEUSDT",
+   "BNBUSDT",
+   "SUIUSDT",
+   "TRXUSDT",
+   "ADAUSDT",
+   "HBARUSDT",
+   "LINKUSDT",
+   "SHIBUSDT",
+   "PNUTUSDT"
+  ],
+  "2026": [
+   "BTCUSDT",
+   "ETHUSDT",
+   "SOLUSDT",
+   "ZECUSDT",
+   "XRPUSDT",
+   "BNBUSDT",
+   "DOGEUSDT",
+   "SUIUSDT",
+   "ASTERUSDT",
+   "TRXUSDT",
+   "ADAUSDT",
+   "ATUSDT",
+   "LINKUSDT",
+   "AVAXUSDT"
+  ]
+ }
+}

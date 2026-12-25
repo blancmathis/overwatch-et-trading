@@ -1,0 +1,101 @@
+{
+  "id": "kiriko",
+  "empreinte": "b26a750df7bd",
+  "essentiel": {
+    "plan": "Soigne à l’abri, vise les têtes entre deux soins et garde le suzu pour le pire.",
+    "force": "Le suzu retire la plupart des effets négatifs et rend invulnérable pendant 0,5 s.",
+    "erreur": "Se téléporter vers un allié qui est déjà encerclé."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "Les soins se guident seuls, mais le suzu et les kunais se jouent au bon moment."
+  },
+  "jeu": {
+    "placement": "Reste derrière un allié proche. Garde un autre allié à moins de 30 m : tu pourras te téléporter vers lui pour fuir.",
+    "cibles": "Tes kunais visent les têtes des cibles fragiles et immobiles. Soigne d’abord celui qui passe sous la moitié.",
+    "ultime": "Lance la Ruée de kitsune dans l’axe d’attaque, au début de l’assaut. Pendant 8 s, ton équipe court et tire plus vite, et ses capacités se rechargent deux fois plus vite."
+  },
+  "enchainements": [
+    {
+      "nom": "Soigner et viser",
+      "etapes": [
+        "O-fuda de guérison",
+        "Kunai",
+        "Kunai"
+      ],
+      "but": "Les talismans volent seuls pendant que tu lances tes kunais."
+    },
+    {
+      "nom": "Sauvetage lointain",
+      "etapes": [
+        "Pas véloce",
+        "Suzu de protection",
+        "O-fuda de guérison"
+      ],
+      "but": "Tu arrives, tu purges et protèges, puis tu soignes."
+    },
+    {
+      "nom": "Assaut du renard",
+      "etapes": [
+        "Ruée de kitsune",
+        "Kunai",
+        "Kunai"
+      ],
+      "but": "Ta cadence augmente : les kunais partent plus vite."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Lance une volée complète puis change d’arme pendant le trajet. Les talismans trouvent leur allié tout seuls.",
+      "erreur": "Lancer la volée vers un allié à plus de 35 m : les talismans ne le suivent plus."
+    },
+    {
+      "usage": "Vise la tête d’une cible occupée par un de tes alliés. Deux kunais au corps font 120 dégâts.",
+      "erreur": "Rester en duel ouvert avec 225 PV."
+    },
+    {
+      "usage": "Pars avant d’être touchée. Tu es invulnérable un court instant à l’arrivée.",
+      "erreur": "L’utiliser pour rejoindre le front plus vite."
+    },
+    {
+      "usage": "Lance-le aux pieds des alliés gelés, privés de soins ou sur le point de prendre un gros coup. Il rend aussi 80 PV.",
+      "erreur": "Le jeter pour soigner deux blessures légères."
+    },
+    {
+      "usage": "Ouvre-la dans un couloir où ton équipe avance. Reste dedans, l’effet s’arrête 1 s après la sortie.",
+      "erreur": "La lancer derrière un groupe qui recule."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tes alliés tombent souvent sous la moitié de leurs PV.",
+      "Utile si tu lances souvent des kunais entre deux soins : chaque kunai réussi envoie deux o-fuda."
+    ],
+    "major": [
+      "Utile si tu te téléportes pour attaquer : tu tires alors 40 % plus vite.",
+      "Utile si ton équipe doit sortir vite d’un danger : le suzu lui donne 25 % de vitesse pendant 4 s."
+    ]
+  },
+  "contre": [
+    "Force le suzu avec une petite menace, puis utilise ton gros contrôle dans les 14 s.",
+    "Tue d’abord l’allié isolé vers qui elle peut partir.",
+    "Bouge sans cesse : un kunai fait 60 dégâts au corps, et bien plus à la tête."
+  ],
+  "duels": {
+    "baptiste": "Arrive par un allié proche et vise la tête. Repars s’il jette le champ.",
+    "genji": "Arrête les kunais pendant sa riposte. Pars seulement après sa Frappe du vent.",
+    "mauga": "Éteins le feu sur tes alliés avec le suzu : ses mitrailleuses perdent leurs critiques. Vise sa tête, il est grand.",
+    "vendetta": "Ne te téléporte pas à portée de son Entaille fulgurante, 15 m. Choisis un allié plus loin.",
+    "venture": "Quand Venture passe sous terre, téléporte-toi tout de suite. Attendre l’émersion, c’est trop tard.",
+    "widowmaker": "Suis avec Pas véloce l’allié qui va la chercher. De près, tes kunais valent mieux que son arme automatique.",
+    "winston": "Sa bulle arrête tes talismans quand ton allié est de l’autre côté. Rejoins-le avec Pas véloce, qui traverse l’écran.",
+    "zenyatta": "Retire la discorde avec le suzu : il ne peut pas la remettre sur le même allié pendant 6 s. Attaque-le ensuite, il n’a rien pour fuir tes kunais."
+  },
+  "etiquettes": [
+    "purge",
+    "soin-cible",
+    "vitesse-equipe",
+    "immortalite",
+    "grande-mobilite"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "cassidy",
+  "empreinte": "b32abf5c0d6e",
+  "essentiel": {
+    "plan": "Protège tes soutiens et punis à courte ou moyenne distance ceux qui viennent les chercher.",
+    "force": "La grenade flash ralentit et bloque les capacités de déplacement pendant 1,2 s.",
+    "erreur": "Tirer de très loin : tes balles passent de 70 à 21 dégâts."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "Le kit est court, mais chaque balle ratée compte, car tu n’en as que six."
+  },
+  "jeu": {
+    "placement": "Place-toi à côté de tes soutiens ou au coin d’un passage. Avance quand l’ennemi a déjà utilisé ses fuites.",
+    "cibles": "Vise les plongeurs, puis les héros en vol. Laisse les snipers lointains à un autre.",
+    "ultime": "Implacable vide une zone plus qu’il ne tue : l’ennemi doit se cacher. Lance-le d’un angle inattendu ou quand ton équipe retient déjà les cibles."
+  },
+  "enchainements": [
+    {
+      "nom": "Bloquer et abattre",
+      "etapes": [
+        "Grenade flash",
+        "Pacificateur",
+        "Pacificateur"
+      ],
+      "but": "La cible ralentie ne peut plus utiliser ses déplacements, tes tirs deviennent faciles."
+    },
+    {
+      "nom": "Double chargeur",
+      "etapes": [
+        "Pacificateur",
+        "Roulade",
+        "Pacificateur"
+      ],
+      "but": "La roulade recharge les six balles et te rapproche."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Un tir par demi-seconde, à la tête quand tu peux. Le tir rapide sert contre un tank à bout portant, sauf si Balle d’argent le remplace.",
+      "erreur": "Vider tout le chargeur en rafale sur une petite cible à 15 m."
+    },
+    {
+      "usage": "Roule pour recharger au milieu d’un duel, ou pour réduire de moitié un gros coup.",
+      "erreur": "Rouler vers l’avant sans munitions tirées : tu perds la recharge gratuite."
+    },
+    {
+      "usage": "Lance-la à moins de 7 m, au moment où la cible arrive. Elle fait aussi 75 dégâts.",
+      "erreur": "La lancer pour ouvrir le combat : tu n’as plus rien contre un plongeur pendant 12 s."
+    },
+    {
+      "usage": "Active-le derrière un petit mur, puis montre-toi. La réduction de dégâts est forte au début et disparaît ensuite.",
+      "erreur": "Le lancer à découvert face à toute l’équipe : tu restes une cible lente."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu rates souvent ta grenade : une seconde part plus loin, mais chacune fait 40 % de dégâts en moins.",
+      "Utile si tu manques de vitesse pour sortir d’un combat."
+    ],
+    "major": [
+      "Utile si tu te bats seul loin de tes soutiens : six balles rechargées rendent 90 PV.",
+      "Utile si tu fais souvent ta roulade en combat : elle recharge le tir perforant, qui fait saigner."
+    ]
+  },
+  "contre": [
+    "Fais-le jeter sa grenade flash avant d’entrer : elle met 12 s à revenir.",
+    "Combats-le à plus de 35 m, là où ses balles perdent plus des deux tiers de leurs dégâts.",
+    "Quand il annonce Implacable, passe derrière un mur et n’en sors pas avant 7 s."
+  ],
+  "duels": {
+    "hanzo": "Ne reste pas dans un long couloir. Roule quand il lâche sa flèche et rapproche-toi d’angle en angle.",
+    "jetpack-cat": "Tire dès qu’elle passe à moyenne portée. Si elle s’approche à 7 m, la grenade flash la fait tomber au sol.",
+    "moira": "Attends Volatilité avant la grenade. Ensuite, elle ne peut plus fuir et son drain ne suffit pas.",
+    "pharah": "Vise-la quand elle se laisse retomber. Si elle est trop loin, casse la vue et force-la à venir.",
+    "sigma": "Son écran coupe tes tirs à mi-distance. Contourne-le, ou reste avec tes soutiens pendant qu’un allié casse l’écran.",
+    "tracer": "Ne tire pas dans ses transferts. Attends qu’elle arrive sur toi, puis grenade et deux balles.",
+    "widowmaker": "Ne traverse pas sa ligne de vue. Passe par l’intérieur, arrive à moins de 20 m, ou aide ton tank à la déloger.",
+    "wuyang": "Il guide ses orbes derrière les murs : bouge après chaque tir. Avance pendant que sa vague recharge, elle met 14 s."
+  },
+  "etiquettes": [
+    "tir-instantane",
+    "anti-air",
+    "controle"
+  ]
+}

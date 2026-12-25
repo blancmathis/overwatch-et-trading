@@ -1,0 +1,98 @@
+{
+  "id": "orisa",
+  "empreinte": "b16a5ab44396",
+  "essentiel": {
+    "plan": "Tiens ta place, use tes défenses une par une et repousse chaque entrée au javelot.",
+    "force": "Tu peux enchaîner Rotation, puis Blindage : presque 6 s de protection.",
+    "erreur": "Activer toutes tes défenses en même temps, puis attendre leurs recharges sans protection."
+  },
+  "difficulte": {
+    "note": 1,
+    "raison": "Tu avances peu et tes défenses sont simples ; l’ordre dans lequel les utiliser fait la différence."
+  },
+  "jeu": {
+    "placement": "Plante-toi dans un couloir ou sur l’objectif, avec un mur pour souffler. Avance quand la rotation te donne de la vitesse.",
+    "cibles": "Use le tank adverse à distance moyenne. Garde le javelot pour celui qui charge ou qui lance un ultime.",
+    "ultime": "Vague Terra attire les ennemis puis explose plus fort avec le temps, jusqu’à 500 dégâts. Lance-la dans un endroit fermé, ou relâche plus tôt si l’ennemi part."
+  },
+  "enchainements": [
+    {
+      "nom": "Contre le mur",
+      "etapes": [
+        "Javelot d’énergie",
+        "Canon à fusion amélioré"
+      ],
+      "but": "Le javelot étourdit deux fois si la cible heurte un mur ; tire aussitôt."
+    },
+    {
+      "nom": "Avancée",
+      "etapes": [
+        "Rotation de javelot",
+        "Blindage",
+        "Canon à fusion amélioré"
+      ],
+      "but": "La rotation couvre l’approche, Blindage prend la suite."
+    },
+    {
+      "nom": "Vague protégée",
+      "etapes": [
+        "Rotation de javelot",
+        "Vague Terra"
+      ],
+      "but": "La rotation arrête les projectiles pendant que tu entres, puis tu attires tout le monde."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Tire par longues séries sans aller jusqu’à la surchauffe. Vise la tête d’un gros tank.",
+      "erreur": "Surchauffer en plein combat : 3 s sans arme."
+    },
+    {
+      "usage": "Garde un mur derrière la cible. Il coupe aussi un héros en pleine action.",
+      "erreur": "Le lancer pour des dégâts, puis subir la charge suivante."
+    },
+    {
+      "usage": "Active-le juste avant un contrôle ou une grosse rafale. Il dure 4 s et te libère aussi d’un piège d’acier ou du flux de Sigma.",
+      "erreur": "L’allumer quand personne ne te vise."
+    },
+    {
+      "usage": "Tourne quand les projectiles partent, ou pour avancer. Elle arrête aussi un marteau ou une épée.",
+      "erreur": "Tourner contre un rayon, qui passe au travers."
+    },
+    {
+      "usage": "Attends que tes alliés soient prêts à tirer dans le cercle. Tu gardes la protection de Blindage pendant la charge.",
+      "erreur": "Charger jusqu’au bout quand tous les ennemis ont fui."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu meurs souvent en chargeant ton ultime.",
+      "Utile si tu avances sous Blindage : tu tires sans chauffer et tu marches à vitesse normale."
+    ],
+    "major": [
+      "Utile si tu te bats près des murs ou d’un vide : le javelot pousse 25 % plus loin.",
+      "Utile si ton équipe a besoin d’un écran."
+    ]
+  },
+  "contre": [
+    "Attends la fin de Blindage avant tes contrôles, rien ne l’arrête avant.",
+    "Attaque avec un rayon pendant sa rotation, elle ne bloque que projectiles et mêlée.",
+    "Sors du cercle dès qu’elle te tire à elle : l’explosion grandit avec le temps."
+  ],
+  "duels": {
+    "bastion": "Blindage ne suffit pas contre son assaut de 5 s. Lance le javelot dès qu’il change de forme, puis recule derrière un mur.",
+    "doomfist": "Garde le javelot pour son direct. Reste au milieu de la pièce, sans mur derrière toi.",
+    "hazard": "Active Blindage quand il bondit : son coup ne te repousse pas. Lance le javelot dès qu’il touche le sol.",
+    "mauga": "Ne tiens pas l’échange long. Coupe la vue après Blindage et laisse ton équipe le prendre de côté.",
+    "symmetra": "Son rayon ignore ta rotation. Repousse-la à plus de 12 m et casse ses tourelles d’abord.",
+    "torbjorn": "Sa tourelle use toutes tes défenses. Attends qu’un tireur la casse avant d’avancer.",
+    "widowmaker": "Avance avec la rotation levée, puis Blindage. Tu protèges aussi ceux qui te suivent de près.",
+    "winston": "Javelot au moment où il touche le sol. Il se retrouve sans sa bulle."
+  },
+  "etiquettes": [
+    "anti-projectile",
+    "repousse",
+    "controle",
+    "degats-zone"
+  ]
+}

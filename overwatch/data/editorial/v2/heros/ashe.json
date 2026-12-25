@@ -1,0 +1,95 @@
+{
+  "id": "ashe",
+  "empreinte": "95c5c883ea95",
+  "essentiel": {
+    "plan": "Tiens une longue ligne de vue, blesse à la lunette et brûle le groupe avec la dynamite.",
+    "force": "La dynamite ajoute 100 dégâts de brûlure en 5 s à chaque ennemi touché.",
+    "erreur": "Utiliser le canon scié pour attaquer, puis se faire plonger sans sortie."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "La visée est exigeante, mais le canon scié et la distance pardonnent des erreurs."
+  },
+  "jeu": {
+    "placement": "Prends une hauteur à 20 ou 30 m de l’ennemi, avec un couvert. Change de place quand un sniper t’a repérée.",
+    "cibles": "Cherche les soutiens et les héros en l’air avec la lunette. Lance la dynamite sur le groupe collé au tank.",
+    "ultime": "Lance Bob dans un passage ou vers l’objectif : sa charge soulève l’ennemi, puis il tire pendant 10 s. Il occupe aussi l’objectif avec ses PV pendant que tu tires d’un autre angle."
+  },
+  "enchainements": [
+    {
+      "nom": "Dynamite tirée",
+      "etapes": [
+        "Dynamite",
+        "Le Cobra"
+      ],
+      "but": "Tu la fais exploser en l’air au-dessus du groupe, avant qu’il s’écarte."
+    },
+    {
+      "nom": "Repousser et brûler",
+      "etapes": [
+        "Canon scié",
+        "Dynamite",
+        "Le Cobra"
+      ],
+      "but": "Le canon te met à distance, puis la dynamite punit celui qui revient."
+    },
+    {
+      "nom": "Bob d’abord",
+      "etapes": [
+        "B.O.B.",
+        "Dynamite",
+        "Le Cobra"
+      ],
+      "but": "La charge soulève les ennemis, ils ne peuvent plus fuir la dynamite."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Prends la lunette au-delà de 20 m, tire sans lunette de près. Recharge entre deux échanges, une balle à la fois si tu manques de temps.",
+      "erreur": "Vider les 12 balles à découvert : une recharge complète dure 3,5 s."
+    },
+    {
+      "usage": "Garde-le pour repousser un plongeur ou pour sauter sur une hauteur. De près, il fait aussi 90 dégâts.",
+      "erreur": "Te propulser dos au vide ou vers l’équipe adverse."
+    },
+    {
+      "usage": "Lance-la en hauteur au-dessus du groupe et tire dessus quand elle passe à hauteur de tête. La brûlure continue ensuite pendant 5 s.",
+      "erreur": "La poser au sol devant des ennemis qui la voient : ils ont 2 s pour partir."
+    },
+    {
+      "usage": "Vise un endroit où l’ennemi n’a pas de place sur les côtés. Tire en même temps que lui pour partager l’attention.",
+      "erreur": "Le lancer dans un combat déjà perdu : il reste seul et se fait détruire."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu rates souvent le tir sur ta dynamite : la touche E la fait exploser 0,5 s plus tard.",
+      "Utile si deux plongeurs te cherchent : tu gardes un second recul après le premier."
+    ],
+    "major": [
+      "Utile si tu enchaînes les tirs à la lunette sur la même cible : le deuxième ajoute 25 dégâts.",
+      "Utile si l’ennemi joue groupé et que tu fais exploser la dynamite en vol."
+    ]
+  },
+  "contre": [
+    "Sors du cercle de 5 m de sa dynamite avant l’explosion. Si tu brûles, prends un kit de soins : il éteint le feu.",
+    "Plonge juste après son canon scié : il lui faut 10 s pour le retrouver.",
+    "Approche par les côtés, car à la lunette elle voit mal ce qui arrive près d’elle."
+  ],
+  "duels": {
+    "doomfist": "Éloigne-toi des murs et des rebords étroits. Garde le canon scié pour le moment où il atterrit, puis cours vers tes soutiens.",
+    "jetpack-cat": "Vise-la dès qu’elle ralentit pour soigner. Avec 225 PV, trois tirs à la lunette suffisent.",
+    "juno": "Tire quand elle plane : elle avance en ligne presque droite. Casse la vue derrière un mur quand ses torpilles te verrouillent.",
+    "lifeweaver": "Oblige-le d’abord à utiliser son emprise. Tu as ensuite 18 s pour finir une cible sans qu’il la retire.",
+    "pharah": "Garde la lunette sur elle quand elle descend : c’est le moment où sa trajectoire est la plus lisible. Reste assez loin pour voir venir ses roquettes.",
+    "ramattra": "Blesse-le avant qu’il change de forme. En forme de némésis, recule et garde le canon scié pour ses derniers mètres.",
+    "widowmaker": "Refuse le duel à longue distance. Passe par un autre angle, à moins de 35 m, ou laisse un plongeur la déloger.",
+    "winston": "Repousse-le seulement quand il a déjà sauté. Joue près d’un allié, car il revient 5 s plus tard."
+  },
+  "etiquettes": [
+    "tir-instantane",
+    "anti-air",
+    "degats-zone",
+    "repousse"
+  ]
+}

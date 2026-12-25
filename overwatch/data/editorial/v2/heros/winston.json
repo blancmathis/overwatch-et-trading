@@ -1,0 +1,96 @@
+{
+  "id": "winston",
+  "empreinte": "b9d070650858",
+  "essentiel": {
+    "plan": "Saute sur l’arrière, pose la bulle entre ta cible et ses soigneurs, puis repars au saut suivant.",
+    "force": "Ton arme touche plusieurs ennemis sans viser et passe à travers les écrans.",
+    "erreur": "Sauter seul, avant que tes alliés soient prêts à te suivre."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "Viser est facile, mais il faut bien compter les 5 s entre deux sauts."
+  },
+  "jeu": {
+    "placement": "Attends en hauteur, à un saut de leur ligne arrière. Reste dans la bulle ou derrière un angle pendant que ton saut revient.",
+    "cibles": "Prends un soutien isolé, un sniper ou un héros qui renvoie les projectiles. Évite les tanks qui frappent plus fort que toi.",
+    "ultime": "Rage primordiale remet tes PV au maximum et te rend plus dur à tuer pendant 10 s. Active-la quand tu vas tomber, ou pour jeter un ennemi loin de ses soutiens."
+  },
+  "enchainements": [
+    {
+      "nom": "Plongée",
+      "etapes": [
+        "Propulseurs",
+        "Canon Tesla",
+        "Générateur d’écran"
+      ],
+      "but": "Tu atterris, tu frappes le groupe et la bulle coupe leurs soins."
+    },
+    {
+      "nom": "Repartir",
+      "etapes": [
+        "Générateur d’écran",
+        "Canon Tesla",
+        "Propulseurs"
+      ],
+      "but": "La bulle te couvre jusqu’à ce que le saut soit prêt."
+    },
+    {
+      "nom": "Bousculer",
+      "etapes": [
+        "Rage primordiale",
+        "Propulseurs",
+        "Mêlée"
+      ],
+      "but": "Tu suis la cible en sautant et tu la gardes loin des siens."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Mets deux ennemis dans le cône, à moins de 8 m. De loin, charge l’éclair pour finir.",
+      "erreur": "Rester à 9 m et ne toucher personne."
+    },
+    {
+      "usage": "Regarde où tu vas atterrir et par où tu repars. L’atterrissage sur quelqu’un blesse aussi.",
+      "erreur": "Sauter, puis attendre 5 s sans bulle."
+    },
+    {
+      "usage": "Pose-la une fois arrivé, sur la vue entre la cible et ses soigneurs. Tourne autour de son bord.",
+      "erreur": "La poser au départ, avant ton saut."
+    },
+    {
+      "usage": "Garde-la pour survivre à un moment critique. Pousse les ennemis hors de l’objectif ou dans le vide.",
+      "erreur": "L’activer pour tuer : 50 dégâts par coup, c’est peu."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tes cibles s’échappent souvent : chaque ennemi touché te donne 7 % de vitesse, jusqu’à 30 %.",
+      "Utile si tu gagnes surtout tes combats avec Rage primordiale."
+    ],
+    "major": [
+      "Utile si tu tires souvent l’éclair chargé sur un groupe serré.",
+      "Utile si ton équipe se bat dans ta bulle : elle y reçoit 30 PV par seconde."
+    ]
+  },
+  "contre": [
+    "Tire sur la bulle à plusieurs, elle a 625 PV.",
+    "Reste près d’un allié : il choisit celui qui est seul.",
+    "Garde ton contrôle pour après son saut, il attend 5 s avant de repartir."
+  ],
+  "duels": {
+    "anran": "Tu tiens plus longtemps qu’elle. Reste dans la bulle pendant ses ruées, frappe après sa flambée.",
+    "bastion": "Attends la fin de son assaut de 5 s. Saute ensuite, il a 12 s à attendre.",
+    "genji": "Reste sur lui, sa riposte n’arrête pas ton canon. Pendant sa lame, Rage primordiale le repousse loin de tes soutiens.",
+    "junker-queen": "Elle se soigne sur toi. Va chercher un autre soutien et sors avant qu’elle arrive.",
+    "lifeweaver": "Attends son élan, puis saute. Mets la bulle entre lui et ses alliés.",
+    "mauga": "Il casse la bulle et toi avec. Saute par-dessus lui, jamais devant.",
+    "roadhog": "Ne va pas au contact, il t’y attend. Plonge sur ses soutiens et pose la bulle entre son crochet et toi.",
+    "widowmaker": "Saute sur elle, et pose la bulle entre vous si elle s’éloigne. Suis son grappin au saut suivant, elle attend 10 s pour le reprendre."
+  },
+  "etiquettes": [
+    "grande-mobilite",
+    "ecran",
+    "degats-zone",
+    "repousse"
+  ]
+}

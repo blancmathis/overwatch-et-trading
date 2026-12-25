@@ -1,0 +1,88 @@
+{
+  "id": "bastion",
+  "empreinte": "788dafc6bdea",
+  "essentiel": {
+    "plan": "Attends que l’ennemi soit engagé, passe en assaut et fais fondre son tank.",
+    "force": "En configuration d’assaut, tu infliges jusqu’à 360 dégâts par seconde pendant 5 s.",
+    "erreur": "Passer en assaut à découvert : tu es lent, gros, et tout le monde te vise."
+  },
+  "difficulte": {
+    "note": 1,
+    "raison": "Le plan tient en un choix : savoir quand passer en assaut."
+  },
+  "jeu": {
+    "placement": "Reste derrière un écran ou au coin d’un mur. En assaut, avance d’un pas, tire, puis recule sous abri.",
+    "cibles": "En assaut, prends le tank ou son écran. En reconnaissance, use les cibles à distance avec tes tirs précis.",
+    "ultime": "Artillerie : place le premier obus sur l’ennemi le moins mobile et les deux autres sur ses sorties. Le centre de l’impact fait 550 dégâts, le bord beaucoup moins."
+  },
+  "enchainements": [
+    {
+      "nom": "Grenade puis assaut",
+      "etapes": [
+        "Grenade tactique A-36",
+        "Reconfiguration",
+        "Configuration : assaut"
+      ],
+      "but": "La grenade use la cible, l’assaut la termine avant ses soins."
+    },
+    {
+      "nom": "Repli",
+      "etapes": [
+        "Grenade tactique A-36",
+        "Configuration : reconnaissance"
+      ],
+      "but": "La grenade repousse un plongeur ou te pousse toi-même, puis tu tires en reculant."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Tire de près sur une grande cible, sans arrêt, car les munitions sont infinies. Colle-toi à un allié qui te protège.",
+      "erreur": "Tirer de loin : chaque balle tombe de 12 à 3,6 dégâts."
+    },
+    {
+      "usage": "C’est ta forme normale : vise la tête et reste mobile. Elle sert à attendre le retour de l’assaut.",
+      "erreur": "Te croire fort dans cette forme et prendre un duel contre un tireur."
+    },
+    {
+      "usage": "Fais-la rebondir sur un mur pour passer derrière un écran, ou vise directement un plongeur. Un tir direct fait 115 dégâts.",
+      "erreur": "La lancer juste avant l’assaut de trop loin : elle rebondit à côté."
+    },
+    {
+      "usage": "Appuie quand l’ennemi a utilisé ses protections. Tu as 5 s, puis 12 s d’attente.",
+      "erreur": "L’activer pour traverser la carte : la forme d’assaut est lente."
+    },
+    {
+      "usage": "Déclenche-la à l’abri, car tu restes immobile. Vise les cibles prises dans un contrôle allié.",
+      "erreur": "Tirer les trois obus au même endroit : une cible mobile a plus d’une seconde pour sortir."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu te sers de la grenade pour monter sur une hauteur.",
+      "Utile si tu changes souvent de forme : chaque changement rend 4 s sur la grenade."
+    ],
+    "major": [
+      "Utile si l’ennemi reste groupé derrière un écran et que tu préfères des obus à zone.",
+      "Utile si tes soutiens sont souvent occupés : tu te soignes sur demande."
+    ]
+  },
+  "contre": [
+    "Quand il se transforme, disparaît derrière un mur : sa fenêtre ne dure que 5 s.",
+    "Attaque-le pendant les 12 s qui suivent, quand il n’a que son arme légère.",
+    "Ne compte pas sur un écran face à son assaut, il le détruit en quelques secondes."
+  ],
+  "duels": {
+    "baptiste": "Vise le générateur avant l’équipe : il n’a que 150 PV. Sinon, garde l’assaut pour après le champ.",
+    "doctrine": "Ne gaspille pas l’assaut sur un tank qu’il soigne. Passe par un angle et vise Doctrine en premier.",
+    "genji": "Arrête de tirer dès qu’il lève sa riposte. Reste près d’un allié avec une arme à rayon : sa riposte ne l’arrête pas.",
+    "reinhardt": "Vide l’assaut dans son écran pendant qu’il avance. Écarte-toi de l’axe s’il range l’écran pour charger.",
+    "roadhog": "Tiens-toi à plus de 20 m tant que le crochet est prêt. Passe en assaut après un crochet raté, mais cesse le feu s’il ouvre son Compacteur de déchets.",
+    "tracer": "Mets-toi dos à un mur, elle ne peut plus tourner derrière toi. Lance la grenade sur elle quand elle te colle, et appelle l’allié le plus proche.",
+    "winston": "Tourne-toi vers la bulle et passe en assaut dès qu’il atterrit. Il est à portée idéale pour toi.",
+    "wrecking-ball": "Garde l’assaut pour le moment où il pile et tire. S’il tourne vite, dos au mur et grenade à l’impact."
+  },
+  "etiquettes": [
+    "degats-zone",
+    "tir-instantane"
+  ]
+}

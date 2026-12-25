@@ -1,0 +1,94 @@
+{
+  "id": "echo",
+  "empreinte": "a4c4957dc21f",
+  "essentiel": {
+    "plan": "Blesse avec les bombes et les tirs, puis finis au rayon sous 50 % des PV.",
+    "force": "Le rayon passe de 75 à 175 dégâts par seconde sur une cible sous la moitié.",
+    "erreur": "Voler longtemps à découvert devant un tireur instantané."
+  },
+  "difficulte": {
+    "note": 3,
+    "raison": "Tu enchaînes trois attaques en vol avec seulement 225 PV."
+  },
+  "jeu": {
+    "placement": "Pars d’un toit ou d’un côté, attaque d’en haut, puis redescends derrière un mur. Ton vol dure 3 s, ton planeur t’aide ensuite.",
+    "cibles": "Cherche une cible déjà entamée par ton équipe. Un gros tank à moitié mort est aussi un bon choix pour le rayon.",
+    "ultime": "Duplication vaut surtout pour l’ultime du héros copié. Prends un tank si tu dois survivre, ou un héros dont l’ultime règle le combat, et utilise vite sa jauge."
+  },
+  "enchainements": [
+    {
+      "nom": "Élimination complète",
+      "etapes": [
+        "Bombes collantes",
+        "Tir triangulaire",
+        "Rayon focalisé"
+      ],
+      "but": "Bombes et tirs passent la cible sous la moitié, le rayon la termine."
+    },
+    {
+      "nom": "Attaque plongeante",
+      "etapes": [
+        "Vol",
+        "Bombes collantes",
+        "Rayon focalisé"
+      ],
+      "but": "Tu arrives d’en haut et tu frappes avant que la cible lève la tête."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Vise le corps, à moyenne distance. Chaque salve fait 51 dégâts si les trois touchent.",
+      "erreur": "Tirer de très loin : la cible voit venir les balles."
+    },
+    {
+      "usage": "Colle-les sur un gros corps ou au pied d’une cible lente. Elles explosent après 1 s.",
+      "erreur": "Les envoyer sur un héros qui a encore son esquive."
+    },
+    {
+      "usage": "Pars avec un trajet en tête : où tu frappes et où tu te poses.",
+      "erreur": "L’utiliser pour entrer sans mur proche au retour."
+    },
+    {
+      "usage": "Attends la moitié des PV avant de l’activer. Reste à moins de 16 m pendant 2 s.",
+      "erreur": "Le lancer sur une cible pleine : il fait moins de la moitié de ses dégâts."
+    },
+    {
+      "usage": "Copie à moins de 40 m, au moment où ton propre corps est en danger. Tu es invulnérable pendant la transformation.",
+      "erreur": "Copier un héros que tu ne sais pas jouer."
+    },
+    {
+      "usage": "Maintiens le saut pour rester en l’air sans dépenser le vol. Bouge de côté en planant.",
+      "erreur": "Planer en ligne droite devant un sniper."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu tires beaucoup en vol et que tu dois souvent recharger.",
+      "Utile si tu copies pour lancer vite un ultime : ta copie commence avec 30 % de charge."
+    ],
+    "major": [
+      "Utile si tu places bien les bombes sur des tanks.",
+      "Utile si tu veux finir de plus loin : le rayon gagne 8 m et te rend 20 % plus rapide."
+    ]
+  },
+  "contre": [
+    "Quand tu passes sous la moitié de tes PV, casse la vue : son rayon fait alors plus du double de dégâts.",
+    "Tire quand son vol s’arrête, elle descend lentement et sans esquive.",
+    "Quand son ultime est prêt, reste à plus de 40 m d’elle si ton héros est le meilleur à copier."
+  ],
+  "duels": {
+    "hudson": "Il se balance avec son grappin jusqu’à toi. Tire de loin et attends que le parapluie se ferme.",
+    "illari": "Ne plane pas en face d’elle. Attaque depuis un angle qu’elle ne surveille pas ou casse d’abord son pylône.",
+    "pharah": "Monte plus haut avec Vol, puis bombes et rayon. Surveille sa Conflagration, elle te repousse.",
+    "reaper": "Lance le rayon de 16 m, jamais plus près. Remonte dès qu’il utilise Voie des ombres.",
+    "reinhardt": "Reste au-dessus de lui et bombarde derrière l’écran. Finis au rayon quand il range sa protection.",
+    "roadhog": "Reste à plus de 20 m tant que son crochet est prêt. Garde le rayon pour la fin de son Inhalateur, car il s’y soigne plus vite que tu ne le blesses.",
+    "shion": "Garde du vol pour l’instant où sa moto arrive. Ne te pose pas à portée de son Exécution.",
+    "sigma": "Passe par-dessus l’écran. Garde les bombes pour après sa captation, le rayon, lui, la traverse."
+  },
+  "etiquettes": [
+    "vol",
+    "degats-zone",
+    "anti-air"
+  ]
+}

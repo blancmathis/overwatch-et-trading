@@ -1,0 +1,103 @@
+{
+  "id": "hazard",
+  "empreinte": "896492156feb",
+  "essentiel": {
+    "plan": "Bondis sur un héros fragile, coupe sa fuite avec le mur et tiens avec la garde.",
+    "force": "Ta garde réduit les dégâts de face de 60 % et tire toute seule sur les ennemis proches.",
+    "erreur": "Sauter le premier avec la garde presque vide."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "Le saut est facile à placer ; la garde et le mur demandent un peu d’anticipation."
+  },
+  "jeu": {
+    "placement": "Reste à un saut de l’ennemi, soit 15 m, derrière un coin. Attaque depuis le côté, puis rejoins ton équipe avec le saut suivant.",
+    "cibles": "Choisis un soutien seul ou un tireur perché. Laisse passer les tanks qui frappent plus fort que toi de près.",
+    "ultime": "Déluge immobilise les ennemis touchés jusqu’à 2,8 s. Tire-le quand tes alliés regardent la même zone, car seul il ne tue pas."
+  },
+  "enchainements": [
+    {
+      "nom": "Isoler une cible",
+      "etapes": [
+        "Mur dentelé",
+        "Saut violent",
+        "Éperon osseux"
+      ],
+      "but": "Le mur sépare la cible de ses soutiens, puis tu l’achèves de près."
+    },
+    {
+      "nom": "Entrée solide",
+      "etapes": [
+        "Saut violent",
+        "Garde hérissée",
+        "Éperon osseux"
+      ],
+      "but": "Tu frappes, tu encaisses la réponse, puis tu tires avec des munitions en plus."
+    },
+    {
+      "nom": "Déluge suivi",
+      "etapes": [
+        "Déluge",
+        "Saut violent",
+        "Éperon osseux"
+      ],
+      "but": "Les ennemis cloués ne peuvent pas éviter le saut."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Tire à bout portant, 70 dégâts par salve si tout touche. Recharge avec la garde plutôt qu’à la main.",
+      "erreur": "Tirer à longue distance, il ne reste que 21 dégâts."
+    },
+    {
+      "usage": "Lève-la entre deux salves, avec des ennemis à moins de 7 m. Tes munitions ne remontent que si tes pointes touchent.",
+      "erreur": "La lever dos à un ennemi : elle ne protège que devant."
+    },
+    {
+      "usage": "Saute, puis réactive pour frapper et repousser. Tu peux aussi garder ce second coup pour plus tard dans le saut.",
+      "erreur": "Oublier la deuxième activation."
+    },
+    {
+      "usage": "Pose-le derrière la cible, pas devant. Il coupe aussi la vue d’un soutien sur son tank.",
+      "erreur": "Bloquer la vue de tes propres tireurs."
+    },
+    {
+      "usage": "Vise le milieu du groupe à moins de 30 m. Saute dans le tas aussitôt.",
+      "erreur": "Le lancer pour des dégâts : 90 seulement."
+    },
+    {
+      "usage": "Accroche-toi à un rebord que ton saut manque de peu.",
+      "erreur": "Compter dessus pour grimper haut : elle ne passe que les petits murs."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si ton mur touche souvent quelqu’un, car il remplit la garde.",
+      "Utile si l’on t’entoure pendant ta garde : ses pointes te rendent 40 % de leurs dégâts."
+    ],
+    "major": [
+      "Utile si ton saut est souvent trop court : il va 20 % plus loin.",
+      "Utile si tu enchaînes souvent tir puis coup de saut sur la même cible."
+    ]
+  },
+  "contre": [
+    "Reste à plus de 7 m quand il lève sa garde, les pointes ne te cherchent plus.",
+    "Ne reste pas seul : il saute sur 15 m et ferme la sortie.",
+    "Casse son mur, il a 400 PV, si tu es du mauvais côté."
+  ],
+  "duels": {
+    "genji": "Lève la garde dès qu’il arrive : les pointes le suivent même en l’air. Mets ton mur sur son chemin de sortie.",
+    "lifeweaver": "Attends son élan, puis mur dans son dos. Son emprise sauve un allié, jamais lui-même.",
+    "mauga": "Ne fais pas de face-à-face. Mets un mur devant lui et va chercher ses soutiens.",
+    "mercy": "Mets le mur entre elle et son allié pour la laisser seule. Frappe l’allié ou elle, le plus proche.",
+    "orisa": "Elle ignore ton saut sous Blindage. Laisse-la passer 4 s, puis contourne-la.",
+    "reinhardt": "Reste à plus de 4 m, hors de portée du marteau. Coupe sa charge avec ton mur et joue autour de lui.",
+    "sigma": "Son rocher te renverse en plein bond. Attends qu’il l’ait lancé, ou saute depuis un côté.",
+    "widowmaker": "Saute sur sa hauteur, puis pose le mur du côté où elle peut s’accrocher. Finis à bout portant."
+  },
+  "etiquettes": [
+    "grande-mobilite",
+    "controle",
+    "repousse"
+  ]
+}

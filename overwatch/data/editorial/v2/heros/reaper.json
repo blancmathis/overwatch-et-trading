@@ -1,0 +1,90 @@
+{
+  "id": "reaper",
+  "empreinte": "ed5ea875234a",
+  "essentiel": {
+    "plan": "Apparais derrière un tank ou un soutien, vide tes fusils à bout portant et repars en spectre.",
+    "force": "Chaque coup te rend 30 % de ses dégâts : un tank te sert de soin.",
+    "erreur": "Utiliser la forme spectrale pour arriver : tu n’as plus de sortie."
+  },
+  "difficulte": {
+    "note": 1,
+    "raison": "Il suffit d’être très près ; la difficulté est de ne pas se faire voir avant."
+  },
+  "jeu": {
+    "placement": "Passe par un côté fermé ou une hauteur que Voie des ombres atteint : 35 m, un quart de moins avec Transfert des ombres. Attends que ton équipe attire les regards.",
+    "cibles": "Commence par le tank le plus proche ou un soutien sans fuite. Oublie les cibles à plus de quelques mètres.",
+    "ultime": "Éclosion mortelle touche tout le monde à 8 m pendant 3 s, 185 dégâts par seconde. Tombe d’en haut ou sors d’un coin quand leurs contrôles sont utilisés."
+  },
+  "enchainements": [
+    {
+      "nom": "Arriver et partir",
+      "etapes": [
+        "Voie des ombres",
+        "Pompes funèbres",
+        "Forme spectrale"
+      ],
+      "but": "Tu prends position, tu frappes fort et tu t’effaces avant la réponse."
+    },
+    {
+      "nom": "Pluie d’en haut",
+      "etapes": [
+        "Voie des ombres",
+        "Éclosion mortelle",
+        "Forme spectrale"
+      ],
+      "but": "La téléportation te place au-dessus d’eux, l’ultime frappe le groupe, le spectre te sort."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Tire au torse d’un tank à bout portant, 115 dégâts par coup. Tes tirs te gardent en vie.",
+      "erreur": "Tirer à moyenne distance : 34 dégâts et presque aucun soin."
+    },
+    {
+      "usage": "Prépare-la hors de vue, car l’arrivée prend du temps. Vise une hauteur ou un coin.",
+      "erreur": "Apparaître au milieu d’eux, à leurs pieds."
+    },
+    {
+      "usage": "Pars au moment où tu ne te soignes plus assez. Tu avances 23 m au maximum.",
+      "erreur": "La lancer trop tôt, puis attendre 8 s sans rien."
+    },
+    {
+      "usage": "Lance-la avec tes PV pleins, en sortant d’un coin tout proche d’eux. Tes dégâts te soignent aussi pendant ce temps.",
+      "erreur": "La lancer de face, devant un héros qui garde un étourdissement ou la fléchette d’Ana."
+    },
+    {
+      "usage": "Compte sur elle face aux grosses cibles. Si ta vie baisse, tire sur un tank avant de fuir.",
+      "erreur": "Croire qu’elle te sauve de cinq tireurs."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu enchaînes les éliminations : chaque globe rend 50 PV.",
+      "Utile si l’abri est souvent un peu loin : en sortant du spectre, tu gardes 20 % de vitesse pendant 2 s."
+    ],
+    "major": [
+      "Utile si tu te téléportes souvent et de près : Voie des ombres revient 25 % plus vite, mais porte 25 % moins loin.",
+      "Utile si tu utilises beaucoup Sinistres gâchettes, ton tir à longue portée."
+    ]
+  },
+  "contre": [
+    "Reste à plus de 20 m : ses fusils y perdent plus des deux tiers de leurs dégâts, il ne garde que Sinistres gâchettes.",
+    "Vérifie les coins et les hauteurs derrière ton équipe avant chaque combat.",
+    "Garde un recul ou un contrôle pour son ultime de 3 s."
+  ],
+  "duels": {
+    "brigitte": "Fais-la frapper dans le vide avant d’arriver. Attaque l’autre côté de son équipe.",
+    "echo": "Attends sous un toit bas. Quand elle descend pour son rayon, approche avec Voie des ombres et tire.",
+    "mercy": "Attends qu’elle se pose, puis apparais à côté. Si elle s’envole, prends l’allié qu’elle soignait.",
+    "sojourn": "Elle glisse dès que tu te montres. Attends son tacle, puis Voie des ombres sur son abri.",
+    "vendetta": "Sa posture retire 75 % de tes dégâts de face. Attends qu’elle la baisse ou passe dans son dos.",
+    "widowmaker": "Ne traverse jamais sa ligne. Téléporte-toi derrière elle, à l’intérieur ou par le toit.",
+    "winston": "Laisse-le sauter sur toi et vide tes fusils. Tes soins compensent une bonne partie de ses dégâts.",
+    "wrecking-ball": "Tire dès qu’il s’arrête, sa largeur te soigne. Forme spectrale pour éviter son pilonnage."
+  },
+  "etiquettes": [
+    "auto-soin",
+    "grande-mobilite",
+    "degats-zone"
+  ]
+}

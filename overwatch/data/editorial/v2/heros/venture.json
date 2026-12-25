@@ -1,0 +1,94 @@
+{
+  "id": "venture",
+  "empreinte": "6500fce15284",
+  "essentiel": {
+    "plan": "Passe sous terre, surgis sous la cible et enchaîne avec le forage et l’excavateur.",
+    "force": "Sous terre, rien ne te touche pendant 4 s.",
+    "erreur": "Entrer sous terre et ressortir au milieu de cinq ennemis sans forage prêt."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "L’enchaînement se retient vite ; choisir par où sortir demande du calme."
+  },
+  "jeu": {
+    "placement": "Joue les intérieurs et les coins, à moins de 16 m de ta cible. Entre depuis un côté, ressors vers ton équipe.",
+    "cibles": "Prends les soutiens et tireurs au sol, sans vol. Contre un tank, frappe et repars.",
+    "ultime": "Secousse sismique a quatre ondes au sol en 7 s. Tire-les une par une, dans un couloir, sur ceux qui ne peuvent pas sauter plus haut."
+  },
+  "enchainements": [
+    {
+      "nom": "Surgir",
+      "etapes": [
+        "Enfouissement",
+        "Forage rapide",
+        "Excavateur FUTÉ",
+        "Mêlée"
+      ],
+      "but": "L’émersion lance la cible, le forage la suit et la charge termine."
+    },
+    {
+      "nom": "Double sortie",
+      "etapes": [
+        "Forage rapide",
+        "Enfouissement"
+      ],
+      "but": "Tu fonces, tu frappes, puis tu disparais avant la réponse."
+    },
+    {
+      "nom": "Ondes puis finition",
+      "etapes": [
+        "Secousse sismique",
+        "Secousse sismique",
+        "Forage rapide"
+      ],
+      "but": "Deux ondes usent le groupe et le forage rattrape celui qui recule."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Tire juste avant et juste après chaque coup. Les charges explosent en bout de course, vise la cible au bout des 16 m ou en direct.",
+      "erreur": "Tirer de plus loin, la charge n’arrive pas."
+    },
+    {
+      "usage": "Garde-le pour rester sur la cible ou t’enfuir. Sous terre, il va plus loin et revient plus vite.",
+      "erreur": "Le lancer sur un ennemi qui repousse."
+    },
+    {
+      "usage": "Reste caché, choisis ton point, puis charge la sortie à fond : 110 dégâts au centre. Tu peux aussi l’utiliser pour éviter un ultime.",
+      "erreur": "Sortir trop tôt avec une petite charge."
+    },
+    {
+      "usage": "Attends qu’ils soient au sol dans une ligne. Bouge avec tes capacités entre deux ondes.",
+      "erreur": "Tirer les quatre ondes d’affilée dans la même direction."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu arrives toujours un peu court avec le forage.",
+      "Utile si tu enchaînes tes capacités pendant l’ultime : elles se rechargent bien plus vite."
+    ],
+    "major": [
+      "Utile si l’ennemi reste loin : la touche E double ta portée pendant 4 s.",
+      "Utile si tu finis souvent en mêlée et as besoin de boucliers."
+    ]
+  },
+  "contre": [
+    "Quand Venture passe sous terre, éloigne-toi : la sortie blesse jusqu’à 7 m.",
+    "Garde ton recul ou ton contrôle pour l’instant après l’émersion.",
+    "Combats depuis un toit ou en vol, presque tout part du sol."
+  ],
+  "duels": {
+    "anran": "Laisse passer sa première entrée sous terre. Surgis après sa flambée.",
+    "doomfist": "Reste loin des murs, il te coupe d’un direct. Sors du sol dans son dos, pas devant.",
+    "kiriko": "Attends son Pas véloce, elle met 7 s à le retrouver. Surgis alors à côté d’elle et enchaîne le forage tout de suite.",
+    "pharah": "Elle vole au-dessus de tes coups. Rentre dans un bâtiment et prends ses alliés au sol.",
+    "roadhog": "Il attend ta sortie pour l’accrocher. Surgis derrière un coin ou après son crochet.",
+    "sombra": "Attends qu’elle attaque et frappe avant sa balise. Un enchaînement complet suffit contre 225 PV.",
+    "widowmaker": "Fais le trajet sous terre, elle ne peut pas viser. Si son perchoir est trop haut, prends une autre cible.",
+    "wrecking-ball": "Il te soulève et repart. Va sous terre quand il arrive, puis cherche ses soutiens."
+  },
+  "etiquettes": [
+    "grande-mobilite",
+    "degats-zone"
+  ]
+}

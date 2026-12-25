@@ -1,0 +1,112 @@
+{
+  "id": "dva",
+  "empreinte": "f442e547db0b",
+  "essentiel": {
+    "plan": "Vole vers la cible isolée ou l’allié en danger, et garde ta matrice pour le bon projectile.",
+    "force": "Ta matrice efface les projectiles dans un cône de 10 m, y compris certains ultimes.",
+    "erreur": "Vider la matrice sur des petits tirs, puis regarder passer la grosse roquette."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "Voler est facile, mais décider entre protéger et chasser demande de l’attention."
+  },
+  "jeu": {
+    "placement": "Prends une hauteur près de ton équipe : tu vois les snipers et tu peux redescendre protéger. Tes canons ne servent qu’à courte distance.",
+    "cibles": "Va sur les héros en vol et les tireurs seuls. Évite de rester devant un marteau, une épée ou un rayon.",
+    "ultime": "Lance l’Autodestruction par-dessus un toit ou dans le dos de l’équipe adverse : elle explose après 3 s. Même sans élimination, elle fait fuir l’ennemi de l’objectif."
+  },
+  "enchainements": [
+    {
+      "nom": "Plongeon",
+      "etapes": [
+        "Turboréacteurs",
+        "Micro-missiles",
+        "Fusio-canons"
+      ],
+      "but": "Tu tires les missiles pendant le vol, puis tu finis au canon à bout portant."
+    },
+    {
+      "nom": "Bombe lancée",
+      "etapes": [
+        "Turboréacteurs",
+        "Autodestruction",
+        "Appel du méca"
+      ],
+      "but": "La vitesse envoie le méca loin, et tu en rappelles un autre ensuite."
+    },
+    {
+      "nom": "Protéger puis punir",
+      "etapes": [
+        "Matrice défensive",
+        "Micro-missiles"
+      ],
+      "but": "Tu effaces le tir adverse, puis tu réponds pendant sa recharge."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Colle la cible : les dégâts tombent vite avec la distance. Munitions infinies, donc ne lâche pas la détente.",
+      "erreur": "Tirer à 20 m sur un tank au lieu d’aller aider quelqu’un."
+    },
+    {
+      "usage": "Hors du méca, tire de loin pour charger le prochain. Reste près d’un mur, tu n’as que 150 PV.",
+      "erreur": "Chercher un duel de près au pistolaser."
+    },
+    {
+      "usage": "Garde-les pour rejoindre une hauteur ou sauver un soutien. Ils reviennent en 4 s.",
+      "erreur": "Voler au milieu des cinq ennemis sans allié derrière."
+    },
+    {
+      "usage": "Active-la par petits coups, face au projectile. Elle dure 3 s au maximum.",
+      "erreur": "La laisser ouverte contre un rayon ou un coup de marteau, qui passent au travers."
+    },
+    {
+      "usage": "Tire-les en plongeant : ils partent pendant que tu voles et que tu tires.",
+      "erreur": "Les lancer de loin sur un écran."
+    },
+    {
+      "usage": "Vole vers le ciel, puis déclenche : le méca retombe derrière les couverts. Mets-toi toi-même à l’abri.",
+      "erreur": "La poser au sol devant des ennemis à deux pas d’un mur."
+    },
+    {
+      "usage": "Rappelle-le sur un ennemi proche : l’atterrissage fait 250 dégâts.",
+      "erreur": "Attendre une occasion parfaite et mourir à pied."
+    },
+    {
+      "usage": "Le méca détruit te libère avec 150 PV. Recule tout de suite hors de vue.",
+      "erreur": "Continuer l’attaque sans méca."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu perds souvent ton méca : 75 PV de surplus t’aident à fuir.",
+      "Utile si tu fonces souvent dans l’ennemi : les réacteurs frappent 40 % plus fort et durent 0,4 s de plus."
+    ],
+    "major": [
+      "Utile si ta matrice absorbe beaucoup de tirs : elle te rend 25 % de ces dégâts en bouclier.",
+      "Utile si tu chasses à moyenne distance : ta dispersion baisse de 75 % pendant 3 s."
+    ]
+  },
+  "contre": [
+    "Garde ton gros projectile jusqu’à la fin de sa matrice, qui dure 3 s au plus.",
+    "Frappe-la au contact ou avec un rayon, sa matrice n’y peut rien.",
+    "Quand son méca est détruit, vise la pilote : elle n’a que 150 PV."
+  ],
+  "duels": {
+    "brigitte": "Ne la colle pas, son fléau passe à travers ta matrice. Cherche une cible à plus de 6 m d’elle.",
+    "dmon": "Son sabre s’arrête à 4 m : vole et tire hors de portée. Descends seulement si son écran est cassé.",
+    "freja": "Ouvre la matrice quand elle s’arrête en l’air pour viser. Rapproche-toi pendant qu’elle recharge.",
+    "lifeweaver": "Suis son élan avec tes réacteurs. Sa volée d’épines s’efface dans la matrice.",
+    "lucio": "Son onde te renvoie. Entre après l’avoir vue partir, elle revient en 5 s.",
+    "mercy": "Suis-la quand elle vole vers un allié. Si elle t’échappe, attaque cet allié : sans lui, elle a moins d’endroits où voler.",
+    "reinhardt": "Ne te pose jamais devant lui. Garde la matrice pour sa Frappe de feu et va sur ses soutiens.",
+    "wrecking-ball": "Reste près de tes soutiens, c’est là qu’il va. Tire quand il s’arrête pour pilonner."
+  },
+  "etiquettes": [
+    "anti-projectile",
+    "grande-mobilite",
+    "vol",
+    "anti-air",
+    "degats-zone"
+  ]
+}

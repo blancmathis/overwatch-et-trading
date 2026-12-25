@@ -1,0 +1,91 @@
+{
+  "id": "junker-queen",
+  "empreinte": "17dd867abe6a",
+  "essentiel": {
+    "plan": "Crie pour accélérer l’équipe, tranche plusieurs ennemis et vis de leurs blessures.",
+    "force": "Tes blessures te rendent 250 % de leurs dégâts.",
+    "erreur": "Crier après l’entrée : l’équipe arrive en retard et le surplus ne sert plus."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "Tu dois être près sans mourir, donc bien choisir l’ordre cri puis hache."
+  },
+  "jeu": {
+    "placement": "Avance d’un coin à l’autre avec tes alliés à moins de 15 m. Tu n’as pas d’écran, chaque trajet à découvert te coûte cher.",
+    "cibles": "Cherche deux ennemis collés : Carnage revient 2 s plus tôt par cible touchée. Finis ensuite au fusil ceux qui saignent.",
+    "ultime": "Massacre bloque les soins des ennemis touchés pendant 4,5 s. Lance-le à travers leurs soutiens, puis montre à ton équipe qui abattre."
+  },
+  "enchainements": [
+    {
+      "nom": "Entrée complète",
+      "etapes": [
+        "Cri de commandement",
+        "Carnage",
+        "Fusil à dispersion"
+      ],
+      "but": "Le cri te porte au contact, la hache blesse, le fusil finit."
+    },
+    {
+      "nom": "Couper les soins",
+      "etapes": [
+        "Massacre",
+        "Carnage",
+        "Fusil à dispersion"
+      ],
+      "but": "Personne ne peut soigner la cible pendant que tu frappes."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Tire au contact, 80 dégâts si tout touche. Continue au fusil pendant que Carnage recharge.",
+      "erreur": "Tirer à moyenne distance pour s’occuper."
+    },
+    {
+      "usage": "Crie juste avant le départ, avec ton équipe à côté de toi. Il te donne 200 PV et 75 aux alliés.",
+      "erreur": "Le garder pour fuir quand il ne te reste presque plus de PV."
+    },
+    {
+      "usage": "Tourne-toi pour prendre plusieurs ennemis dans l’arc, à 4,5 m. Le coup seul fait 105 dégâts.",
+      "erreur": "Frapper dans le vide à la limite de la portée."
+    },
+    {
+      "usage": "Traverse le groupe, jusqu’à 25 m. Garde un angle vers la ligne arrière.",
+      "erreur": "Le lancer pour toucher seulement le tank."
+    },
+    {
+      "usage": "Laisse saigner et cache-toi : les PV reviennent sans que tu frappes. Blesse une autre cible dès que la première guérit.",
+      "erreur": "Rester devant l’ennemi en pensant être intouchable."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu ouvres le combat avec Massacre : tes autres capacités avancent de 6 s.",
+      "Utile si tes alliés rechargent souvent : ils le font 50 % plus vite après ton cri."
+    ],
+    "major": [
+      "Utile si tu ramènes souvent la lame à travers un groupe.",
+      "Utile si tu touches plusieurs ennemis avec Carnage : l’impact te rend autant de PV qu’il en retire."
+    ]
+  },
+  "contre": [
+    "Garde 5 m de distance : sa hache porte à 4,5 m, et sans blessure elle ne se soigne plus.",
+    "Ne reste pas collé à tes alliés : chaque victime en plus accélère sa hache.",
+    "Garde un soin instantané ou une purge pour la fin de son ultime, qui coupe les soins 4,5 s."
+  ],
+  "duels": {
+    "doomfist": "Laisse-le venir. Il doit s’approcher pour chaque attaque, donc Carnage le touche à chaque fois.",
+    "hazard": "Frappe après sa garde, pas dedans. Au contact, tes blessures te soignent pendant tout l’échange.",
+    "junkrat": "Regarde le sol avant de crier, son piège te bloque 2,5 s. Évite les couloirs étroits et arrive par le côté.",
+    "moira": "Son drain compense tes blessures. Tranche après sa Volatilité, ou lance Massacre pour bloquer ses soins.",
+    "sierra": "Elle te touche pendant toute l’approche. Avance seulement par les coins et avec le cri.",
+    "sombra": "Elle s’échappe avec son transducteur. Reste avec tes soutiens et prends une autre cible.",
+    "winston": "Entre dans la bulle et tranche, c’est ta distance. Garde le cri pour le suivre quand il saute.",
+    "wrecking-ball": "Blesse-le pendant qu’il passe : il saigne même en fuyant. Mets-toi près de tes soutiens."
+  },
+  "etiquettes": [
+    "vitesse-equipe",
+    "anti-soin",
+    "auto-soin",
+    "degats-zone"
+  ]
+}

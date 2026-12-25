@@ -1,0 +1,87 @@
+{
+  "id": "ana",
+  "empreinte": "6ba0851be2cb",
+  "essentiel": {
+    "plan": "Soigne de très loin, et garde ta grenade et ta fléchette pour l’action qui décide du combat.",
+    "force": "Ta grenade coupe tous les soins ennemis pendant 3 s et augmente de 50 % ceux de tes alliés.",
+    "erreur": "Lancer la fléchette au premier venu : sans elle, plus rien n’arrête un plongeur pendant 14 s."
+  },
+  "difficulte": {
+    "note": 3,
+    "raison": "Tu dois viser pour soigner comme pour te défendre, et tu n’as aucun déplacement."
+  },
+  "jeu": {
+    "placement": "Place-toi loin derrière ton tank, avec une vue sur toute ton équipe. Garde un abri à un pas de toi, car tu n’as que tes jambes pour fuir.",
+    "cibles": "Tire d’abord sur l’allié qui prend les coups. Ta grenade vise le groupe ennemi qui a besoin de soins, surtout son tank.",
+    "ultime": "Donne le nanoboost à un allié déjà en train d’attaquer : il inflige 50 % de dégâts en plus et en subit 50 % de moins pendant 8 s. Il rend aussi 250 PV, donc il peut sauver une cible presque morte."
+  },
+  "enchainements": [
+    {
+      "nom": "Endormir puis couper les soins",
+      "etapes": [
+        "Fléchette hypodermique",
+        "Grenade biotique",
+        "Fusil biotique"
+      ],
+      "but": "La cible endormie ne peut pas esquiver la grenade ; préviens ton équipe, car elle se réveille aussitôt et doit tomber sans soins."
+    },
+    {
+      "nom": "Sauvetage",
+      "etapes": [
+        "Grenade biotique",
+        "Fusil biotique"
+      ],
+      "but": "La grenade rend 90 PV et tes tirs suivants soignent 50 % de plus pendant 3 s."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Tire sans lunette de près et avec la lunette de loin. Chaque tir rend 75 PV à un allié ou retire 75 PV à un ennemi.",
+      "erreur": "Rester l’œil dans la lunette quand un ennemi arrive derrière toi."
+    },
+    {
+      "usage": "Garde-la pour un plongeur ou un ultime qui dure. Une cible dort jusqu’à 5 s, un tank 3,5 s.",
+      "erreur": "La tirer sur une cible que tes alliés frappent déjà : elle se réveille aussitôt."
+    },
+    {
+      "usage": "Lance-la sur un groupe ennemi au moment où il s’engage, ou à tes pieds si tu es en danger. Un même lancer peut soigner tes alliés et priver l’ennemi de soins.",
+      "erreur": "La gaspiller pour rendre quelques PV alors que le combat n’a pas commencé."
+    },
+    {
+      "usage": "Choisis une cible à moins de 40 m qui a ses capacités prêtes. Annonce-le avant pour qu’elle avance.",
+      "erreur": "Booster un allié isolé ou qui recule : les 8 s passent sans dégâts."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu rates souvent la fléchette de peu : l’explosion ralentit et blesse autour de l’impact, même sans endormir.",
+      "Utile si un allié a besoin de rattraper ses cibles pendant ton ultime : vous gagnez tous deux 25 % de vitesse."
+    ],
+    "major": [
+      "Utile si les ennemis jouent groupés : la deuxième explosion ajoute 60 dégâts et 60 soins.",
+      "Utile si tu tires souvent à la lunette sur des ennemis : la tête compte alors comme un critique."
+    ]
+  },
+  "contre": [
+    "Attends que la fléchette parte dans le vide, puis plonge sur Ana : elle n’a plus aucun contrôle pour t’arrêter pendant 14 s.",
+    "Ne reste pas collé à tes alliés blessés : sa grenade couvre 4 m autour de l’impact.",
+    "Reste derrière un écran ou un mur : ils arrêtent sa fléchette et ses tirs. Coupe aussi la vue entre elle et son tank, car elle doit le voir pour le soigner."
+  ],
+  "duels": {
+    "anran": "Garde la fléchette jusqu’à ce qu’elle ait utilisé Flambée ondoyante, qui esquive tout. Mets la grenade à tes pieds et appelle un allié près de toi.",
+    "domina": "Lance la grenade par-dessus ses segments d’écran pour qu’elle touche Domina. Change ensuite d’angle pour tirer à côté de l’écran.",
+    "lucio": "Tu toucheras mal un héros aussi rapide. Garde la fléchette pour le tank qu’il accélère vers toi, pas pour lui.",
+    "reinhardt": "Vise au-dessus de son écran avec la grenade quand il avance. S’il charge vers toi, endors-le après un pas de côté.",
+    "roadhog": "Garde la grenade pour l’instant où il sort son inhalateur : ses 500 PV de soins tombent à zéro. Reste à plus de 20 m, hors de portée du crochet.",
+    "torbjorn": "Casse sa tourelle de loin avec la lunette. Endors-le quand il active Surcharge : il en perd presque toute la durée.",
+    "winston": "Endors-le pendant son saut, avant qu’il pose la bulle. Si elle est posée, tire depuis l’intérieur, car le dôme arrête la fléchette venue de dehors.",
+    "wuyang": "Change de cachette après chaque soin, car il guide ses orbes derrière les coins. Demande à un allié mobile d’aller le chercher."
+  },
+  "etiquettes": [
+    "anti-soin",
+    "controle",
+    "soin-cible",
+    "amplification",
+    "tir-instantane"
+  ]
+}

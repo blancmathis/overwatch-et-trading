@@ -1,0 +1,99 @@
+{
+  "id": "shion",
+  "empreinte": "9f00f4322e7b",
+  "essentiel": {
+    "plan": "Arrive à moto par un côté, tire Exécution au contact et sors avec l’esquive.",
+    "force": "Exécution fait jusqu’à 140 dégâts d’un coup, toutes les 5 s.",
+    "erreur": "Arriver de face, moteur rugissant, devant toute l’équipe."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "Viser de près est simple, mais il faut garder une sortie."
+  },
+  "jeu": {
+    "placement": "Fais le tour avec la moto derrière les bâtiments. Descends à un coin, à quelques mètres de la cible.",
+    "cibles": "Cherche un héros lent ou perché qui ne t’a pas vue. Un tank large est aussi une bonne cible si ton équipe est là.",
+    "ultime": "Satsuriku donne trois ruées de 12 m en 6 s. Garde la dernière pour sortir ou pour rattraper le blessé."
+  },
+  "enchainements": [
+    {
+      "nom": "Moto et rafale",
+      "etapes": [
+        "Folle virée",
+        "Exécution",
+        "Pistolets kira"
+      ],
+      "but": "La moto lancée blesse la cible, la rafale en X la finit."
+    },
+    {
+      "nom": "Échange protégé",
+      "etapes": [
+        "Esquive",
+        "Exécution",
+        "Pistolets kira"
+      ],
+      "but": "L’esquive donne 75 PV de surplus pendant que tu tires."
+    },
+    {
+      "nom": "Chasse",
+      "etapes": [
+        "Satsuriku",
+        "Exécution"
+      ],
+      "but": "Tes ruées usent le groupe, Exécution finit celui qui reste."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Tire vite de près, à la tête. Continue pendant qu’Exécution recharge.",
+      "erreur": "Tirer de trop loin : les balles tombent de 38 à 11."
+    },
+    {
+      "usage": "Reste collée et vise le torse. Garde la touche si la cible est un peu loin, la croix se resserre.",
+      "erreur": "La lancer sur un héros invulnérable ou qui bloque."
+    },
+    {
+      "usage": "Descends en lançant la moto sur la cible : 130 dégâts au sol. Sinon, roule pour fuir.",
+      "erreur": "La lancer trop tôt, puis finir l’attaque à pied."
+    },
+    {
+      "usage": "Passe à travers un tir et remets-toi à couvert. Elle te porte à 8 m.",
+      "erreur": "L’utiliser pour entrer, sans rien pour sortir."
+    },
+    {
+      "usage": "Change de cible entre deux ruées. Les coups frappent large, vise le groupe.",
+      "erreur": "Brûler les trois ruées dans la même direction."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu meurs juste après l’esquive.",
+      "Utile si tu gardes Exécution pour finir : elle fait 20 % de plus sous la moitié des PV."
+    ],
+    "major": [
+      "Utile si tu reviens souvent presque morte : la moto te soigne.",
+      "Utile si tu veux un bonus sans rien activer : tu cumules les passifs des autres sous-rôles de dégâts."
+    ]
+  },
+  "contre": [
+    "Écoute la moto : quand elle arrive, recule vers ton équipe.",
+    "Garde une esquive ou un blocage pour sa rafale toutes les 5 s.",
+    "Après la moto, elle attend 15 s : c’est là qu’il faut la poursuivre."
+  ],
+  "duels": {
+    "anran": "Elle esquive toute ta rafale avec sa flambée. Attends qu’elle l’utilise, tire ensuite.",
+    "baptiste": "Tire avant qu’il jette son champ. Vise le générateur s’il est posé, puis lui.",
+    "echo": "Attends qu’elle se pose, puis Exécution. Tes pistolets la suivent en planeur.",
+    "mauga": "Tourne autour de lui et tire dans son dos. Repars à moto quand il se soigne.",
+    "pharah": "Tire quand elle descend, tes pistolets touchent tout de suite. Reste sous un toit entre deux salves.",
+    "vendetta": "Ne tire pas dans sa posture. Attends qu’elle attaque, puis contourne-la avec l’esquive.",
+    "venture": "Garde Exécution pour la sortie du sol. Écarte-toi de l’endroit où Venture va surgir.",
+    "widowmaker": "La moto s’entend de loin. Arrive par l’intérieur ou attends qu’un allié la distraie."
+  },
+  "etiquettes": [
+    "tir-instantane",
+    "grande-mobilite",
+    "anti-air",
+    "degats-zone"
+  ]
+}

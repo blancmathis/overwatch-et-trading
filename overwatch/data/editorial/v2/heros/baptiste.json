@@ -1,0 +1,98 @@
+{
+  "id": "baptiste",
+  "empreinte": "4a0ea3a43280",
+  "essentiel": {
+    "plan": "Tiens une position avec ton groupe et garde le Champ d’immortalité pour le coup qui tue.",
+    "force": "Le champ empêche tes alliés de tomber sous 25 % de leurs PV pendant environ 5 s.",
+    "erreur": "Poser le champ à la vue de tous : l’ennemi détruit ses 150 PV en un instant."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "Le kit est clair, mais tu dois alterner tirs et soins et bien choisir l’instant du champ."
+  },
+  "jeu": {
+    "placement": "Reste au milieu de ton groupe, à moins de 12 m de lui pour que la salve touche tout le monde. Monte sur un toit bas avec les exo-bottes quand on te cherche.",
+    "cibles": "Tes projectiles de soin explosent : vise le sol entre deux alliés blessés. Entre deux soins, tire sur l’ennemi le plus exposé.",
+    "ultime": "Pose la matrice dans l’axe où ton équipe tire déjà. Elle double les dégâts et les soins des projectiles qui la traversent pendant 10 s."
+  },
+  "enchainements": [
+    {
+      "nom": "Tir amplifié",
+      "etapes": [
+        "Matrice amplificatrice",
+        "Bio-lanceur",
+        "Bio-lanceur"
+      ],
+      "but": "Tes rafales et tes soins comptent double à travers la matrice."
+    },
+    {
+      "nom": "Sauver le groupe",
+      "etapes": [
+        "Champ d’immortalité",
+        "Salve régénérante"
+      ],
+      "but": "Le champ empêche la mort, puis la salve soigne deux fois plus ceux qui sont sous la moitié."
+    },
+    {
+      "nom": "Prendre de la hauteur",
+      "etapes": [
+        "Exo-bottes",
+        "Bio-lanceur"
+      ],
+      "but": "Tu esquives un héros de mêlée et tu continues de tirer."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Alterne une rafale sur l’ennemi et un soin sur tes alliés. Les deux armes ont leurs propres munitions.",
+      "erreur": "Soigner sans jamais tirer : tu laisses passer des dégâts gratuits."
+    },
+    {
+      "usage": "Attends que deux alliés soient touchés, dont un sous la moitié de ses PV : le soin immédiat passe de 50 à 100.",
+      "erreur": "L’activer pour toi seul au début du combat."
+    },
+    {
+      "usage": "Lance le générateur derrière un mur ou un pilier, à moins de 6 m du groupe. Sors-le contre une élimination annoncée, pas contre des petits dégâts.",
+      "erreur": "L’utiliser pour gagner un peu de temps, puis manquer l’ultime qui suit, car il met 20 s à revenir."
+    },
+    {
+      "usage": "Place-la face à un couloir long, avec tes tireurs derrière. Elle porte jusqu’à 35 m.",
+      "erreur": "La poser dans un endroit où ton groupe doit bouger tout de suite."
+    },
+    {
+      "usage": "Reste accroupi 0,7 s, puis saute sur un toit ou une caisse. Tu peux aussi esquiver une onde au sol.",
+      "erreur": "Sauter très haut à découvert devant un tireur."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si ton équipe sort souvent du champ ou joue dispersée.",
+      "Utile si tu attaques entre deux soins : après la salve, tu tires 20 % plus vite pendant 3 s."
+    ],
+    "major": [
+      "Utile si tu utilises souvent tes capacités : chacune lance jusqu’à trois tirs de 40 PV vers tes alliés.",
+      "Utile si des plongeurs te tuent souvent : tu ajoutes un déplacement horizontal."
+    ]
+  },
+  "contre": [
+    "Cherche le générateur des yeux dès qu’il part et tire dessus : il n’a que 150 PV.",
+    "Fais-lui poser le champ avec une fausse menace. Lance ton vrai ultime quand le champ s’éteint, après 5 s : il met 20 s à revenir.",
+    "Ne te bats pas devant sa matrice : recule derrière un mur pendant 10 s."
+  ],
+  "duels": {
+    "anran": "Mets la salve après le champ, car la brûlure continue quand il s’arrête. Saute sur un toit avec les exo-bottes : le Soufflet ne porte qu’à 10 m.",
+    "kiriko": "Elle vise la tête : ne reste pas immobile. Quand elle se téléporte près de toi, colle un allié et réponds à deux.",
+    "lucio": "Ne pose pas la matrice dès qu’il accélère son équipe. Attends la fin de son coup d’accélération, qui dure 3 s.",
+    "mauga": "Quand la cage tombe, jette le champ au pied de l’allié enfermé : il passe à travers la barrière. Tes balles, elles, sont arrêtées si tu tires de l’extérieur.",
+    "mercy": "Son partenaire est la vraie menace. Fais-le viser par ton équipe plutôt que de poursuivre Ange.",
+    "roadhog": "Dès que ton allié est accroché, lance le champ aux pieds de Chopper, là où l’allié arrive. Tire ensuite avec ton équipe : Chopper est à découvert.",
+    "torbjorn": "Casse la tourelle par rafales, à moins de 25 m pour garder tous tes dégâts. Reviens derrière un angle dès qu’elle te vise.",
+    "zarya": "Garde le champ pour son orbe à gravitons. Pose le générateur derrière un obstacle, à moins de 6 m des alliés attirés."
+  },
+  "etiquettes": [
+    "immortalite",
+    "soin-zone",
+    "amplification",
+    "tir-instantane"
+  ]
+}

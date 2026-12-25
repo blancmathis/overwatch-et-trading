@@ -1,0 +1,98 @@
+{
+  "id": "zenyatta",
+  "empreinte": "9ce75220ba2f",
+  "essentiel": {
+    "plan": "Pose la discorde sur la cible de ton équipe et l’harmonie sur celui qui avance.",
+    "force": "La discorde augmente de 30 % tous les dégâts que la cible reçoit, de n’importe qui.",
+    "erreur": "Rester devant sans protection : tu n’as aucune fuite."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "Tes orbes se posent facilement, mais tu dois viser juste et bien te placer."
+  },
+  "jeu": {
+    "placement": "Reste loin derrière ton tank, à moins de 40 m des deux équipes, dos à un mur. Garde un allié près de toi.",
+    "cibles": "Mets la discorde sur le héros que tout le monde peut toucher, souvent leur tank. Tire dessus en même temps.",
+    "ultime": "Transcendance soigne 400 PV par seconde pendant 6 s dans 10 m. Lance-la contre des dégâts qui durent ; une grosse explosion d’un seul coup peut tuer avant le soin."
+  },
+  "enchainements": [
+    {
+      "nom": "Cible marquée",
+      "etapes": [
+        "Orbe de discorde",
+        "Orbe de destruction"
+      ],
+      "but": "La discorde et une salve chargée font tomber très vite une cible lente."
+    },
+    {
+      "nom": "Repousser",
+      "etapes": [
+        "Coup de pied",
+        "Orbe de destruction"
+      ],
+      "but": "Ton coup de pied envoie le plongeur loin, puis tu tires."
+    },
+    {
+      "nom": "Soutien d’assaut",
+      "etapes": [
+        "Orbe d’harmonie",
+        "Orbe de discorde",
+        "Orbe de destruction"
+      ],
+      "but": "Un allié soigné, un ennemi affaibli : ton équipe gagne l’échange."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Tire à la tête d’une cible marquée. Charge cinq orbes derrière un coin, puis sors pour lâcher la salve.",
+      "erreur": "Tirer sur un écran pendant que la cible marquée est à côté."
+    },
+    {
+      "usage": "Change-la selon la cible de ton équipe. Elle tombe après 1,5 s sans vue, et tu ne peux pas la remettre sur la même cible pendant 6 s.",
+      "erreur": "La laisser sur un ennemi parti."
+    },
+    {
+      "usage": "Pose-la avant que l’allié soit blessé, elle soigne 35 PV par seconde. Passe-la à celui qui est visé.",
+      "erreur": "La laisser toujours sur le tank plein de vie."
+    },
+    {
+      "usage": "Entre au milieu de tes alliés au bon moment. Tu ne peux pas mourir et tu cours deux fois plus vite.",
+      "erreur": "L’ouvrir seul pour fuir, loin de l’équipe."
+    },
+    {
+      "usage": "Attends que le plongeur soit tout près. Le coup fait 60 dégâts et le repousse nettement.",
+      "erreur": "Donner le coup vers ton propre soutien."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu te bats beaucoup contre la cible marquée.",
+      "Utile si tu veux voir par-dessus un écran : tu peux flotter jusqu’à 3 s."
+    ],
+    "major": [
+      "Utile si tu gagnes surtout par tes salves chargées.",
+      "Utile si deux alliés prennent des dégâts en même temps : tu poses deux orbes, mais chacun soigne à 70 %."
+    ]
+  },
+  "contre": [
+    "Plonge-le tôt, il marche et n’a que 250 PV.",
+    "Casse la vue plus de 1,5 s pour perdre sa discorde : il ne peut pas te la remettre avant 6 s.",
+    "Pendant sa Transcendance, arrête de taper et recule 6 s, ou garde un gros coup unique."
+  ],
+  "duels": {
+    "jetpack-cat": "Elle attaque d’en haut. Marque-la dès que tu la vois et colle un tireur allié.",
+    "kiriko": "Le suzu efface la discorde, et tu ne peux pas la remettre sur la même cible pendant 6 s. Marque tout de suite un autre ennemi.",
+    "lifeweaver": "Il peut soigner ta cible ou la tirer à lui. Marque-le lui-même, ou un ennemi à plus de 30 m de lui.",
+    "mauga": "Il n’a pas d’écran pour cacher la discorde. Appelle tout le monde sur lui.",
+    "mercy": "Elle soigne et bouge plus que toi. Marque son tireur et frappe-le avec ton équipe.",
+    "ramattra": "Marque-le et tire pendant qu’il avance. Recule tôt, sa forme de némésis dure 8 s.",
+    "reinhardt": "Pose la discorde au moment où il baisse l’écran : elle reste même s’il le relève. Charge une salve et tire quand il frappe.",
+    "roadhog": "Marque-le de loin, son soin ne suffit plus face à ton équipe. Son crochet s’arrête à 20 m, ta discorde porte à 40."
+  },
+  "etiquettes": [
+    "amplification",
+    "soin-cible",
+    "soin-zone",
+    "repousse"
+  ]
+}

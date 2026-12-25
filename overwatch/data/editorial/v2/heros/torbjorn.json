@@ -1,0 +1,98 @@
+{
+  "id": "torbjorn",
+  "empreinte": "615e947822b2",
+  "essentiel": {
+    "plan": "Mets la tourelle sur un angle utile, tire tes rivets à côté et active Surcharge quand on vient.",
+    "force": "Ta tourelle tire seule jusqu’à 40 m pendant que tu couvres un autre côté.",
+    "erreur": "Poser la tourelle devant, à découvert : elle n’a que 225 PV."
+  },
+  "difficulte": {
+    "note": 1,
+    "raison": "La tourelle vise pour toi et Surcharge te laisse survivre à une plongée."
+  },
+  "jeu": {
+    "placement": "Installe-toi derrière un coin avec la tourelle un peu à l’écart, pour qu’on ne puisse pas viser les deux. Déplace-la dès que le combat avance.",
+    "cibles": "Tire les rivets sur la cible que la tourelle touche déjà. De près, sors le tir court contre un tank.",
+    "ultime": "Cœur de magma pose dix flaques qui restent 10 s et font plus mal à l’armure. Couvre une porte, l’objectif ou les pieds d’un tank coincé."
+  },
+  "enchainements": [
+    {
+      "nom": "Double feu",
+      "etapes": [
+        "Déploiement de tourelle",
+        "Surcharge",
+        "Pistolet à rivets"
+      ],
+      "but": "La tourelle vise la cible, tu tires plus vite et tu tiens les coups."
+    },
+    {
+      "nom": "Zone interdite",
+      "etapes": [
+        "Cœur de magma",
+        "Pistolet à rivets"
+      ],
+      "but": "Ils traversent le magma ou reculent sous tes rivets."
+    },
+    {
+      "nom": "Défendre l’arrière",
+      "etapes": [
+        "Surcharge",
+        "Marteau de forge"
+      ],
+      "but": "Tu cours vers le plongeur avec du surplus et tu frappes au marteau."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "De loin, vise un peu au-dessus et devant : le rivet tombe. De près, passe au tir large, 125 dégâts au mieux.",
+      "erreur": "Tirer court à dix mètres, tout se disperse."
+    },
+    {
+      "usage": "Répare la tourelle entre deux combats. Frappe un ennemi seulement s’il est collé et que tu recharges.",
+      "erreur": "Rester à réparer pendant que l’équipe perd le combat."
+    },
+    {
+      "usage": "Change-la de place après chaque combat. Hors combat, elle revient en 5 s, sinon en 12 s.",
+      "erreur": "La laisser au même endroit toute la partie."
+    },
+    {
+      "usage": "Active-la au premier coup sérieux ou pour attaquer. Tu gagnes 100 PV, de la vitesse et de la cadence pendant 6 s.",
+      "erreur": "L’activer pour marcher vers le combat."
+    },
+    {
+      "usage": "Jette plusieurs flaques côte à côte pour fermer un passage. Garde-en pour la sortie.",
+      "erreur": "Tout verser au même endroit : deux flaques superposées ne font pas plus de dégâts."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu te déplaces souvent marteau en main.",
+      "Utile si tu te bats au milieu de ton ultime : Cœur de magma active aussi Surcharge."
+    ],
+    "major": [
+      "Utile si l’on casse souvent ta tourelle : tu la lances 25 % plus loin, même au mur ou au plafond.",
+      "Utile si tu attaques à côté d’elle et veux un gros pic pendant 5 s."
+    ]
+  },
+  "contre": [
+    "Casse la tourelle d’abord, de loin, depuis un angle où il ne te voit pas.",
+    "Fuis pendant Surcharge et reviens après 6 s, il en attend ensuite 10.",
+    "Ne traverse pas le magma, surtout avec un tank en armure."
+  ],
+  "duels": {
+    "ana": "Elle tire hors de ta portée utile. Mets la tourelle sur son chemin de sortie et passe par un côté.",
+    "juno": "Son équipe traverse trop vite ton angle. Place la tourelle plus en arrière et garde le magma pour l’entrée.",
+    "lifeweaver": "Il retire la cible que tu allais finir. Vise-le lui ou frappe après l’emprise.",
+    "mauga": "Du magma sous ses pieds, son armure fond. Écarte-toi de l’axe de sa charge.",
+    "mercy": "Son tireur amplifié casse la tourelle de loin. Pose-la derrière un coin, pour qu’il doive s’approcher avant de la voir.",
+    "reinhardt": "Jette le magma sur les côtés de son écran ou par-dessus, car l’écran arrête ce qui arrive de face. La tourelle use l’écran pendant qu’il avance.",
+    "roadhog": "Garde la tourelle à plus de 20 m de lui. Surcharge si tu es accroché, elle t’ajoute 100 PV.",
+    "winston": "Mets la tourelle près de tes soutiens, elle le vise à l’atterrissage. Surcharge et tir court sur lui."
+  },
+  "etiquettes": [
+    "tourelle",
+    "degats-zone",
+    "auto-soin",
+    "anti-air"
+  ]
+}

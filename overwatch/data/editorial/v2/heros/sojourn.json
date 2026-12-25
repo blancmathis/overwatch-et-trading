@@ -1,0 +1,95 @@
+{
+  "id": "sojourn",
+  "empreinte": "319c2ec580cf",
+  "essentiel": {
+    "plan": "Tire sur le tank pour charger, puis lâche le tir puissant sur une tête.",
+    "force": "Le tir chargé fait jusqu’à 120 dégâts au corps et transperce les ennemis.",
+    "erreur": "Lâcher le tir puissant avec une petite charge."
+  },
+  "difficulte": {
+    "note": 3,
+    "raison": "Il faut suivre une cible, puis viser juste une seule fois."
+  },
+  "jeu": {
+    "placement": "Tiens une distance moyenne avec un coin ou un muret. Glisse pour changer d’angle entre deux tirs chargés.",
+    "cibles": "Charge sur la plus grosse cible, puis cherche un soutien ou un héros en l’air. Prends la ligne où deux ennemis se suivent.",
+    "ultime": "Surcadençage charge le canon tout seul pendant 8 s. Monte sur une hauteur d’abord, puis enchaîne tir sur tir."
+  },
+  "enchainements": [
+    {
+      "nom": "Charge et tir",
+      "etapes": [
+        "Canon électrique",
+        "Tacle",
+        "Canon électrique"
+      ],
+      "but": "Tu charges, tu glisses pour changer d’angle et tu tires quand la cible te cherche encore."
+    },
+    {
+      "nom": "Zone et finition",
+      "etapes": [
+        "Tir disruptif",
+        "Canon électrique"
+      ],
+      "but": "L’explosion retient ou use la cible, puis le tir chargé la finit."
+    },
+    {
+      "nom": "Série",
+      "etapes": [
+        "Surcadençage",
+        "Tacle",
+        "Canon électrique"
+      ],
+      "but": "Le tacle te donne un nouvel angle pour plusieurs tirs forts."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Garde la détente sur un tank jusqu’à la pleine énergie. Cherche ensuite la tête d’une cible fragile pour le tir puissant.",
+      "erreur": "Viser une petite cible avec la rafale quand un tank est devant."
+    },
+    {
+      "usage": "Annule la glissade par un saut pour monter ; avec Bipropulseurs, ce saut part sur le côté. Elle te sort aussi d’une plongée.",
+      "erreur": "Glisser vers l’ennemi, puis attendre 7 s."
+    },
+    {
+      "usage": "Pose l’explosion sur un soutien ou une sortie, elle dure 3,5 s. Un écran arrête le projectile, mais la zone blesse aussi ceux qui sont derrière.",
+      "erreur": "L’envoyer sur un héros rapide qui la quitte tout de suite."
+    },
+    {
+      "usage": "Active-le avec une cible en vue, car il part immédiatement. Reste mobile entre deux tirs.",
+      "erreur": "Le lancer pendant qu’ils sont derrière un écran."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu charges beaucoup de tirs pendant ton ultime : ton énergie monte de 50 points de plus.",
+      "Utile si tu utilises Tir disruptif pour tenir une cible."
+    ],
+    "major": [
+      "Utile si tu veux un tir chargé dès la fin de ta glissade.",
+      "Utile si tu veux un tacle pour attaquer et un pour fuir : tu en as deux, mais ils mettent 2 s de plus à revenir."
+    ]
+  },
+  "contre": [
+    "Casse la vue quand son canon a eu le temps de charger, et reviens après 9 s.",
+    "Attaque-la à la fin de sa glissade : sans Bipropulseurs, elle attend 7 s la suivante.",
+    "Ne marche pas en file derrière ton tank, son tir traverse."
+  ],
+  "duels": {
+    "echo": "Vise-la quand elle plane droit. Un mur te cache de ses bombes collantes.",
+    "genji": "Tire quand sa riposte est finie. Garde l’énergie, elle attend 9 s.",
+    "lifeweaver": "Il retire ta cible. Tire sur lui, ou sur l’allié qu’il vient de ramener.",
+    "reaper": "Glisse dès qu’il apparaît, puis tire de loin. Au-delà de 20 m, ses fusils perdent plus des deux tiers de leurs dégâts.",
+    "roadhog": "Charge sur lui, il est immense. Reste au-delà de 20 m et garde la glissade pour le crochet.",
+    "tracer": "À pleine charge, un tir à la tête fait 180 dégâts et l’élimine d’un coup. Tire après son dernier transfert.",
+    "winston": "Ne glisse pas avant son saut. Glisse après, il attend alors 5 s.",
+    "wrecking-ball": "Il va trop vite. Charge dessus quand il s’arrête, puis tire sur un autre."
+  },
+  "etiquettes": [
+    "tir-instantane",
+    "degats-zone",
+    "grande-mobilite",
+    "anti-air"
+  ]
+}

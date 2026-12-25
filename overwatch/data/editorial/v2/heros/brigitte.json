@@ -1,0 +1,100 @@
+{
+  "id": "brigitte",
+  "empreinte": "7f0fa4c22eed",
+  "essentiel": {
+    "plan": "Reste collée à tes alliés fragiles, frappe pour les soigner et repousse ceux qui plongent.",
+    "force": "Chaque coup de fléau soigne les alliés jusqu’à 20 m pendant que tu te bats.",
+    "erreur": "Charger seule dans l’équipe adverse : ton bouclier n’a que 300 PV."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "Les soins viennent en frappant, mais il faut savoir quand avancer et quand rester."
+  },
+  "jeu": {
+    "placement": "Tiens-toi entre ton autre soutien et l’ennemi, à portée de fléau du couloir. Suis ton tank quand il avance au contact.",
+    "cibles": "Frappe le premier ennemi à 6 m, peu importe lequel : c’est le coup qui soigne. Garde le fléau cinglant pour les plongeurs.",
+    "ultime": "Lance Ralliement avant l’assaut, pas après : le surplus de PV monte peu à peu jusqu’à 100 par allié. Pendant ces 10 s, ton bouclier passe à 750 PV et chaque charge étourdit."
+  },
+  "enchainements": [
+    {
+      "nom": "Arrêter un plongeur",
+      "etapes": [
+        "Charge de bouclier",
+        "Fléau à réaction",
+        "Fléau cinglant"
+      ],
+      "but": "Tu le bouscules, tu soignes en frappant, puis tu l’envoies loin de ton allié."
+    },
+    {
+      "nom": "Assaut de Ralliement",
+      "etapes": [
+        "Ralliement",
+        "Charge de bouclier",
+        "Fléau à réaction"
+      ],
+      "but": "La charge étourdit pendant l’ultime et ton groupe avance avec du surplus de PV."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Frappe à 6 m, plus loin que la mêlée normale. Touche régulièrement pour garder les soins actifs.",
+      "erreur": "Taper dans un écran : aucun ennemi touché, donc aucun soin."
+    },
+    {
+      "usage": "Envoie-le avant que l’allié soit en danger, car il rend 100 PV en 2 s après les 25 du début. Garde une charge pour l’urgence.",
+      "erreur": "Lancer les trois charges sur la même cible d’un seul coup."
+    },
+    {
+      "usage": "Repousse un ennemi jusqu’à 20 m de toi, surtout celui qui saute sur ton soutien. Le coup déclenche aussi Inspiration.",
+      "erreur": "Pousser un ennemi blessé hors de portée de ton équipe."
+    },
+    {
+      "usage": "Lève-le pour traverser un couloir ou arrêter un gros projectile. Baisse-le dès que tu peux frapper.",
+      "erreur": "Le laisser casser : tu perds aussi ta charge pendant 5 s."
+    },
+    {
+      "usage": "Sers-t’en pour bousculer un plongeur ou pour rejoindre un allié. Elle demande que le bouclier soit levé.",
+      "erreur": "L’utiliser pour entrer, puis n’avoir rien pour revenir."
+    },
+    {
+      "usage": "Active-le juste avant le contact, avec tes alliés à moins de 8 m. Profite de la vitesse pour avancer la première.",
+      "erreur": "L’activer quand la moitié de ton équipe est morte."
+    },
+    {
+      "usage": "C’est ton soin de groupe : un seul coup suffit à le déclencher pour 4 s. Touche donc un ennemi au moins toutes les 4 s.",
+      "erreur": "Rester derrière sans frapper : il ne te reste que tes modules pour soigner."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu frappes tout le temps au contact : tes modules reviennent plus vite.",
+      "Utile si tu touches souvent au fléau de loin : Inspiration dure alors 3 s de plus."
+    ],
+    "major": [
+      "Utile si tu dois soigner tout de suite : la charge rend les soins d’Inspiration instantanés et te donne 25 % de vitesse.",
+      "Utile si la carte est étroite : projeter l’ennemi contre un mur ajoute 60 dégâts."
+    ]
+  },
+  "contre": [
+    "Garde plus de 6 m de distance : son fléau ne te touche plus. Pour lancer ses soins de groupe, il ne lui reste que le fléau cinglant et la charge.",
+    "Casse son bouclier de 300 PV avant de t’engager, elle perd aussi sa charge.",
+    "Attaque l’allié le plus loin d’elle : son bouclier et son fléau ne couvrent qu’un petit espace."
+  ],
+  "duels": {
+    "dva": "Envoie le fléau cinglant sur le méca : la matrice ne l’arrête pas. Lève le bouclier contre ses micro-missiles.",
+    "freja": "Elle tire hors de ta portée. Reste derrière un mur avec tes alliés et demande un tir instantané contre elle.",
+    "junkrat": "Ne lève pas le bouclier de loin, ses grenades le cassent. Approche par un angle et reste en mouvement.",
+    "pharah": "Tu ne la toucheras pas. Lève le bouclier pour ton soutien et laisse les tireurs s’occuper d’elle.",
+    "ramattra": "Ses poings passent à travers ton bouclier, donc ne compte pas dessus. Repousse-le au fléau cinglant et recule pendant ses 8 s.",
+    "reaper": "Attends qu’il apparaisse, puis fléau cinglant. À distance, ses fusils font bien moins mal.",
+    "roadhog": "Envoie un module sur l’allié accroché tout de suite. Charge Chopper pour le gêner pendant qu’il tire.",
+    "zarya": "Repousse-la quand elle approche, car son rayon porte à 15 m. Ne frappe pas ses bulles : tu charges son arme."
+  },
+  "etiquettes": [
+    "ecran",
+    "repousse",
+    "soin-zone",
+    "soin-cible",
+    "controle"
+  ]
+}

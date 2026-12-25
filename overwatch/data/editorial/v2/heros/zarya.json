@@ -1,0 +1,98 @@
+{
+  "id": "zarya",
+  "empreinte": "3d43da3501a3",
+  "essentiel": {
+    "plan": "Prends des coups dans tes écrans, monte ton énergie et avance avec ton rayon.",
+    "force": "À pleine énergie, ton rayon passe de 95 à 175 dégâts par seconde.",
+    "erreur": "Mettre un écran quand personne ne tire : zéro énergie et une charge perdue."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "Le rayon est facile à tenir, tout se joue dans le moment des écrans."
+  },
+  "jeu": {
+    "placement": "Tiens-toi près de ton équipe, à moins de 15 m de l’ennemi, avec un coin pour attendre. Avance quand ton énergie est haute.",
+    "cibles": "Mets ton rayon sur leur tank, puis sur celui que ton allié blesse. Donne l’écran à l’allié qui se fait prendre.",
+    "ultime": "L’orbe attire et retient tout le monde pendant 4 s. Avant de le lancer, demande un autre ultime ou de gros dégâts à ton équipe."
+  },
+  "enchainements": [
+    {
+      "nom": "Charger l’arme",
+      "etapes": [
+        "Écran de particules",
+        "Écran généré",
+        "Canon à particules"
+      ],
+      "but": "Deux écrans pris sous le feu, puis un rayon bien plus fort : tes deux charges y passent."
+    },
+    {
+      "nom": "Puits et rayon",
+      "etapes": [
+        "Orbe à gravitons",
+        "Canon à particules"
+      ],
+      "but": "Ils sont tous dans la même zone, ton rayon les use à la suite."
+    },
+    {
+      "nom": "Entrée à deux",
+      "etapes": [
+        "Écran généré",
+        "Écran de particules"
+      ],
+      "but": "Ton allié plonge protégé, puis tu le rejoins sous ton propre écran."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Garde le rayon sur la cible, sans à-coups. Le tir explosif touche derrière un coin.",
+      "erreur": "Changer de cible à chaque seconde."
+    },
+    {
+      "usage": "Attends qu’on te tire vraiment dessus, ou l’effet qui va te bloquer. Tes deux charges sont partagées avec Écran généré.",
+      "erreur": "L’activer en marchant vers eux."
+    },
+    {
+      "usage": "Surveille l’allié qui part au contact ou que l’ennemi vise. Cet écran retire aussi l’anti-soin et les ralentissements.",
+      "erreur": "Garder les deux charges jusqu’à la fin du combat."
+    },
+    {
+      "usage": "Lance-le sur un groupe collé ou dans un coin. Ton équipe doit pouvoir tirer aussitôt.",
+      "erreur": "Le lancer pour attraper un seul héros."
+    },
+    {
+      "usage": "Regarde ta jauge avant de t’engager. Haute, tu mènes ; basse, tu attends un écran.",
+      "erreur": "Avancer avec peu d’énergie en comptant sur ton arme."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu veux sauter plus haut avec ton tir explosif.",
+      "Utile si tu protèges un allié qui doit fuir : sous ton écran, il se régénère et court 15 % plus vite."
+    ],
+    "major": [
+      "Utile si tu tires pendant tes écrans : ton rayon ajoute alors de l’énergie.",
+      "Utile si l’ennemi se tient en ligne : ton rayon le traverse."
+    ]
+  },
+  "contre": [
+    "Cesse de tirer dès qu’une bulle apparaît, elle ne dure que 2,25 s.",
+    "Regarde si elle brille : plus elle brille, plus elle a d’énergie, et tu dois rester à plus de 15 m.",
+    "Combats-la quand ses deux bulles sont utilisées."
+  ],
+  "duels": {
+    "baptiste": "Son champ sauve l’équipe dans ton orbe. Fais-le utiliser avant, puis lance ton ultime.",
+    "brigitte": "Elle te repousse à chaque fois. Attends son fléau cinglant, puis avance derrière une bulle.",
+    "doctrine": "Il reste hors de ta portée. Prends son tank et mets un écran sur l’allié que son équipe vise.",
+    "genji": "Garde ton rayon sur lui, sa riposte ne le renvoie pas. Mets une bulle sur le soutien qu’il plonge.",
+    "hanzo": "Ses flèches te chargent. Mets ton écran quand il te vise dans le couloir, puis avance.",
+    "symmetra": "Son rayon monte en puissance même sur tes écrans. Approche seulement avec beaucoup d’énergie, ou change d’angle.",
+    "widowmaker": "Mets l’écran sur celui qu’elle vise. Approche par les intérieurs, elle charge ton arme.",
+    "wrecking-ball": "Mets l’écran sur l’allié qu’il va percuter : il bloque le choc et te donne de l’énergie. Ton rayon le suit pendant qu’il repart."
+  },
+  "etiquettes": [
+    "ecran",
+    "controle",
+    "purge",
+    "degats-zone"
+  ]
+}

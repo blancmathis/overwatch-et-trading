@@ -1,0 +1,94 @@
+{
+  "id": "symmetra",
+  "empreinte": "800d8b55f19b",
+  "essentiel": {
+    "plan": "Charge ton rayon sur un écran ou un tank et garde tes tourelles sur le chemin d’entrée.",
+    "force": "Ton rayon monte de 60 à 180 dégâts par seconde tant qu’il touche.",
+    "erreur": "Attaquer de loin sans rayon chargé, avec 12 m de portée."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "Le rayon demande peu de visée, mais il faut un plan avec le téléporteur et les tourelles."
+  },
+  "jeu": {
+    "placement": "Joue les intérieurs et les coins, à moins de 12 m du passage. Cache le téléporteur de sortie.",
+    "cibles": "Commence par l’écran ou le tank pour monter ton rayon, puis glisse sur une cible plus fragile. Aux longues distances, tire l’orbe chargé.",
+    "ultime": "Pose l’Écran photonique, 4000 PV, pour couper la carte en deux. Il protège une avance, un retour sur l’objectif ou bloque un ultime de tir."
+  },
+  "enchainements": [
+    {
+      "nom": "Tourelles et rayon",
+      "etapes": [
+        "Tourelle sentinelle",
+        "Projecteur à photons"
+      ],
+      "but": "L’ennemi ralenti reste plus longtemps dans ton rayon."
+    },
+    {
+      "nom": "Arrivée groupée",
+      "etapes": [
+        "Téléporteur",
+        "Tourelle sentinelle",
+        "Projecteur à photons"
+      ],
+      "but": "Le téléporteur amène ton tank, tes tourelles et toi au même endroit."
+    },
+    {
+      "nom": "Passage protégé",
+      "etapes": [
+        "Écran photonique",
+        "Téléporteur"
+      ],
+      "but": "L’écran cache les tirs pendant que ton équipe traverse."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Garde le contact deux secondes sans décrocher. Charge un orbe quand la cible est hors de portée.",
+      "erreur": "Changer sans cesse de cible et rester au premier niveau."
+    },
+    {
+      "usage": "Place-les loin les unes des autres, derrière un coin ou en hauteur. Chacune ralentit de 15 %, trois ensemble pèsent beaucoup.",
+      "erreur": "Les coller toutes au même endroit, elles n’ont que 40 PV chacune."
+    },
+    {
+      "usage": "Prépare l’arrivée derrière un mur et préviens l’équipe. Il reste 10 s.",
+      "erreur": "L’ouvrir au milieu d’eux sans que personne ne suive."
+    },
+    {
+      "usage": "Place-le en travers de leur ligne de tir. Il reste 12 s.",
+      "erreur": "Le poser derrière l’ennemi, il ne sert à personne."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu défends un point étroit.",
+      "Utile si tes cibles reculent hors du rayon : il va 20 % plus loin."
+    ],
+    "major": [
+      "Utile si ton équipe a besoin d’une protection qui avance.",
+      "Utile si tu te bats près de ton téléporteur : à moins de 10 m, tu reprends 20 points de bouclier par seconde."
+    ]
+  },
+  "contre": [
+    "Baisse ton écran devant elle : il charge son rayon.",
+    "Casse ses tourelles, 40 PV chacune, avant d’entrer.",
+    "Combats-la à plus de 12 m, son rayon s’arrête là."
+  ],
+  "duels": {
+    "ana": "Elle reste trop loin de ton rayon. Envoie un orbe chargé sur elle ou passe par un côté.",
+    "ashe": "Elle casse tes tourelles de loin. Cache-les et prends-la au téléporteur.",
+    "domina": "Ses segments d’écran chargent ton rayon. Finis à courte distance, mais jamais dos à un mur : ses Répulseurs t’y étourdiraient.",
+    "mauga": "Reste au bord de tes 12 m de portée, avec trois tourelles autour de toi. Elles le ralentissent pendant que ton rayon monte.",
+    "sigma": "Monte ton rayon sur son écran, puis passe à lui. Sa captation n’arrête pas le rayon.",
+    "widowmaker": "Reste à l’intérieur. Le téléporteur peut mener ton équipe derrière son perchoir.",
+    "wuyang": "Sa vague te repousse hors de portée. Attends-la derrière un coin, puis avance.",
+    "zarya": "Charge ton rayon avant de l’approcher et arrête-le pendant ses bulles. Elle reprend sinon de l’énergie."
+  },
+  "etiquettes": [
+    "tourelle",
+    "ecran",
+    "degats-zone",
+    "controle"
+  ]
+}

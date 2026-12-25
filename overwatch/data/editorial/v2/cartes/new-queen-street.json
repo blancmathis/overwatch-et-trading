@@ -1,0 +1,11 @@
+{
+  "id": "new-queen-street",
+  "lecture": "Le robot attend sur une place basse au centre, puis monte par des virages serrés vers le départ ennemi. L’équipe qui défend est donc presque toujours plus haut.",
+  "conseils": [
+    "Gagne le combat sur la place avant de pousser le robot.",
+    "Avant chaque virage, nettoie la hauteur ou envoie un héros mobile dessus.",
+    "Au point de passage, le robot s’arrête 12 s la première fois : regroupe-toi à ce moment.",
+    "En défense, bats-toi avant ce point de passage. S’il est franchi, l’ennemi revient de plus près."
+  ],
+  "source": "https://overwatchmaps.gg/new-queen-street"
+}

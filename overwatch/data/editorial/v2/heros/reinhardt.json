@@ -1,0 +1,98 @@
+{
+  "id": "reinhardt",
+  "empreinte": "249697c61cbc",
+  "essentiel": {
+    "plan": "Couvre l’approche avec l’écran, range-le au contact et tape tout le groupe.",
+    "force": "Chaque coup de marteau fait 100 dégâts à tous ceux qui sont devant toi.",
+    "erreur": "Charger loin de ton équipe : elle perd son écran et tu meurs seul."
+  },
+  "difficulte": {
+    "note": 1,
+    "raison": "Tenir l’écran et frapper s’apprend vite ; la charge demande de la retenue."
+  },
+  "jeu": {
+    "placement": "Avance de coin en coin, écran levé seulement quand on tire. Au contact, garde un mur sur un côté pour éviter d’être entouré.",
+    "cibles": "Frappe d’abord leur tank si ton équipe est derrière toi. Envoie la Frappe de feu sur les soutiens alignés.",
+    "ultime": "Choc sismique renverse 3 s tout ce qui est devant toi, jusqu’à 25 m. Attends que leur propre écran soit baissé ou cassé."
+  },
+  "enchainements": [
+    {
+      "nom": "Feu et marteau",
+      "etapes": [
+        "Frappe de feu",
+        "Marteau à réaction",
+        "Marteau à réaction"
+      ],
+      "but": "Le projectile use la ligne, le marteau finit ceux qui restent."
+    },
+    {
+      "nom": "Écran puis choc",
+      "etapes": [
+        "Écran",
+        "Choc sismique",
+        "Marteau à réaction"
+      ],
+      "but": "Tu avances protégé, tu les fais tomber et tu frappes au sol."
+    },
+    {
+      "nom": "Épingler",
+      "etapes": [
+        "Charge",
+        "Frappe de feu"
+      ],
+      "but": "Après le mur, la Frappe de feu part vers le reste du groupe."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Balaye large pour toucher deux ennemis. Un coup, un pas, regarde ton écran.",
+      "erreur": "Taper sans fin pendant que tes alliés prennent tous les tirs."
+    },
+    {
+      "usage": "Vise un ennemi tout près d’un mur, sur un trajet court : 300 dégâts. Elle peut aussi te ramener vite vers ton équipe.",
+      "erreur": "Partir de loin, vu de tous, sur 50 m."
+    },
+    {
+      "usage": "Tire dans un couloir, elle traverse les écrans et les ennemis. Garde une charge pour une cible blessée.",
+      "erreur": "Baisser l’écran devant un sniper pour la lancer."
+    },
+    {
+      "usage": "Lève-le par moments, puis laisse-le se refaire. Il a 1500 PV.",
+      "erreur": "Le tenir jusqu’à la casse : 5 s sans protection."
+    },
+    {
+      "usage": "Cache ton intention derrière l’écran et lance-le au sol à courte distance. Frappe d’abord le tank ou le soutien au milieu.",
+      "erreur": "Le lancer contre un écran levé : l’écran l’arrête."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu étourdis souvent : tu gardes alors trois Frappes de feu.",
+      "Utile si tu lèves souvent l’écran pour souffler : ta régénération démarre 75 % plus vite."
+    ],
+    "major": [
+      "Utile si l’ennemi vient te coller à l’écran : tu le repousses sans le baisser.",
+      "Utile si tes projectiles touchent souvent deux ennemis."
+    ]
+  },
+  "contre": [
+    "Prends de la hauteur ou vole, son marteau ne monte pas.",
+    "Tire sur l’écran à plusieurs dès qu’il avance, sans lui laisser de pause.",
+    "Reste loin des murs quand il range l’écran : c’est là que la charge tue."
+  ],
+  "duels": {
+    "doomfist": "Reste proche de tes soutiens et frappe à son atterrissage. Ne charge pas face à son direct : le choc vous renverse tous les deux.",
+    "dva": "Son méca se pose devant toi : marteau. La Frappe de feu, elle, peut s’effacer dans sa matrice.",
+    "echo": "Elle vole et tire par-dessus ton écran. Recule dans un bâtiment et fais-la venir.",
+    "hazard": "Laisse-le sauter, puis frappe-le dès qu’il est à 4 m. Lève l’écran pendant sa garde pour arrêter ses pointes.",
+    "moira": "Lève l’écran : son orbe ne touche pas tes alliés au travers. Charge après sa Volatilité, elle met 7 s à revenir.",
+    "pharah": "Lève ton écran au-dessus de l’équipe et passe sous les toits. Laisse tes tireurs la toucher.",
+    "torbjorn": "Ne marche pas dans le magma. Contourne la tourelle ou casse-la avec deux Frappes de feu.",
+    "zenyatta": "Sa discorde te fait subir 30 % de dégâts en plus. Garde un coin près de toi et charge-le s’il est seul."
+  },
+  "etiquettes": [
+    "ecran",
+    "controle",
+    "degats-zone"
+  ]
+}

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self'; img-src data:">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>À toi d’abord</title>
+<link rel="icon" href="data:,">
+<style>
+/*__page.css__*/
+/*__essais.css__*/
+</style>
+</head>
+<body>
+<div class="avis"><p>Un entraînement à lire un graphique. Ce n’est pas une prévision, et aucun ordre ne part d’ici.</p></div>
+<header>
+  <h1>À toi d’abord</h1>
+  <nav class="options" aria-label="Pages du carnet"><a href="index.html">En direct</a><a href="index.html#A-etude">Tests passés</a><a href="analyse.html">Dans sa tête</a><a href="#poste" aria-current="page">À toi d’abord</a></nav>
+</header>
+<main>
+  <noscript><p>Cette page a besoin de JavaScript pour dessiner le graphique.</p></noscript>
+  <ol class="marche" id="marche" aria-label="Les quatre étapes"></ol>
+  <section class="poste" id="poste" aria-label="Le graphique et l’essai">
+    <div class="voix" id="voix">
+      <div aria-live="polite" id="parole">
+        <p id="quand"></p>
+        <h2 id="pensee" tabindex="-1"></h2>
+        <p id="raison"></p>
+        <p id="erreur" role="alert" hidden></p>
+      </div>
+      <div class="commandes" id="commandes"></div>
+    </div>
+    <div class="graphe">
+      <div class="tete-graphe">
+        <p id="lecture"></p>
+        <div class="zoom">
+          <button type="button" class="texte" id="recaler" hidden>Revenir à la fin</button>
+          <button type="button" class="carre" id="moins" aria-label="Voir plus large"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12"/></svg></button>
+          <button type="button" class="carre" id="plus" aria-label="Voir de plus près"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12M12 6v12"/></svg></button>
+        </div>
+      </div>
+      <div class="cadre" id="cadre"><canvas id="toile" tabindex="0" role="img" aria-describedby="aide-graphe"></canvas></div>
+      <p class="aide" id="aide-graphe"></p>
+      <p class="legende" id="legende" hidden><span><i class="moi"></i>Toi</span><span><i class="lui"></i>Le bot</span><span>Touche un indice pour l’éclairer.</span></p>
+    </div>
+    <aside class="panneau" id="panneau" aria-label="L’essai"></aside>
+  </section>
+  <section class="avenir" id="reflexions" aria-label="Ce que le bot en pense" hidden></section>
+  <section class="cahier" id="cahier" aria-labelledby="t-cahier" hidden>
+    <h2 id="t-cahier">Ton carnet</h2>
+    <div id="bilan"></div>
+    <div id="essais"></div>
+  </section>
+</main>
+<footer><p id="pied">Les cours viennent de Binance, sans compte ni clé. Tes essais restent sur ce Mac.</p></footer>
+<script>
+"use strict";
+/*__outils.js__*/
+/*__noyau.js__*/
+/*__lexique.js__*/
+/*__essais.js__*/
+</script>
+</body>
+</html>

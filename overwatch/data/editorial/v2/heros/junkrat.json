@@ -1,0 +1,98 @@
+{
+  "id": "junkrat",
+  "empreinte": "1e8d8fed2032",
+  "essentiel": {
+    "plan": "Remplis un passage de grenades, garde une mine pour toi et une pour l’ennemi.",
+    "force": "Une grenade directe fait 125 dégâts, une mine jusqu’à 120.",
+    "erreur": "Rester au milieu d’un espace ouvert face à un tireur lointain."
+  },
+  "difficulte": {
+    "note": 1,
+    "raison": "Tu fais des dégâts sans viser juste, à condition de choisir un couloir."
+  },
+  "jeu": {
+    "placement": "Mets-toi derrière un angle, au-dessus ou à côté d’un passage étroit. Tire par-dessus les murs plutôt qu’à vue.",
+    "cibles": "Tes explosions cassent vite les écrans. Garde le piège et les mines pour le héros rapide qui vient te chercher.",
+    "ultime": "Fais grimper le Pneumastic sur un toit et tombe sur la cible. Il a 100 PV et 10 s, donc évite la route directe."
+  },
+  "enchainements": [
+    {
+      "nom": "Mine puis grenade",
+      "etapes": [
+        "Mine incapacitante",
+        "Lance-grenades"
+      ],
+      "but": "La mine soulève la cible, la grenade l’attend à la retombée."
+    },
+    {
+      "nom": "Prison d’acier",
+      "etapes": [
+        "Piège d’acier",
+        "Mine incapacitante",
+        "Lance-grenades"
+      ],
+      "but": "Le piège bloque 2,5 s, tout le reste touche."
+    },
+    {
+      "nom": "Voler et tirer",
+      "etapes": [
+        "Mine incapacitante",
+        "Lance-grenades",
+        "Lance-grenades"
+      ],
+      "but": "Ta propre mine ne te blesse pas : elle te lance au-dessus d’eux."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Vise le sol ou un mur pour faire rebondir. De près, cherche le tir direct.",
+      "erreur": "Tirer en l’air sur un héros volant."
+    },
+    {
+      "usage": "Colle-la à tes pieds pour fuir, ou jette-la sur la cible et déclenche tout de suite.",
+      "erreur": "Dépenser les deux mines en attaque."
+    },
+    {
+      "usage": "Cache-le derrière un coin, près d’un kit de soins ou sur ton propre chemin de fuite.",
+      "erreur": "Le poser au milieu de la route, où tout le monde le voit."
+    },
+    {
+      "usage": "Appelle-le hors de vue et passe par les hauteurs. Déclenche dès que deux ennemis sont à moins de 3 m.",
+      "erreur": "Rouler tout droit vers cinq tireurs."
+    },
+    {
+      "usage": "Tes bombes de mort touchent à 2 m : elles punissent un héros de mêlée collé à toi. Si tu ne peux plus fuir, reste contre lui.",
+      "erreur": "Sauter exprès dans la foule pour ce petit bonus."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si l’ennemi voit venir ton pneu : tu peux l’accélérer, mais il fait alors moitié moins de dégâts.",
+      "Utile si tu utilises tes mines pour bouger : tu tires 35 % plus vite ensuite."
+    ],
+    "major": [
+      "Utile si tu finis souvent tes cibles à la mine.",
+      "Utile si tu vises des tirs directs : tes grenades vont 25 % plus vite."
+    ]
+  },
+  "contre": [
+    "Prends de la hauteur ou de la distance, ses grenades montent et voyagent mal.",
+    "Regarde le sol dans les coins : le piège a 100 PV, casse-le.",
+    "Tire sur le pneu, il n’a que 100 PV."
+  ],
+  "duels": {
+    "anran": "Mets ton piège sur le trajet de ses ruées. Garde une mine pour après sa flambée.",
+    "ashe": "Elle te tient à distance. Rejoins un intérieur, ou approche quand elle vient d’utiliser son canon scié.",
+    "brigitte": "Bombarde son bouclier de loin. Quand il casse, finis le groupe qu’elle protégeait.",
+    "emre": "Il tire de plus loin que toi. Tiens un angle fermé et laisse-le venir.",
+    "pharah": "Ne perds pas tes grenades vers le ciel. Reste sous un toit et tire sur ses alliés au sol.",
+    "tracer": "Garde une mine à tes pieds et déclenche-la quand elle arrive. Pose le piège derrière toi.",
+    "vendetta": "Attends-la derrière ton piège. Si elle vole jusqu’à son épée, saute avec une mine.",
+    "widowmaker": "Évite sa ligne de vue. Envoie le pneu ou une mine depuis un coin proche de son perchoir."
+  },
+  "etiquettes": [
+    "degats-zone",
+    "controle",
+    "repousse"
+  ]
+}

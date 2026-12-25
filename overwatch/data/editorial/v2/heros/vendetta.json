@@ -1,0 +1,104 @@
+{
+  "id": "vendetta",
+  "empreinte": "cf661e3695a0",
+  "essentiel": {
+    "plan": "Vole jusqu’à ta cible avec l’épée et frappe avant de toucher le sol : ce coup est déjà le coup vertical.",
+    "force": "Le coup vertical fait 120 dégâts, et ta posture retire 75 % des dégâts de face.",
+    "erreur": "Lancer l’épée sur une cible que toute son équipe entoure."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "L’enchaînement est clair, mais il faut choisir le moment et garder de l’énergie."
+  },
+  "jeu": {
+    "placement": "Approche derrière un tank ou par un petit côté. Reste à 15 m, la distance de ton lancer.",
+    "cibles": "Prends un soutien ou un sniper isolé. Laisse les volants et les héros à piège.",
+    "ultime": "Équarrisseuse charge en trois paliers, jusqu’à 400 dégâts et 24 m. Un palier complet demande que l’ennemi ne te voie pas ou soit retenu."
+  },
+  "enchainements": [
+    {
+      "nom": "Chasse",
+      "etapes": [
+        "Entaille fulgurante",
+        "Crocs palatins",
+        "Crocs palatins",
+        "Crocs palatins"
+      ],
+      "but": "Frappé en l’air, ton premier coup est le vertical ; les coups suivants finissent la cible."
+    },
+    {
+      "nom": "Bloquer et riposter",
+      "etapes": [
+        "Posture défensive",
+        "Projection de lame",
+        "Crocs palatins"
+      ],
+      "but": "Tu absorbes les tirs et tu réponds avec le projectile large."
+    },
+    {
+      "nom": "Ramasser un groupe",
+      "etapes": [
+        "Élan tournoyant",
+        "Crocs palatins",
+        "Crocs palatins",
+        "Crocs palatins"
+      ],
+      "but": "Le tour frappe tout le monde, puis tu finis le plus faible."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Compte tes coups : le troisième est le vertical, il porte plus loin. Garde une cible jusqu’au bout.",
+      "erreur": "Arrêter l’enchaînement avant le coup qui compte."
+    },
+    {
+      "usage": "Regarde le tireur le plus dangereux pendant ton approche. Lâche-la entre deux salves pour garder de l’énergie.",
+      "erreur": "La tenir vide, dos à un autre ennemi."
+    },
+    {
+      "usage": "Traverse un groupe serré ou rattrape une cible qui fuit. Il touche tout autour de toi, à 6,5 m.",
+      "erreur": "L’utiliser juste après l’épée lancée, et n’avoir plus de sortie."
+    },
+    {
+      "usage": "Lance-la derrière la cible ou sur une hauteur, puis vole. Tu peux aussi l’envoyer en arrière pour t’échapper.",
+      "erreur": "La lancer dans un piège ou devant un tank plein."
+    },
+    {
+      "usage": "Tire-la quand la cible est hors de portée d’épée, 70 dégâts en large. Garde un peu d’énergie pour bloquer.",
+      "erreur": "Vider l’énergie sur un écran."
+    },
+    {
+      "usage": "Charge derrière un mur, puis sors le coup. Les écrans et beaucoup de défenses ne l’arrêtent pas.",
+      "erreur": "Charger 4 s devant tout le monde."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu lances souvent le projectile large.",
+      "Utile si tu tournes au milieu d’un groupe : l’élan frappe 3 fois de plus, pour 30 dégâts."
+    ],
+    "major": [
+      "Utile si tu places souvent tes coups verticaux : ils te rendent 40 % de leurs dégâts.",
+      "Utile si tu restes longtemps sur la même cible : ta cadence monte encore."
+    ]
+  },
+  "contre": [
+    "Éloigne-toi après les deux premiers coups, le troisième est le plus fort. Après un lancer d’épée, ce coup fort arrive tout de suite.",
+    "Prends de la hauteur et reste à plus de 15 m, la portée de son lancer d’épée.",
+    "Tire dans son dos, sa posture ne couvre que l’avant."
+  ],
+  "duels": {
+    "doomfist": "Son Direct d’enfer traverse ta posture et t’étourdit. Attends qu’il l’ait utilisé, puis attaque pendant les 4 s de recharge.",
+    "junkrat": "Regarde le sol avant de lancer l’épée, son piège te tient 2,5 s. Prends-le d’une hauteur.",
+    "kiriko": "Garde Entaille fulgurante pour l’instant où elle arrive près d’un allié. Elle attend 7 s avant de repartir.",
+    "lifeweaver": "Lance l’épée après son élan et place le coup vertical avant de toucher le sol. Deux coups simples finissent ensuite ses 250 PV.",
+    "mercy": "Lance l’épée devant son vol. Coupe-la de son prochain allié.",
+    "pharah": "Au-delà de 15 m, tu ne l’atteins pas : bloque ses roquettes en posture et prends ses alliés. Si elle descend, lance l’épée sur elle.",
+    "widowmaker": "Un lancer te pose sur son perchoir. Garde la posture pour le tir pendant l’approche.",
+    "wrecking-ball": "Ne le suis pas. Frappe-le quand il s’arrête sur ton équipe, ou va chercher ses soutiens."
+  },
+  "etiquettes": [
+    "grande-mobilite",
+    "degats-zone"
+  ]
+}

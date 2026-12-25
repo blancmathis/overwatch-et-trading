@@ -1,0 +1,115 @@
+{
+  "id": "dmon",
+  "empreinte": "dc36fad083e2",
+  "essentiel": {
+    "plan": "Avance derrière ton écran, frappe en propulsion, puis reste au sabre sur ta cible.",
+    "force": "Ton écran de 650 PV te laisse arriver au contact presque sans dégâts.",
+    "erreur": "Laisser casser l’écran avant le combat : tu perds aussi la Frappe propulsée."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "Les coups sont simples, mais tu gères à la fois un écran, du carburant et deux armes."
+  },
+  "jeu": {
+    "placement": "Joue les couloirs et les coins, là où la distance jusqu’à l’ennemi est courte. Rentre derrière un mur pour laisser l’écran se refaire.",
+    "cibles": "Va sur le tank adverse ou sur un tireur coincé, à 4 m de sabre. Contre une cible en l’air, tu n’as que ton Répétiteur à fusion.",
+    "ultime": "Point de rupture touche jusqu’à 20 m et te donne 250 PV en surplus, plus 50 par ennemi. Annonce-le : pendant 5 s, les ennemis touchés subissent 50 % de dégâts en plus de toute ton équipe."
+  },
+  "enchainements": [
+    {
+      "nom": "Entrée protégée",
+      "etapes": [
+        "Écran énergétique",
+        "Frappe propulsée",
+        "Sabre à plasma "
+      ],
+      "but": "L’écran couvre l’approche et la frappe te colle à la cible."
+    },
+    {
+      "nom": "Assaut d’équipe",
+      "etapes": [
+        "Propulsion",
+        "Point de rupture",
+        "Sabre à plasma "
+      ],
+      "but": "Tu arrives vite, tu marques le groupe, et tous tes alliés frappent plus fort."
+    },
+    {
+      "nom": "Rattraper un fuyard",
+      "etapes": [
+        "Écran énergétique",
+        "Frappe propulsée",
+        "Répétiteur à fusion"
+      ],
+      "but": "La frappe te fait avancer de 10 m, puis la mitrailleuse touche celui qui sort de portée du sabre."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Reste au contact de la cible et frappe en continu, 60 dégâts par coup. C’est ta meilleure arme dès que tu es à 4 m.",
+      "erreur": "Courir au sabre derrière un héros rapide sur dix mètres."
+    },
+    {
+      "usage": "C’est ton arme hors du méca. Vise la tête depuis un abri : tes dégâts chargent l’appel du prochain méca.",
+      "erreur": "Avancer à pied vers l’ennemi avec 175 PV et 12 dégâts par balle."
+    },
+    {
+      "usage": "Lève-le pour traverser une ligne de tir, baisse-le pour frapper. Garde toujours un peu de PV dessus pour la Frappe propulsée.",
+      "erreur": "Le tenir jusqu’à zéro : il faut attendre 5 s après sa destruction."
+    },
+    {
+      "usage": "Elle part écran levé, te fait avancer de 10 m et repousse l’ennemi. Vise un mur ou un coin derrière lui pour qu’il ne s’échappe pas.",
+      "erreur": "Pousser la cible hors de portée de tes alliés."
+    },
+    {
+      "usage": "Active-le quand une cible vole ou sort de portée du sabre. Il dure 4 s au plus et recharge en 4 s, donc ne l’économise pas.",
+      "erreur": "Le garder pour plus tard pendant qu’un fuyard s’en va."
+    },
+    {
+      "usage": "Garde du carburant pour ressortir. Tu peux aller dans toutes les directions, même en arrière.",
+      "erreur": "Vider la jauge pour arriver plus tôt que ton équipe."
+    },
+    {
+      "usage": "Hors du méca, tu as 175 PV. Cours vers un abri et tire de loin.",
+      "erreur": "Revenir dans la mêlée à pied."
+    },
+    {
+      "usage": "Déclenche-le quand au moins deux ennemis sont devant toi, et que tes alliés peuvent tirer. Le coup balaie large, vise le milieu.",
+      "erreur": "Le lancer sans allié prêt à tirer : 125 dégâts ne suffisent pas."
+    },
+    {
+      "usage": "Rappelle le méca près d’un ennemi si tu peux : l’arrivée fait jusqu’à 150 dégâts.",
+      "erreur": "L’appeler sous le feu de toute l’équipe, sans mur."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu te bats beaucoup au sabre : chaque coup rend 40 PV à l’écran.",
+      "Utile si tu dois souvent traverser un long espace écran levé."
+    ],
+    "major": [
+      "Utile si tu termines souvent au contact : la Frappe propulsée te rend plus de PV qu’elle n’enlève à l’ennemi.",
+      "Utile si l’ennemi reste loin ou en l’air et que tu dois tirer précis."
+    ]
+  },
+  "contre": [
+    "Casse son écran de loin avant qu’elle arrive : sans lui, pas de Frappe propulsée.",
+    "Recule vers une hauteur, son sabre s’arrête à 4 m.",
+    "Interromps-la pendant qu’elle arme son ultime : la charge est alors perdue."
+  ],
+  "duels": {
+    "anran": "Lève l’écran contre ses éventails, puis frappe après sa Flambée ondoyante, qui esquive tout. Elle ne tient pas l’échange au contact.",
+    "dva": "Colle-la au sabre, sa matrice ne l’arrête pas. Garde l’écran levé pendant ses micro-missiles.",
+    "pharah": "Ne la poursuis pas. Couvre tes tireurs avec l’écran, ce sont eux qui la font descendre.",
+    "ramattra": "N’use pas l’écran contre ses poings, ils passent au travers. Recule en propulsion pendant ses 8 s de némésis.",
+    "roadhog": "L’écran arrête le crochet, donc garde-le levé à moins de 20 m. Attaque juste après un crochet raté.",
+    "torbjorn": "Casse la tourelle au Répétiteur à fusion depuis un coin. N’entre au sabre qu’après sa Surcharge de 6 s.",
+    "widowmaker": "Avance écran levé vers sa position. Force-la à prendre son grappin : elle attend ensuite 10 s pour fuir à nouveau.",
+    "wrecking-ball": "Attends-le sur l’objectif et donne la Frappe propulsée quand il arrive. Ne le suis pas quand il repart."
+  },
+  "etiquettes": [
+    "ecran",
+    "amplification",
+    "repousse"
+  ]
+}

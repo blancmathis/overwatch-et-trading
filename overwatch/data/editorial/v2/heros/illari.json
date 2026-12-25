@@ -1,0 +1,87 @@
+{
+  "id": "illari",
+  "empreinte": "25a4f535ec4f",
+  "essentiel": {
+    "plan": "Pose le pylône à l’abri, soigne au rayon si besoin, et tire comme un héros de dégâts.",
+    "force": "Le pylône soigne seul : environ 62 PV par seconde, jusqu’à 15 m.",
+    "erreur": "Laisser le pylône à la vue de l’ennemi : 75 PV et 50 de bouclier partent vite."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "Le pylône t’aide beaucoup, mais ta valeur vient de tes tirs chargés."
+  },
+  "jeu": {
+    "placement": "Mets-toi à distance moyenne ou longue, avec le pylône derrière un coin entre toi et ton équipe. Garde Éruption pour monter ou fuir.",
+    "cibles": "Vise les héros en l’air et les soutiens. Attends la charge complète, 75 dégâts, avant chaque tir.",
+    "ultime": "Soleil accablant ralentit et marque les ennemis touchés ; ils explosent s’ils subissent assez de dégâts. Lance-le dans un groupe quand tes alliés peuvent tirer tout de suite."
+  },
+  "enchainements": [
+    {
+      "nom": "Soleil et tirs",
+      "etapes": [
+        "Soleil accablant",
+        "Fusil solaire",
+        "Fusil solaire"
+      ],
+      "but": "Tes tirs font exploser les marqués, et l’explosion blesse les voisins."
+    },
+    {
+      "nom": "Repousser un plongeur",
+      "etapes": [
+        "Éruption",
+        "Fusil solaire"
+      ],
+      "but": "Tu gagnes de la distance, puis tu réponds avec un tir plein."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Laisse le tir se charger, moins d’une seconde. Le rayon de soin sert aux urgences, il vide ta jauge en 3 s.",
+      "erreur": "Tirer à la chaîne sans charge : 25 dégâts au lieu de 75."
+    },
+    {
+      "usage": "Prends de la hauteur, vise le sol au milieu d’eux. Annonce la cible à finir.",
+      "erreur": "Le lancer alors que personne ne peut tirer sur les marqués."
+    },
+    {
+      "usage": "Cache-le en hauteur ou derrière un pilier, avec vue sur ton équipe. Déplace-le quand le combat avance.",
+      "erreur": "Le poser sous le feu : attaqué, il met 14 s à revenir."
+    },
+    {
+      "usage": "Maintiens le saut pour monter sur un toit. L’explosion repousse aussi celui qui te colle.",
+      "erreur": "La dépenser pour avancer vers l’ennemi."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si l’on casse souvent ton pylône.",
+      "Utile si tu manques de temps pendant ton ultime : tu voles 3 s de plus, 20 % plus vite."
+    ],
+    "major": [
+      "Utile si ton groupe avance serré et a besoin d’un gros soin d’un coup.",
+      "Utile si tu utilises Éruption près des ennemis : elle les brûle de 50 dégâts en 3 s."
+    ]
+  },
+  "contre": [
+    "Cherche le pylône d’abord : le casser coupe une bonne part de ses soins.",
+    "Plonge après Éruption, elle n’a pas d’autre fuite pendant 8 s.",
+    "Si son ultime t’a marqué, éloigne-toi de tes alliés et cache-toi 6 s."
+  ],
+  "duels": {
+    "anran": "Elle vient pour ton pylône et toi. Mets-le loin de toi et garde Éruption pour sa première ruée.",
+    "baptiste": "Reste entre 25 et 30 m : tes tirs gardent tous leurs dégâts, les siens baissent. Tire quand il retombe de son saut.",
+    "echo": "Attends qu’elle plane pour lâcher un tir plein. Reste près d’un mur pour casser la vue quand ses bombes arrivent.",
+    "mauga": "Reste au-delà de 20 m : ses deux mitrailleuses y perdent l’essentiel de leurs dégâts. Recule quand il charge.",
+    "moira": "Garde plus de 20 m, la portée de son drain. Si elle te colle, utilise Éruption, puis tire dès que sa Volatilité s’arrête.",
+    "pharah": "Un tir plein retire un tiers de ses PV. Bouge entre deux tirs pour éviter ses roquettes.",
+    "venture": "Quand Venture disparaît sous terre, éloigne-toi avec Éruption. L’émersion frappe jusqu’à 7 m.",
+    "winston": "Cache le pylône loin du combat, car son canon abîme 50 % de plus les objets posés. Repousse-le une fois, puis cours vers ton tank."
+  },
+  "etiquettes": [
+    "tir-instantane",
+    "anti-air",
+    "soin-zone",
+    "soin-cible",
+    "repousse"
+  ]
+}

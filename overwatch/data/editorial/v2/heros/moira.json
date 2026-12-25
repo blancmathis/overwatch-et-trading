@@ -1,0 +1,94 @@
+{
+  "id": "moira",
+  "empreinte": "b178b908bd2d",
+  "essentiel": {
+    "plan": "Soigne le groupe devant toi, recharge ton énergie sur un ennemi et recommence.",
+    "force": "Tes soins touchent plusieurs alliés à la fois et continuent 3 s après.",
+    "erreur": "Drainer trop longtemps pendant que tes alliés tombent."
+  },
+  "difficulte": {
+    "note": 1,
+    "raison": "Tes attaques visent presque seules et Volatilité pardonne un mauvais placement."
+  },
+  "jeu": {
+    "placement": "Reste à moins de 15 m du tank, à côté de lui plutôt que derrière. Garde un angle où disparaître.",
+    "cibles": "Draine l’ennemi le plus proche pour remplir ta jauge. L’orbe de soin va dans une pièce fermée avec tes alliés, l’orbe de dégâts sur un groupe adverse coincé.",
+    "ultime": "Coalescence traverse les écrans et porte à 30 m. Aligne alliés et ennemis pour soigner et blesser avec le même rayon pendant 8 s."
+  },
+  "enchainements": [
+    {
+      "nom": "Entrer et sortir",
+      "etapes": [
+        "Orbe biotique",
+        "Emprise biotique",
+        "Volatilité"
+      ],
+      "but": "L’orbe travaille pendant que tu draines, puis tu t’éclipses."
+    },
+    {
+      "nom": "Gros soin de groupe",
+      "etapes": [
+        "Orbe biotique",
+        "Emprise biotique"
+      ],
+      "but": "L’orbe et le jet se cumulent sur les alliés serrés."
+    },
+    {
+      "nom": "Position d’ultime",
+      "etapes": [
+        "Volatilité",
+        "Coalescence"
+      ],
+      "but": "Tu te places sans être touchée, puis tu ouvres le rayon."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Donne de petits jets de soin, ils continuent d’agir après. Draine dès que la jauge baisse.",
+      "erreur": "Vider toute l’énergie, puis ne plus pouvoir soigner."
+    },
+    {
+      "usage": "Lance-la dans un endroit fermé pour qu’elle rebondisse. Choisis soin si deux alliés sont blessés.",
+      "erreur": "L’envoyer dans un espace vide sans mur."
+    },
+    {
+      "usage": "Attends le vrai danger : un crochet qui part ou un plongeur qui atterrit sur toi. Tu voyages jusqu’à 15 m.",
+      "erreur": "L’utiliser pour rejoindre ton équipe."
+    },
+    {
+      "usage": "Balaye doucement tes alliés et laisse déborder sur l’ennemi. Tu avances aussi plus vite.",
+      "erreur": "L’ouvrir alors que ton équipe n’est plus là."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu veux un ultime 30 % plus fort dans un seul but.",
+      "Utile si un allié est souvent en urgence : l’orbe de soin lui rend tout de suite 30 PV."
+    ],
+    "major": [
+      "Utile si tu joues des couloirs où l’orbe peut repasser.",
+      "Utile si tu te sauves par les hauteurs : Volatilité dure 0,5 s de plus et saute 50 % plus haut."
+    ]
+  },
+  "contre": [
+    "Fais-lui utiliser Volatilité, puis attaque : elle attend 7 s.",
+    "Garde plus de 20 m, son drain s’arrête là.",
+    "Elle ne peut pas annuler un gros ultime : lance le tien quand son équipe est groupée."
+  ],
+  "duels": {
+    "anran": "Disparais pendant sa première ruée, reviens avec le drain. Garde l’orbe de dégâts pour sa sortie.",
+    "doomfist": "Reste loin des murs. Pars avant son direct, pas après l’étourdissement.",
+    "genji": "Tiens le drain sur lui, sa riposte n’y change rien. Garde Volatilité pour sa lame.",
+    "junker-queen": "Soigne les saignements avec le jet qui continue. Volatilité quand elle lève la hache.",
+    "reinhardt": "Ton orbe passe son écran, mais ne vise personne au travers : envoie-le dans son dos. Ne fuis pas en ligne droite devant sa charge.",
+    "sierra": "Passe derrière un mur dès qu’elle te marque, le suivi dure 3 s. Reviens par un angle proche.",
+    "winston": "Sa bulle coupe tes soins quand ton allié est de l’autre côté : entre dedans avec lui. Garde Volatilité pour son deuxième saut.",
+    "wrecking-ball": "Ne gâche pas l’orbe sur lui, il est déjà loin. Tiens-toi loin du bord et soigne ceux qu’il a bousculés."
+  },
+  "etiquettes": [
+    "soin-zone",
+    "auto-soin",
+    "grande-mobilite",
+    "degats-zone"
+  ]
+}

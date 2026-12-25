@@ -1,0 +1,86 @@
+{
+  "id": "mauga",
+  "empreinte": "1fef6d70b10d",
+  "essentiel": {
+    "plan": "Mets le feu à ta cible, garde les deux mitrailleuses dessus et soigne-toi avec tes dégâts.",
+    "force": "Rien ne t’arrête pendant Déferlement, et tu subis 50 % de dégâts en moins.",
+    "erreur": "Lancer Cent à l’heure sans cible devant toi : sans dégâts, tu ne reçois aucun soin."
+  },
+  "difficulte": {
+    "note": 1,
+    "raison": "Tu avances et tu tires ; la seule vraie question est quand charger."
+  },
+  "jeu": {
+    "placement": "Joue de près, dans les zones étroites, avec ton équipe à 10 m derrière. Évite les longues lignes : tu es une grande cible sans écran.",
+    "cibles": "Prends le tank adverse quand il est seul devant. Sinon, charge sur celui qui recule trop lentement.",
+    "ultime": "Combat en cage enferme les ennemis avec toi pendant 8 s. Ferme-la sur leur tank ou deux héros, mais regarde d’abord où sont leurs soutiens."
+  },
+  "enchainements": [
+    {
+      "nom": "Charge et soin",
+      "etapes": [
+        "Déferlement",
+        "Cent à l’heure"
+      ],
+      "but": "Le centre du choc jette l’ennemi à terre, puis chacun de tes tirs te soigne."
+    },
+    {
+      "nom": "Cage fermée",
+      "etapes": [
+        "Déferlement",
+        "Combat en cage",
+        "Cent à l’heure"
+      ],
+      "but": "Tu arrives, tu enfermes, et ton groupe se soigne en tirant."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Vise le milieu du groupe : le centre du coup fait 150 dégâts. Tu peux aussi charger pour fuir un contrôle.",
+      "erreur": "Charger seul derrière leurs lignes, à 28 m de tes soins."
+    },
+    {
+      "usage": "Attends d’avoir une cible bien visible. Tes alliés à moins de 10 m se soignent aussi en tirant.",
+      "erreur": "Le lancer en marchant vers le combat : l’effet ne dure que 3 s."
+    },
+    {
+      "usage": "Tire à la tête, ou sur un ennemi en feu : tes critiques te donnent du surplus. Continue sans pause, car il baisse après 2 s.",
+      "erreur": "Changer de cible avant que la première brûle."
+    },
+    {
+      "usage": "Attends que l’ennemi ait utilisé sa fuite, puis ferme la cage. Ton chargeur repart plein.",
+      "erreur": "Enfermer un héros qui te bat en duel."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu charges souvent avec un chargeur vide.",
+      "Utile si tu enflammes souvent tes cibles : le feu te donne 50 PV de surplus."
+    ],
+    "major": [
+      "Utile si tu ouvres avec Déferlement : il enflamme les ennemis touchés.",
+      "Utile si tu gardes tes critiques pour préparer un gros surplus."
+    ]
+  },
+  "contre": [
+    "Ne lui tire pas dessus pendant ses 3 s de soin sauf pour l’achever : garde les gros coups pour après.",
+    "Mets un écran, un mur ou de la distance entre vous, il se soigne avec ses balles.",
+    "Éteins le feu ou coupe ses soins : c’est ce qui le tient debout."
+  ],
+  "duels": {
+    "doomfist": "Laisse-le entrer, puis charge à travers son direct. Tes balles le finissent avant sa sortie.",
+    "hazard": "Avance sur lui et reste de près. Mets-le en feu avant qu’il lève sa garde.",
+    "illari": "Elle te touche hors de ta bonne portée. Longe les murs et charge sur son pylône.",
+    "kiriko": "Elle éteint ton feu avec le suzu. Remets-le tout de suite après, elle attend 14 s.",
+    "symmetra": "Ne laisse pas son rayon monter : charge-la ou passe derrière un mur. Fais enlever ses tourelles par un tireur.",
+    "winston": "Vise la bulle, puis lui. Reste devant tes soutiens au lieu de le suivre.",
+    "wrecking-ball": "Tire quand il passe, il est très large. Garde Déferlement pour ignorer sa collision.",
+    "zenyatta": "Marqué par la discorde, tu fonds. Recule derrière un coin plus de 1,5 s, puis reviens."
+  },
+  "etiquettes": [
+    "auto-soin",
+    "controle",
+    "soin-zone",
+    "degats-zone"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "lucio",
+  "empreinte": "6f293b5c2f3d",
+  "essentiel": {
+    "plan": "Accélère l’équipe pour choisir le combat, puis passe aux soins quand il commence.",
+    "force": "Tu donnes jusqu’à 60 % de vitesse à tous les alliés proches pendant 3 s.",
+    "erreur": "Rester sur les soins entre les combats, alors que personne n’est blessé."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "L’aura marche toute seule, mais glisser sur les murs et bien placer l’onde demande de l’habitude."
+  },
+  "jeu": {
+    "placement": "Garde ton équipe à moins de 12 m, c’est la portée de ta musique. Glisse sur les murs autour d’elle plutôt que de marcher.",
+    "cibles": "Tire sur les cibles proches entre deux ondes. Si un plongeur arrive, l’onde est pour lui.",
+    "ultime": "Mur de son donne jusqu’à 625 PV en surplus, mais pendant 6 s seulement. Lance-le juste avant l’impact du gros ultime, pas après."
+  },
+  "enchainements": [
+    {
+      "nom": "Départ d’assaut",
+      "etapes": [
+        "Crossfade",
+        "Volume max.",
+        "Onde sonore"
+      ],
+      "but": "La vitesse et le volume amènent ton équipe avant la réponse adverse, puis l’onde casse leur ligne."
+    },
+    {
+      "nom": "Glisser et pousser",
+      "etapes": [
+        "Wall ride",
+        "Onde sonore",
+        "Ampli"
+      ],
+      "but": "Tu surgis d’un mur et tu envoies la cible où tu veux."
+    },
+    {
+      "nom": "Urgence",
+      "etapes": [
+        "Crossfade",
+        "Volume max."
+      ],
+      "but": "Passe aux soins, monte le volume : 56 PV par seconde pour tout le groupe."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Tire un peu devant la cible, tes projectiles volent. Quatre qui touchent font 88 dégâts.",
+      "erreur": "Rester sur place pour viser."
+    },
+    {
+      "usage": "Change de morceau selon le moment : vitesse pour entrer ou fuir, soins pour tenir. Le changement prend 0,4 s.",
+      "erreur": "Oublier la musique et rester toujours sur la même."
+    },
+    {
+      "usage": "Garde-le pour un seul but : engager, partir ou sauver. Il revient en 12 s.",
+      "erreur": "L’activer dès qu’il est prêt, sans raison."
+    },
+    {
+      "usage": "Pousse un plongeur loin de ton soutien, ou un ennemi dans le vide. Elle porte à 7 m.",
+      "erreur": "Pousser l’ennemi que ton tank tenait."
+    },
+    {
+      "usage": "Appuie dès que l’ultime adverse commence, car tu dois retomber au sol pour l’activer. Tes alliés doivent être à moins de 30 m de toi.",
+      "erreur": "L’utiliser alors que le combat est déjà gagné."
+    },
+    {
+      "usage": "Passe d’un mur à l’autre pour être dur à viser. Tu gagnes 30 % de vitesse.",
+      "erreur": "Finir ta glissade au milieu des ennemis."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu pousses souvent depuis un mur : l’onde y gagne 50 % de dégâts.",
+      "Utile si ton équipe doit bouger sous Mur de son : Volume max. s’active aussi pendant 4 s."
+    ],
+    "major": [
+      "Utile si tes alliés sont dispersés : pendant Volume max., la portée de ta musique passe de 12 à 30 m.",
+      "Utile si tu attaques souvent pendant le beat de vitesse."
+    ]
+  },
+  "contre": [
+    "Attends la fin de Volume max. avant de t’engager, 3 s passent vite.",
+    "Ne lance pas ton gros ultime tant que Mur de son peut répondre : force-le d’abord avec une autre menace.",
+    "Pour le toucher, utilise un rayon, une zone ou une arme qui vise seule."
+  ],
+  "duels": {
+    "baptiste": "Quand il pose sa matrice, passe en vitesse et fais sortir ton équipe de l’axe. Reviens quand elle s’éteint, après 10 s.",
+    "dva": "Pousse-la dès qu’elle atterrit, sa matrice n’arrête pas l’onde. Accélère ensuite l’allié visé.",
+    "hazard": "Reste à plus de 7 m pendant sa Garde hérissée : ses pointes te suivent même sur un mur. Pousse-le quand elle est finie.",
+    "pharah": "Tu la touches rarement. Garde l’équipe à l’abri et en mouvement, et laisse un tireur s’occuper d’elle.",
+    "roadhog": "Garde l’onde pour pousser Chopper quand il a accroché un allié. La vitesse aide ton équipe à rester à plus de 20 m de lui.",
+    "vendetta": "Ne la croise pas seul. Onde quand elle vole vers toi, puis musique de vitesse vers ton équipe.",
+    "winston": "Son arme te suit sur les murs. Pousse-le hors de la bulle et finis le combat à cinq.",
+    "zenyatta": "Amène ton équipe sur lui en Volume max., il n’a que son coup de pied. Repars s’il lance Transcendance."
+  },
+  "etiquettes": [
+    "vitesse-equipe",
+    "soin-zone",
+    "repousse",
+    "auto-soin"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "mercy",
+  "empreinte": "b927a45a9973",
+  "essentiel": {
+    "plan": "Suis ton meilleur tireur, amplifie ses dégâts et vole vers ceux qui tombent.",
+    "force": "Ton rayon ne rate jamais : 55 PV par seconde ou des dégâts en plus.",
+    "erreur": "Tenter une résurrection à découvert : ton équipe perd alors deux joueurs au lieu d’un."
+  },
+  "difficulte": {
+    "note": 1,
+    "raison": "Il n’y a presque rien à viser, il faut surtout bien se déplacer."
+  },
+  "jeu": {
+    "placement": "Reste derrière un mur avec seulement ton rayon qui dépasse. Garde toujours un allié éloigné, ta porte de sortie, à moins de 30 m.",
+    "cibles": "Amplifie celui qui tire en ce moment. Passe aux soins dès qu’un allié perd vite des PV, puis reviens à l’amplification.",
+    "ultime": "Valkyrie touche plusieurs alliés à la fois pendant 15 s. Lance-la quand toute l’équipe tire, et vole haut, loin des tirs."
+  },
+  "enchainements": [
+    {
+      "nom": "Va et vient",
+      "etapes": [
+        "Ange gardien",
+        "Caducée",
+        "Ange gardien"
+      ],
+      "but": "Tu soignes en arrivant et tu repars avant qu’on te vise."
+    },
+    {
+      "nom": "Relever sans risque",
+      "etapes": [
+        "Résurrection",
+        "Ange gardien"
+      ],
+      "but": "Tu ressuscites derrière un mur, puis tu voles vers un autre allié."
+    },
+    {
+      "nom": "Groupe amplifié",
+      "etapes": [
+        "Valkyrie",
+        "Caducée"
+      ],
+      "but": "Le rayon se partage entre tous les alliés proches."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Laisse le rayon accroché et regarde autour de toi. Il porte à 15 m.",
+      "erreur": "Soigner un allié plein au lieu d’amplifier son tir."
+    },
+    {
+      "usage": "Sors cette arme seulement si tu es seule contre un héros blessé, ou en l’air pendant Valkyrie.",
+      "erreur": "Arrêter de soigner pour chercher un duel."
+    },
+    {
+      "usage": "Saute pendant le vol pour partir plus loin, accroupis-toi pour monter. Il revient en 1,5 s.",
+      "erreur": "Voler vers l’allié qui est justement en train de mourir."
+    },
+    {
+      "usage": "Attends d’avoir un mur entre toi et l’ennemi, car un étourdissement annule tout. Demande à ton tank d’avancer pendant ce temps.",
+      "erreur": "Garder l’œil sur le corps et laisser tomber les vivants."
+    },
+    {
+      "usage": "Tombe lentement pour suivre un allié qui vole. Arrête de planer par moments, pour être plus dure à viser.",
+      "erreur": "Flotter longtemps au même endroit."
+    },
+    {
+      "usage": "Reste derrière ton groupe, en hauteur. Alterne soins et dégâts selon la barre du tank.",
+      "erreur": "L’utiliser juste pour une résurrection."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu ressuscites souvent sous le feu.",
+      "Utile si tes alliés sont souvent trop loin pour ton vol : il porte 20 % plus loin."
+    ],
+    "major": [
+      "Utile si deux tireurs jouent côte à côte : l’amplification gagne 5 % et touche les deux.",
+      "Utile si ton équipe a surtout besoin de soins d’urgence."
+    ]
+  },
+  "contre": [
+    "Attaque l’allié qu’elle suit : sans lui, elle a moins d’endroits où voler.",
+    "Surveille les corps, elle doit venir à 5,5 m pour ressusciter.",
+    "Regarde quel tireur elle amplifie et casse la vue avec lui."
+  ],
+  "duels": {
+    "baptiste": "Suis un allié à plus de 25 m de lui, où ses balles perdent leur force. Quand il pose le champ, amplifie celui qui tire sur le générateur.",
+    "dva": "Elle te suit en vol. Vole vers ton tank, pas vers ton tireur isolé.",
+    "hazard": "Son mur te sépare de ton allié. Garde deux alliés à des endroits différents pour toujours pouvoir partir.",
+    "torbjorn": "Amplifie un tireur qui casse la tourelle de loin. Reste derrière un coin, car elle vise l’ennemi le plus proche en vue.",
+    "tracer": "Ne fuis pas en ligne droite. Reste près d’un allié avec un contrôle et continue à l’amplifier.",
+    "wrecking-ball": "Il t’éloigne de ton allié. Vole vers un autre avant son pilonnage, pas après.",
+    "wuyang": "Change de place à chaque vol, son orbe met du temps à arriver. Un coin ne te cache pas, car il guide l’orbe derrière.",
+    "zenyatta": "Bouge sans cesse et soigne l’allié marqué par la discorde. Amplifie ensuite ton tireur : Zenyatta ne peut pas fuir."
+  },
+  "etiquettes": [
+    "amplification",
+    "soin-cible",
+    "grande-mobilite"
+  ]
+}

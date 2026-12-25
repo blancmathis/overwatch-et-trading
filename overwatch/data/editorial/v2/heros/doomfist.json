@@ -1,0 +1,97 @@
+{
+  "id": "doomfist",
+  "empreinte": "2f57508dc20c",
+  "essentiel": {
+    "plan": "Bloque des dégâts, charge un direct renforcé et écrase un soutien contre un mur.",
+    "force": "Un direct contre un mur étourdit, et tu parcours jusqu’à 20 m en une demi-seconde.",
+    "erreur": "Dépenser le direct et l’onde pour entrer : tu n’as plus rien pour ressortir."
+  },
+  "difficulte": {
+    "note": 3,
+    "raison": "Toutes tes entrées et sorties sont des capacités : il faut compter chaque recharge."
+  },
+  "jeu": {
+    "placement": "Attends sur un côté, derrière un angle, avec des murs près de l’ennemi. Reste proche d’un kit de soins, car tu te bats loin des soutiens.",
+    "cibles": "Cherche le soutien le plus loin de son tank. S’il est gardé, frappe puis repars : tu obliges déjà l’ennemi à se retourner.",
+    "ultime": "Frappe météore fait 300 dégâts seulement au centre, sur 2 m. Sers-t’en aussi pour t’échapper : tu te soignes pendant que tu choisis la zone."
+  },
+  "enchainements": [
+    {
+      "nom": "Entrer et ressortir",
+      "etapes": [
+        "Direct d’enfer",
+        "Calibre prosthétique",
+        "Onde de choc"
+      ],
+      "but": "Le direct colle la cible au mur, le calibre la blesse et l’onde te ramène à l’abri."
+    },
+    {
+      "nom": "Direct renforcé",
+      "etapes": [
+        "Parade puissante",
+        "Direct d’enfer"
+      ],
+      "but": "La parade charge ton poing : l’étourdissement contre un mur dure plus longtemps."
+    },
+    {
+      "nom": "Sortie",
+      "etapes": [
+        "Parade puissante",
+        "Onde de choc"
+      ],
+      "but": "Tu bloques les tirs, puis tu bondis derrière un angle."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Tire entre deux capacités, à bout portant. Il se recharge seul, donc tire toujours avant de repartir.",
+      "erreur": "Rester à découvert à attendre les quatre balles."
+    },
+    {
+      "usage": "Charge derrière un mur, puis vise de façon à avoir un obstacle derrière la cible. Il sert aussi de fuite.",
+      "erreur": "Frapper vers un espace ouvert : tu pousses la cible en sécurité."
+    },
+    {
+      "usage": "Saute sur un groupe ou vers une hauteur. L’onde porte jusqu’à 15 m.",
+      "erreur": "La dépenser pour blesser alors qu’elle est ta seule sortie."
+    },
+    {
+      "usage": "Lève-la face à un gros tir ou à une rafale : elle retire 75 % des dégâts de face. Dès 100 dégâts bloqués, ton direct est renforcé et prêt tout de suite.",
+      "erreur": "La lever avec des ennemis dans ton dos : seul l’avant est protégé."
+    },
+    {
+      "usage": "Vise une cible déjà ralentie ou étourdie, tu as 4 s pour choisir l’endroit. Ton direct est renforcé dès l’atterrissage.",
+      "erreur": "Chercher un héros rapide au centre : il a le temps de sortir."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tes directs touchent souvent un mur : ton arme se recharge d’un coup.",
+      "Utile si tu fais souvent des éliminations : chacune ajoute 25 PV de surplus, jusqu’à 50."
+    ],
+    "major": [
+      "Utile si tes cibles s’enfuient après l’onde de choc.",
+      "Utile si tu veux arrêter un gros projectile : la parade les absorbe pendant 0,8 s."
+    ]
+  },
+  "contre": [
+    "Éloigne-toi des murs : son direct y fait beaucoup plus mal.",
+    "Arrête de tirer dans sa parade, tu renforces son poing.",
+    "Quand il a sauté et frappé, attaque-le tout de suite : sa fuite n’est pas prête."
+  ],
+  "duels": {
+    "lifeweaver": "Fais-lui utiliser son élan avec l’onde, puis charge le direct. S’il pose son arbre, repars : il soigne tout son groupe.",
+    "mauga": "Ne reste pas devant lui, il ignore ton direct pendant sa charge. Contourne-le et va sur ses soutiens.",
+    "orisa": "Son javelot coupe ton élan et Blindage ignore ton poing. Fais lancer le javelot par une feinte, puis va ailleurs.",
+    "pharah": "Tu ne l’atteins presque jamais. Joue sous les toits et laisse un tireur la gérer.",
+    "roadhog": "Compte 6 s après chaque crochet. Entre seulement dans cette fenêtre, et jamais en ligne droite.",
+    "venture": "Frappe pendant la sortie du sol. Un direct contre un mur coupe toute la suite de ses coups.",
+    "widowmaker": "Monte avec l’onde de choc et frappe avant qu’elle prenne son grappin. Longe les murs pour l’approche.",
+    "winston": "Pousse-le hors de sa bulle avec le direct. Reviens vers ton équipe, elle tire mieux que toi sur lui."
+  },
+  "etiquettes": [
+    "grande-mobilite",
+    "controle",
+    "repousse"
+  ]
+}

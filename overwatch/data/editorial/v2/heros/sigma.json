@@ -1,0 +1,99 @@
+{
+  "id": "sigma",
+  "empreinte": "abeab9906c68",
+  "essentiel": {
+    "plan": "Place ton écran loin devant, tire en rebond et absorbe la rafale qui arrive.",
+    "force": "Ton écran va où tu veux et tu continues à tirer avec tes sphères.",
+    "erreur": "Garder l’écran collé à toi alors que ton équipe est à découvert."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "Trois défenses à alterner, mais chacune se comprend en un match."
+  },
+  "jeu": {
+    "placement": "Tiens une ligne de vue moyenne ou longue, 21 m au plus pour tes sphères. Mets l’écran sur l’angle d’où viennent les tirs.",
+    "cibles": "Use les cibles cachées derrière un coin en faisant rebondir tes sphères. Garde le rocher pour celui qui te colle.",
+    "ultime": "Flux gravitationnel soulève l’ennemi, puis lui retire la moitié de ses PV maximum au choc. Demande à ton équipe de tirer pendant les 2,5 s en l’air."
+  },
+  "enchainements": [
+    {
+      "nom": "Rocher et sphères",
+      "etapes": [
+        "Concrétion",
+        "Hypersphères",
+        "Mêlée"
+      ],
+      "but": "La cible au sol ne peut plus esquiver la suite."
+    },
+    {
+      "nom": "Flux suivi",
+      "etapes": [
+        "Flux gravitationnel",
+        "Concrétion",
+        "Hypersphères"
+      ],
+      "but": "Le choc retire la moitié des PV maximum, et le rocher finit ceux qui restent."
+    },
+    {
+      "nom": "Défense complète",
+      "etapes": [
+        "Écran expérimental",
+        "Captation cinétique"
+      ],
+      "but": "L’écran d’abord, la captation quand il casse."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Tire au sol ou contre un mur près de la cible. Un tir direct des deux sphères est ton meilleur dégât.",
+      "erreur": "Tirer au-delà de 21 m : elles n’arrivent pas."
+    },
+    {
+      "usage": "Lève-la contre une rafale ou un gros projectile, jusqu’à 400 PV gagnés. Tourne-toi bien vers le tireur.",
+      "erreur": "La lever contre un rayon, il passe au travers."
+    },
+    {
+      "usage": "Lance-le sur un héros en vol ou qui atterrit. Il renverse 1,1 s.",
+      "erreur": "Le lancer de loin sur une cible qui bouge."
+    },
+    {
+      "usage": "Avance-le pendant l’approche et rappelle-le avant qu’il casse. Il revient alors en 1 s, au lieu de 5.",
+      "erreur": "Le laisser devant ton propre tireur qui recule."
+    },
+    {
+      "usage": "Vise un groupe à découvert, sans mur entre lui et le centre du cercle. Tu voles pendant le choix, donc regarde les snipers.",
+      "erreur": "Le lancer sans allié capable de tirer sur les cibles en l’air."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu veux le rocher plus souvent après chaque captation.",
+      "Utile si ton écran casse souvent : tes sphères lui rendent 30 % de leurs dégâts."
+    ],
+    "major": [
+      "Utile si l’on te colle beaucoup : elle repousse au contact.",
+      "Utile si tu veux un angle par-dessus un mur : tu peux léviter un court instant."
+    ]
+  },
+  "contre": [
+    "Approche-le de près : ses défenses regardent un seul côté.",
+    "Attaque avec un rayon ou la mêlée pendant sa captation, elle n’arrête que les projectiles.",
+    "Quand il s’envole, sors du cercle ou mets un mur entre toi et son centre : sans ligne de vue, il ne te soulève pas."
+  ],
+  "duels": {
+    "doctrine": "Son tir imprégné est perforant : ne t’aligne pas avec tes alliés. Change souvent d’angle pour l’obliger à bouger.",
+    "doomfist": "Lance le rocher pendant son direct, ou juste après sa parade. Ne reste pas dos au mur.",
+    "echo": "Elle passe par-dessus ton écran et son rayon traverse ta captation. Garde le rocher pour le moment où elle plane bas.",
+    "hanzo": "Captation sur Rafale, écran dans le couloir. Avance pendant qu’il recharge.",
+    "hazard": "Garde le rocher pour son saut. Mets l’écran entre lui et ses soigneurs.",
+    "lifeweaver": "Son emprise peut sortir un allié de ton flux. Attends qu’il l’utilise, puis lance ton ultime pendant ses 18 s de recharge.",
+    "symmetra": "Rappelle l’écran, elle s’en sert pour charger son rayon. Tiens-la à plus de 12 m.",
+    "widowmaker": "Mets l’écran tout près d’elle pour couper sa vue. Déplace-le avec tes alliés."
+  },
+  "etiquettes": [
+    "ecran",
+    "anti-projectile",
+    "controle",
+    "degats-zone"
+  ]
+}

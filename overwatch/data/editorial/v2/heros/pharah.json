@@ -1,0 +1,101 @@
+{
+  "id": "pharah",
+  "empreinte": "ef6c8a42912d",
+  "essentiel": {
+    "plan": "Monte derrière un toit, tire au sol sous l’ennemi et redescends avant la réponse.",
+    "force": "Une roquette directe fait 120 dégâts, et l’explosion touche les voisins.",
+    "erreur": "Voler en plein ciel face à un tireur instantané."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "Tirer est simple, mais il faut gérer le carburant et les angles."
+  },
+  "jeu": {
+    "placement": "Pars toujours d’un abri haut et garde-le entre toi et leurs tireurs. Pose-toi pour refaire le carburant, il ne revient qu’au sol.",
+    "cibles": "Vise les pieds des soutiens et des héros de mêlée. Les tanks sans tir en l’air sont aussi des cibles sûres.",
+    "ultime": "Pendant Barrage, tu fais des dégâts énormes durant 2,5 s, mais tout le monde te voit. Tire de près, par surprise ou quand l’ennemi est retenu."
+  },
+  "enchainements": [
+    {
+      "nom": "Entrée haute",
+      "etapes": [
+        "Réacteurs",
+        "Lance-roquettes",
+        "Élan propulseur"
+      ],
+      "but": "Tu montes, tu tires, tu changes d’angle avant d’être visée."
+    },
+    {
+      "nom": "Jeter hors de l’abri",
+      "etapes": [
+        "Conflagration",
+        "Lance-roquettes"
+      ],
+      "but": "La déflagration sort la cible du couvert, la roquette l’attend."
+    },
+    {
+      "nom": "Barrage surprise",
+      "etapes": [
+        "Élan propulseur",
+        "Barrage"
+      ],
+      "but": "L’élan te met à bout portant avant qu’ils lèvent la tête."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Vise le sol près de la cible plutôt que son corps en mouvement. Reste à plus de 2,5 m de l’impact.",
+      "erreur": "Tirer de si loin que chacun a le temps de bouger."
+    },
+    {
+      "usage": "Change de côté après deux roquettes. Il sert aussi à fuir un sniper.",
+      "erreur": "L’utiliser en ligne droite vers l’ennemi."
+    },
+    {
+      "usage": "Décolle derrière un bâtiment. Tu gagnes 8 m de hauteur et du carburant.",
+      "erreur": "Décoller devant eux, sans mur."
+    },
+    {
+      "usage": "Pousse un ennemi hors de son abri ou loin de ton soutien. Elle peut aussi te propulser.",
+      "erreur": "La lancer pour ses dégâts : 30 seulement, en tir direct."
+    },
+    {
+      "usage": "Prépare ta place, puis lance-le à courte distance. Un contrôle d’un allié le rend presque sûr.",
+      "erreur": "Le lancer devant un écran ou une matrice."
+    },
+    {
+      "usage": "Tiens par petites touches pour rester en l’air plus longtemps.",
+      "erreur": "Vider la réserve et retomber au milieu d’eux."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu touches plus souvent à côté qu’en direct : Conflagration fait jusqu’à 30 dégâts d’explosion.",
+      "Utile si l’on te touche souvent : tes tirs directs relancent ton bouclier."
+    ],
+    "major": [
+      "Utile si tu veux rester en l’air plutôt que de chercher un gros tir.",
+      "Utile si tu tires après chaque déplacement : ta roquette part avec deux mini-roquettes de 30 dégâts."
+    ]
+  },
+  "contre": [
+    "Prends une arme instantanée et tire quand elle redescend faire le plein.",
+    "Joue sous les toits et évite de rester groupé au même endroit.",
+    "Quand elle lance Barrage, cache-toi 2,5 s ou mets un écran."
+  ],
+  "duels": {
+    "ashe": "Elle te touche de loin. Approche derrière les bâtiments et tire de près, d’un côté.",
+    "brigitte": "Tire sur le groupe qu’elle protège, son bouclier ne couvre qu’un côté. Reste à plus de 20 m de son fléau.",
+    "doomfist": "Ne te pose pas près de lui. Tire quand il finit une attaque au sol.",
+    "echo": "Elle te rattrape et te finit au rayon. Descends près d’un allié avant de passer sous la moitié.",
+    "jetpack-cat": "Elle est plus vive que toi en l’air. Laisse-la à tes tireurs et vise le sol.",
+    "juno": "Ses torpilles te suivent. Casse la vue derrière un toit pendant le verrouillage.",
+    "reinhardt": "Use son écran d’en haut, son marteau ne t’atteint pas. Surveille sa Frappe de feu, la seule attaque qui monte jusqu’à toi.",
+    "vendetta": "Reste à plus de 15 m d’elle, car Entaille fulgurante la fait voler jusque-là. Garde Conflagration pour la repousser."
+  },
+  "etiquettes": [
+    "vol",
+    "degats-zone",
+    "repousse"
+  ]
+}

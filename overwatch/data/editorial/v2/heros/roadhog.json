@@ -1,0 +1,98 @@
+{
+  "id": "roadhog",
+  "empreinte": "b344e395bcf3",
+  "essentiel": {
+    "plan": "Accroche une cible isolée, tire à bout portant, puis soigne-toi derrière un coin.",
+    "force": "Ton crochet ramène un ennemi de 20 m juste devant ton fusil.",
+    "erreur": "Attendre en pleine vue : tes 750 PV remplissent les ultimes adverses."
+  },
+  "difficulte": {
+    "note": 1,
+    "raison": "Crochet, tir, soin : le plan est simple, mais un crochet raté te laisse 6 s sans menace."
+  },
+  "jeu": {
+    "placement": "Cache-toi à un angle, pas au milieu. Un pas suffit pour lancer le crochet puis revenir à l’abri.",
+    "cibles": "Vise un soutien ou un tireur sorti de son écran. Garde le compacteur pour un gros projectile ou une rafale.",
+    "ultime": "Équarrisseur pousse et blesse pendant 8 s. Utilise-le pour jeter l’ennemi hors de l’objectif, contre un mur ou dans le vide."
+  },
+  "enchainements": [
+    {
+      "nom": "Crochet et tir",
+      "etapes": [
+        "Traquelard",
+        "Déferrailleur",
+        "Déferrailleur"
+      ],
+      "but": "La cible arrive à 4,5 m de toi, là où ton fusil fait très mal."
+    },
+    {
+      "nom": "Boule puis crochet",
+      "etapes": [
+        "Compacteur de déchets",
+        "Traquelard",
+        "Déferrailleur"
+      ],
+      "but": "La boule de ferraille use la cible avant que tu l’attrapes."
+    },
+    {
+      "nom": "Reprendre des PV",
+      "etapes": [
+        "Inhalateur",
+        "Traquelard"
+      ],
+      "but": "Tu te soignes derrière le mur et tu ressors avec un crochet prêt."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Tire dès que la chaîne lâche la cible devant toi. De loin, un tir isolé ne vaut presque rien.",
+      "erreur": "Vider les 12 balles de loin et manquer le crochet suivant."
+    },
+    {
+      "usage": "Ouvre-le devant un tir lourd, puis renvoie la boule sur un groupe. Il te couvre 2 s.",
+      "erreur": "L’ouvrir contre un rayon ou un héros de mêlée."
+    },
+    {
+      "usage": "Attends que la cible ait utilisé son esquive. Un passage étroit t’aide beaucoup.",
+      "erreur": "Le lancer à travers un écran, il s’arrête dessus."
+    },
+    {
+      "usage": "Inspire par petites bouffées à couvert, et arrête quand tu es assez haut. La jauge remonte seule.",
+      "erreur": "Le vider entièrement au premier dégât."
+    },
+    {
+      "usage": "Marche vers eux en gardant la visée. Coince-les contre un mur pour toucher avec tout.",
+      "erreur": "Pousser une cible hors de portée de ton équipe."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu manques de balles après un crochet.",
+      "Utile si tu veux crocheter pendant ton ultime : Traquelard revient alors 80 % plus vite."
+    ],
+    "major": [
+      "Utile si tu te soignes près de tes alliés : ils reçoivent la moitié de ce soin.",
+      "Utile si tu joues au contact et veux ralentir ceux qui fuient."
+    ]
+  },
+  "contre": [
+    "Compte 6 s après son crochet, c’est ta fenêtre pour avancer.",
+    "Reste derrière un écran ou à plus de 20 m.",
+    "Coupe ses soins pendant l’inhalateur, ou frappe-le fort juste après."
+  ],
+  "duels": {
+    "baptiste": "Son champ sauve la cible que tu accroches. Casse-le, il n’a que 150 PV, ou accroche Baptiste avant qu’il le pose.",
+    "bastion": "Une rafale d’assaut te tue. Accroche-le avant qu’il change de forme, sinon cache-toi 5 s.",
+    "dmon": "Crochet quand elle baisse l’écran pour frapper. Recule si elle le relève.",
+    "doctrine": "Son ultime baisse tes PV maximum. Sors de la zone de 10 m et soigne-toi après, pas pendant.",
+    "doomfist": "Attends son direct ou son saut et lance le crochet en plein vol. Son attaque s’arrête et il arrive devant ton fusil.",
+    "lucio": "Il te repousse et accélère les siens. Accroche-le quand son onde est partie.",
+    "winston": "Laisse-le sauter sur ton équipe, puis tire au contact. Garde le crochet pour sa fuite.",
+    "wrecking-ball": "Accroche-le quand il passe près de toi, il perd son élan. Tire tout de suite, avant qu’il se remette en boule."
+  },
+  "etiquettes": [
+    "controle",
+    "auto-soin",
+    "anti-projectile"
+  ]
+}

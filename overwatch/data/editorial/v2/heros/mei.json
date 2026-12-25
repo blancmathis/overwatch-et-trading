@@ -1,0 +1,92 @@
+{
+  "id": "mei",
+  "empreinte": "c5d5533fd139",
+  "essentiel": {
+    "plan": "Tiens un passage étroit, coupe un ennemi de son équipe avec le mur et ralentis-le.",
+    "force": "Ton mur de cinq piliers sépare un tank de ses soutiens pendant 5 s au plus.",
+    "erreur": "Poser le mur devant ton propre tank qui avance."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "Tu survis facilement, mais un mauvais mur gêne ton équipe."
+  },
+  "jeu": {
+    "placement": "Place-toi à un coin près de l’objectif, à moins de 12 m du passage. Loin, utilise les stalactites.",
+    "cibles": "Prends l’ennemi qui a passé la porte le premier. Contre un groupe, ralentis le héros de tête.",
+    "ultime": "Lance Blizzard dans un endroit sans sortie, puis ferme la porte avec ton mur. Il faut environ 2 s dans la zone pour geler."
+  },
+  "enchainements": [
+    {
+      "nom": "Isoler une cible",
+      "etapes": [
+        "Mur de glace",
+        "Canon endothermique"
+      ],
+      "but": "Tu fermes derrière la cible et ton équipe la tue sans qu’elle soit soignée."
+    },
+    {
+      "nom": "Zone gelée",
+      "etapes": [
+        "Blizzard",
+        "Mur de glace"
+      ],
+      "but": "Le mur retient les ennemis assez longtemps pour qu’ils gèlent."
+    },
+    {
+      "nom": "Reprendre son souffle",
+      "etapes": [
+        "Cryostase",
+        "Mur de glace"
+      ],
+      "but": "Tu te soignes, puis tu bloques le chemin de ton poursuivant."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "De près, tiens le souffle sur la cible pour la ralentir de 30 %. De loin, un pic à la tête punit un héros qui s’arrête.",
+      "erreur": "Vider tes 140 munitions sur un tank plein."
+    },
+    {
+      "usage": "Attends d’être à un tiers de tes PV, avec un allié proche. Sors plus tôt si la voie est libre.",
+      "erreur": "Geler sur place, seule, entourée d’ennemis : ils t’attendent."
+    },
+    {
+      "usage": "Lance-le derrière le premier ennemi qui entre. Il peut aussi bloquer un ultime ou un sniper.",
+      "erreur": "Couper la vue à tes propres soutiens."
+    },
+    {
+      "usage": "Vise l’objectif quand il faut le défendre ou le reprendre. Continue à souffler dedans.",
+      "erreur": "Le lancer sur un espace ouvert avec trois sorties."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tes alliés se battent dans ton Blizzard : il les soigne de 50 PV par seconde.",
+      "Utile si tu as du mal à monter : ton double saut crée un pilier qui te lance en l’air."
+    ],
+    "major": [
+      "Utile si tu gardes ton souffle sur la même cible : elle finit gelée.",
+      "Utile si l’on te plonge souvent, car ta glace blesse ceux qui t’entourent."
+    ]
+  },
+  "contre": [
+    "Ne passe pas la porte le premier et seul, elle attend ça pour poser son mur.",
+    "Combats-la à plus de 12 m : il ne lui reste que ses pics.",
+    "Quand elle est en glace, prépare ton tir pour la sortie ou pars t’occuper d’un autre."
+  ],
+  "duels": {
+    "doctrine": "Il s’envole par-dessus la glace. Surprends-le à un angle, avant qu’il soit imprégné.",
+    "dva": "Ton souffle passe à travers sa matrice. Ralentis-la avant qu’elle reparte.",
+    "jetpack-cat": "Elle passe au-dessus de tout. Isole plutôt l’allié qu’elle soigne.",
+    "junker-queen": "Garde-la à 6 m avec le ralentissement, car sa hache porte à 4,5 m. Mets le mur entre elle et son équipe.",
+    "juno": "Elle plane par-dessus ton mur. Attends la fin de Vol plané, puis vise au pic.",
+    "mauga": "Coupe-le de ses soutiens quand il a chargé. Ses balles tapent dans la glace, pas dans ton équipe.",
+    "pharah": "Tes pics seuls peuvent l’atteindre. Tire quand elle redescend, ou élève-toi avec ton mur.",
+    "roadhog": "Dresse un pilier entre lui et l’allié accroché : la chaîne lâche. Ralentis-le ensuite dans un coin."
+  },
+  "etiquettes": [
+    "controle",
+    "auto-soin",
+    "degats-zone"
+  ]
+}

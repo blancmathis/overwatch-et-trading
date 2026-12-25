@@ -1,0 +1,90 @@
+{
+  "id": "domina",
+  "empreinte": "baf0f8c0665a",
+  "essentiel": {
+    "plan": "Verrouille un couloir avec tes écrans et tiens l’ennemi au bout de ton rayon.",
+    "force": "Ton rayon porte à 25 m et finit par un tir de 60 dégâts.",
+    "erreur": "Abandonner ton couloir pour poursuivre : tu n’as aucun déplacement."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "Le tir est simple, mais poser les écrans au bon endroit demande de l’avance."
+  },
+  "jeu": {
+    "placement": "Choisis un angle avec une longue ligne de vue et un mur derrière l’ennemi. Pose la matrice avant que le combat démarre.",
+    "cibles": "Maintiens le rayon sur la même cible jusqu’au tir final. Pousse ensuite contre un mur celui qui s’approche.",
+    "ultime": "Panoptique enferme les ennemis touchés pendant 5 s et coupe les soins venus de l’extérieur. Fais tirer ton équipe sur la cible : ses tirs traversent ta prison, seuls les ennemis peuvent la casser."
+  },
+  "enchainements": [
+    {
+      "nom": "Contre le mur",
+      "etapes": [
+        "Répulseurs soniques",
+        "Charge cristalline",
+        "Magnum à photons"
+      ],
+      "but": "L’ennemi étourdi reçoit le cristal, puis le rayon complet."
+    },
+    {
+      "nom": "Prison et cristal",
+      "etapes": [
+        "Panoptique",
+        "Charge cristalline"
+      ],
+      "but": "La cible enfermée a peu de place pour éviter le cristal, qui traverse la prison."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Garde la cible dans le rayon 0,8 s pour obtenir le tir final. Vise la tête au dernier moment.",
+      "erreur": "Relâcher ou changer de cible juste avant le tir."
+    },
+    {
+      "usage": "Pose les segments pour couvrir ton équipe, pas seulement toi. Chaque segment a 225 PV, donc un trou peut s’ouvrir.",
+      "erreur": "La poser trop tôt : elle ne reste que 8 s."
+    },
+    {
+      "usage": "Attends que l’ennemi soit entre toi et un mur. Le choc double les dégâts et l’étourdit 0,5 s.",
+      "erreur": "Repousser un tank que ton équipe était en train de tuer."
+    },
+    {
+      "usage": "Envoie le cristal vers la cible et réactive quand il arrive sur elle. Il traverse les écrans, et le centre de l’explosion fait 100 dégâts.",
+      "erreur": "Viser un mur trop proche : le cristal explose tout seul contre le décor."
+    },
+    {
+      "usage": "Tire dans l’axe d’un couloir pour traverser plusieurs ennemis. Attends qu’ils aient utilisé leurs fuites.",
+      "erreur": "Le lancer sur un ennemi entouré des siens : ils cassent la prison et l’explosion faiblit ou disparaît."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu perds souvent tes boucliers avant ta deuxième matrice.",
+      "Utile si tes cibles restent souvent juste hors de portée : ton rayon va 20 % plus loin."
+    ],
+    "major": [
+      "Utile si l’ennemi a beaucoup de héros rapides à ralentir.",
+      "Utile si ton équipe avance pendant la matrice : tu peux la déplacer une fois."
+    ]
+  },
+  "contre": [
+    "Passe par le côté ou par le haut : ses écrans ne couvrent qu’un axe.",
+    "Ne te bats pas dos à un mur, sinon ses répulseurs t’étourdissent.",
+    "Si un allié est enfermé dans le Panoptique, casse sa prison : elle explose moins fort ou pas du tout."
+  ],
+  "duels": {
+    "ana": "Bouge quand la grenade passe au-dessus de l’écran. Recule 3 s à couvert, le temps que tes soins reviennent.",
+    "doomfist": "Garde les répulseurs pour son arrivée. Tiens-toi loin des murs, où son direct frappe plus fort.",
+    "hazard": "Garde les répulseurs pour la fin de son saut, puis renvoie-le. Pose la matrice pour arrêter les pointes de sa garde.",
+    "lifeweaver": "Son emprise met un allié hors de portée de ton rayon. Attends qu’il l’ait utilisée, puis lance Panoptique pendant ses 18 s de recharge.",
+    "mizuki": "Reste derrière un segment d’écran quand il prépare sa chaîne. Change d’angle si son équipe se soigne plus vite que tu ne la blesses.",
+    "symmetra": "Ton écran charge son rayon : ne le pose pas devant elle. Tiens-la à plus de 12 m et casse ses tourelles.",
+    "winston": "Repousse-le dès qu’il atterrit, avant qu’il s’installe dans sa bulle. Tire ensuite, c’est une grande cible.",
+    "wrecking-ball": "Laisse-le entrer, puis repousse-le contre un mur. Remets le rayon sur lui quand il se relève."
+  },
+  "etiquettes": [
+    "ecran",
+    "repousse",
+    "controle",
+    "degats-zone"
+  ]
+}

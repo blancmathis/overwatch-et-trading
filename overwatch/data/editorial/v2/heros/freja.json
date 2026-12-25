@@ -1,0 +1,97 @@
+{
+  "id": "freja",
+  "empreinte": "90369adb60bf",
+  "essentiel": {
+    "plan": "Rue, vise, tire, et recommence : chaque ruée recharge ton carreau explosif.",
+    "force": "Un carreau direct fait 115 dégâts, et il part très vite.",
+    "erreur": "Rester immobile en l’air entre deux tirs : tu es ralentie quand tu vises."
+  },
+  "difficulte": {
+    "note": 3,
+    "raison": "Le rythme ruée puis tir est strict, et tu n’as que 225 PV."
+  },
+  "jeu": {
+    "placement": "Joue sur les côtés, assez loin pour que l’explosion ne te touche pas. Garde une ruée pour repartir derrière un mur.",
+    "cibles": "Vise les tanks lents et les soutiens sans esquive. Tire sur un mur ou un sol tout proche si la cible est trop fine.",
+    "ultime": "Les bolas attirent les ennemis proches et ralentissent la cible de 85 %. Vise le héros au milieu du groupe et préviens les alliés qui font des dégâts de zone."
+  },
+  "enchainements": [
+    {
+      "nom": "Double carreau",
+      "etapes": [
+        "Dans le mille",
+        "Ruée rapide",
+        "Dans le mille"
+      ],
+      "but": "La ruée rend le tir prêt tout de suite : deux explosions en peu de temps."
+    },
+    {
+      "nom": "Tir plongeant",
+      "etapes": [
+        "Courant ascendant",
+        "Dans le mille",
+        "Ruée rapide",
+        "Dans le mille"
+      ],
+      "but": "Tu montes, tu tires d’en haut et tu quittes l’axe avant la réponse."
+    },
+    {
+      "nom": "Regrouper",
+      "etapes": [
+        "Tir de bolas",
+        "Ruée rapide",
+        "Dans le mille"
+      ],
+      "but": "Les bolas tassent l’ennemi, le carreau touche tout le paquet."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Lance-les quand l’équipe adverse passe une porte. La cible touchée ne marche presque plus.",
+      "erreur": "Viser un héros seul loin des siens."
+    },
+    {
+      "usage": "Alterne avec le tir : une ruée, un carreau. Change de direction à chaque fois.",
+      "erreur": "Utiliser les deux charges de suite sans tirer."
+    },
+    {
+      "usage": "Vise, tire, puis bouge aussitôt. Le carreau se plante dans la cible et explose peu après.",
+      "erreur": "Garder la visée trop longtemps, tu avances au ralenti."
+    },
+    {
+      "usage": "Prends de la hauteur pour voir derrière un écran ou fuir un héros de mêlée.",
+      "erreur": "Monter face à deux tireurs instantanés."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu réussis souvent des tirs directs : chacun rend 5 carreaux.",
+      "Utile si tu cherches des angles lointains ou si tu fuis des plongeurs."
+    ],
+    "major": [
+      "Utile si tu restes longtemps en l’air après ton envol : tu récupères 30 PV par seconde jusqu’au sol.",
+      "Utile si tu veux deux envols pour rester au-dessus du combat."
+    ]
+  },
+  "contre": [
+    "Tire quand elle vise en l’air, car elle avance alors au ralenti.",
+    "Reste loin de tes alliés quand son ultime est prêt : les bolas attirent tous les voisins.",
+    "Compte ses deux ruées, puis engage pendant les 4,5 s de recharge."
+  ],
+  "duels": {
+    "ashe": "À la lunette, elle te suit en l’air. Approche à couvert et oblige-la à utiliser son canon scié.",
+    "brigitte": "Reste à plus de 20 m, hors de son Fléau cinglant. Casse son bouclier, puis vise ses alliés.",
+    "dva": "Tire quand sa matrice s’arrête, elle tient 3 s au plus. Si elle te vole dessus, fuis vers ton tank.",
+    "junkrat": "Attaque d’en haut et change d’angle après chaque tir. Ses grenades arrivent mal en l’air.",
+    "juno": "Ses torpilles te verrouillent en l’air. Pose-toi derrière un mur avant la fin du verrouillage.",
+    "pharah": "Vise-la à la fin de son saut, quand elle plane. Ton carreau va assez vite pour la toucher.",
+    "reinhardt": "Tire sur le sol derrière lui ou contourne l’écran en l’air. Reste au-dessus de son marteau.",
+    "soldier-76": "Ne plane pas dans sa vue. Tire depuis un coin, au sol, et rue derrière le mur."
+  },
+  "etiquettes": [
+    "grande-mobilite",
+    "degats-zone",
+    "controle",
+    "anti-air"
+  ]
+}

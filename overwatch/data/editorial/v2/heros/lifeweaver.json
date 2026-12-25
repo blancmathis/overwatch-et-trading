@@ -1,0 +1,100 @@
+{
+  "id": "lifeweaver",
+  "empreinte": "c0bb8ed4d32f",
+  "essentiel": {
+    "plan": "Soigne à la chaîne depuis l’arrière et garde l’emprise pour l’allié qui va mourir.",
+    "force": "Ton emprise tire un allié jusqu’à 30 m vers toi et le protège pendant le trajet.",
+    "erreur": "Tirer un allié qui était en train de gagner : tu lui fais perdre l’élimination."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "Les soins sont faciles à viser ; choisir qui tirer, et quand, ne l’est pas."
+  },
+  "jeu": {
+    "placement": "Reste loin derrière, près d’un mur, avec tous tes alliés à moins de 30 m. Garde la plateforme sous toi ou sous un tireur.",
+    "cibles": "Charge la fleur sur l’allié le plus touché. Sors les épines quand personne n’a besoin de toi ou sur un tank proche.",
+    "ultime": "Plante l’Arbre de vie au milieu du groupe quand un gros ultime arrive : 150 PV d’un coup, puis 90 par impulsion. Son tronc coupe aussi une ligne de tir."
+  },
+  "enchainements": [
+    {
+      "nom": "Sauver et relever",
+      "etapes": [
+        "Emprise salvatrice",
+        "Fleur de soins"
+      ],
+      "but": "L’allié atterrit près de toi, un soin plein l’attend."
+    },
+    {
+      "nom": "Fuir en hauteur",
+      "etapes": [
+        "Plateforme de pétales",
+        "Élan régénérant"
+      ],
+      "but": "La plateforme monte, puis l’élan t’éloigne du plongeur."
+    },
+    {
+      "nom": "Tenir l’objectif",
+      "etapes": [
+        "Arbre de vie",
+        "Fleur de soins"
+      ],
+      "but": "L’arbre soigne tout le monde pendant que tu charges sur le plus blessé."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Relâche une charge pleine, 90 PV, dès que l’allié prend un coup. Garde la touche enfoncée en te déplaçant.",
+      "erreur": "Envoyer des soins à peine chargés : 10 PV chacun."
+    },
+    {
+      "usage": "Tire sur ce qui est proche et gros. Ta réserve de soins se remplit en même temps.",
+      "erreur": "Passer aux épines quand ton tank est sous la moitié."
+    },
+    {
+      "usage": "Pose-la avant le besoin : elle ne monte que si quelqu’un marche dessus. Un ennemi peut aussi la déclencher, ce qui l’écarte de ton équipe.",
+      "erreur": "Bloquer la vue de ton équipe avec une plateforme levée."
+    },
+    {
+      "usage": "Pars sur le côté, tu te soignes de 55 PV. Il recharge en 5 s.",
+      "erreur": "L’utiliser pour te déplacer entre deux combats."
+    },
+    {
+      "usage": "Regarde les PV et la position des alliés, prêt à appuyer. Mets-toi en sécurité avant, car l’allié arrive sur toi.",
+      "erreur": "Tirer par réflexe un allié qui ne risque rien : elle met 18 s à revenir."
+    },
+    {
+      "usage": "Mets-le à couvert, il a 1200 PV. Il donne un surplus aux alliés déjà pleins.",
+      "erreur": "Le planter à la vue de toute l’équipe adverse."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si un tireur allié garde ta plateforme longtemps.",
+      "Utile si l’on t’attrape malgré ton élan : il va 20 % plus loin."
+    ],
+    "major": [
+      "Utile si tu préfères donner du surplus et de la vitesse à un allié.",
+      "Utile si tu attaques souvent aux épines : une série réussie explose pour 40 dégâts."
+    ]
+  },
+  "contre": [
+    "Attaque Vital en premier : il a une seule esquive et peu de dégâts.",
+    "Après l’emprise, tu as 18 s pour tuer une cible sans qu’il la sauve.",
+    "Casse l’arbre à plusieurs, car il a 1200 PV, ou déplace le combat à plus de 12 m de lui."
+  ],
+  "duels": {
+    "domina": "Mets un tireur sur la plateforme, il voit par-dessus ses segments. Tire à toi celui qu’elle pousse contre un mur.",
+    "doomfist": "Il cherche un mur derrière toi. Mets-toi au milieu d’une pièce et près d’un allié qui repousse.",
+    "sigma": "Quand il prépare son flux, tire l’allié le plus blessé hors de la zone. Lève une plateforme entre vous pour arrêter son rocher.",
+    "torbjorn": "Tire vers toi l’allié que la tourelle vise. Plante l’arbre derrière un mur, hors de sa vue.",
+    "vendetta": "Ses trois coups d’épée retirent 210 de tes 250 PV. Pars sur le côté dès qu’elle lance son épée, puis colle Brigitte ou ton tank.",
+    "widowmaker": "Lève une plateforme ou l’arbre entre elle et ton équipe. Bouge toujours, tu es une grande cible.",
+    "winston": "Ne perds pas ton élan au premier saut. Monte sur ta plateforme et demande à ton tank de revenir.",
+    "wrecking-ball": "Reste loin des bords et colle un mur. Garde l’élan pour son pilonnage, pas pour son passage."
+  },
+  "etiquettes": [
+    "soin-cible",
+    "soin-zone",
+    "immortalite"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "tracer",
+  "empreinte": "b05f6dfbe6a6",
+  "essentiel": {
+    "plan": "Entre par l’arrière, force deux ennemis à se retourner et repars avant de perdre ta vie.",
+    "force": "Trois transferts et un rappel : tu choisis presque chaque combat.",
+    "erreur": "Dépenser les trois transferts pour arriver."
+  },
+  "difficulte": {
+    "note": 3,
+    "raison": "Tu as seulement 175 PV et tout se joue de très près, au bon moment."
+  },
+  "jeu": {
+    "placement": "Tourne derrière la ligne adverse, près d’un kit de soins. Attaque quand ton tank attaque, pas avant.",
+    "cibles": "Prends un soutien isolé ou un tireur qui recharge. Laisse le tank, tes balles ne l’inquiètent pas.",
+    "ultime": "La bombe colle à une cible et explose après 1 s : 350 dégâts au centre. Colle-la à un héros déjà immobile ou qui vient d’user sa fuite."
+  },
+  "enchainements": [
+    {
+      "nom": "Bombe collée",
+      "etapes": [
+        "Transfert",
+        "Bombe à impulsion",
+        "Transfert"
+      ],
+      "but": "Tu traverses la cible, tu colles, et tu sors avant le souffle."
+    },
+    {
+      "nom": "Un chargeur",
+      "etapes": [
+        "Transfert",
+        "Pulseurs",
+        "Mêlée"
+      ],
+      "but": "Les balles et le coup de mêlée finissent un soutien, puis tu recharges en te cachant."
+    },
+    {
+      "nom": "Retour sûr",
+      "etapes": [
+        "Pulseurs",
+        "Rappel"
+      ],
+      "but": "Tu prends un risque, puis tu reviens 3 s en arrière avec tes PV."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Reste collée, presque au contact, et suis la tête. Un chargeur complet part en 1 s.",
+      "erreur": "Tirer à distance moyenne : tes balles ne font presque plus rien."
+    },
+    {
+      "usage": "Bouge sur les côtés, une charge à la fois. Garde toujours la dernière pour partir.",
+      "erreur": "Traverser la cible sans savoir où tu arrives."
+    },
+    {
+      "usage": "Garde-le pour le vrai danger ou pour enlever un effet. Pense à l’endroit où tu étais 3 s plus tôt.",
+      "erreur": "L’utiliser pour te soigner de quelques PV."
+    },
+    {
+      "usage": "Approche-toi, colle la bombe, puis sors. Cet ultime revient vite, donc ne le garde pas tout le match.",
+      "erreur": "La jeter de loin à travers une matrice."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu te bats loin des kits de soins.",
+      "Utile si tu manques de balles de près : un coup de mêlée réussi en rend 12."
+    ],
+    "major": [
+      "Utile si tu connais bien les kits : ils rendent un transfert.",
+      "Utile si tu repars au combat juste après Rappel : il te donne 50 PV et 20 balles de surplus."
+    ]
+  },
+  "contre": [
+    "Joue à deux : elle déteste qu’un second héros se retourne.",
+    "Garde ton contrôle pour après son rappel, elle attend 12 s.",
+    "Colle-toi à un mur ou un coin, elle ne tourne plus autour de toi."
+  ],
+  "duels": {
+    "cassidy": "Reste hors de ses 7 m tant que la grenade flash est prête. Fais-la lancer sur un autre, puis entre.",
+    "doctrine": "Trois transferts contre une seule fuite. Attaque même s’il s’envole, il se repose vite.",
+    "hanzo": "Une flèche chargée à la tête te tue. Prends-le de tout près, après sa Rafale, qui revient en 8 s.",
+    "hazard": "Ses pointes te cherchent seules à 7 m. Change de cible quand il lève la garde.",
+    "junkrat": "N’entre pas par le couloir piégé. Prends-le quand il saute à la mine, il est seul en l’air.",
+    "juno": "Reste dessous pendant qu’elle plane. Passe derrière un mur avec un transfert pour couper le verrouillage de ses torpilles.",
+    "lifeweaver": "Attends qu’il parte en élan et suis-le. Ses épines te manquent quand tu changes de côté.",
+    "mercy": "Force-la à voler sans cesse. Même vivante, elle ne soigne plus personne."
+  },
+  "etiquettes": [
+    "grande-mobilite",
+    "tir-instantane",
+    "auto-soin"
+  ]
+}

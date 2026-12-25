@@ -1,0 +1,99 @@
+{
+  "id": "soldier-76",
+  "empreinte": "78b5bdff5f3d",
+  "essentiel": {
+    "plan": "Tire en continu à moyenne distance, finis à la roquette et cours vers un nouvel angle.",
+    "force": "Tu portes ton propre soin et un sprint sans limite.",
+    "erreur": "Rester debout au milieu du couloir parce que ton champ te soigne."
+  },
+  "difficulte": {
+    "note": 1,
+    "raison": "Tu vises, tu tires, tu cours : c’est un bon premier tireur."
+  },
+  "jeu": {
+    "placement": "Prends un petit toit ou un coin, avec un abri à portée. Cours par un côté dès que l’ennemi te regarde trop.",
+    "cibles": "Vise les héros en l’air et les cibles déjà blessées. Garde les roquettes pour finir ou pour casser un écran.",
+    "ultime": "Visière tactique vise pour toi pendant 6 s, jusqu’à 45 m. Active-la d’un angle haut quand les fuites et les écrans sont utilisés."
+  },
+  "enchainements": [
+    {
+      "nom": "Rafale et roquettes",
+      "etapes": [
+        "Fusil à impulsions",
+        "Roquettes LX"
+      ],
+      "but": "Les balles usent la cible, la volée fait 120 dégâts en tir direct."
+    },
+    {
+      "nom": "Position tenue",
+      "etapes": [
+        "Champ biotique",
+        "Fusil à impulsions",
+        "Roquettes LX"
+      ],
+      "but": "Tu te soignes 40 PV par seconde sans arrêter de tirer."
+    },
+    {
+      "nom": "Prise d’angle",
+      "etapes": [
+        "Sprint",
+        "Visière tactique"
+      ],
+      "but": "Tu cours sur leur côté, puis tu ouvres la visière."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Tire par séries courtes au loin, continue de près. Recharge derrière un abri.",
+      "erreur": "Vider ton chargeur dans un écran plein."
+    },
+    {
+      "usage": "Va prendre une hauteur ou un côté au début du combat. Coupe le sprint avant l’angle, tu ne tires pas en courant.",
+      "erreur": "Courir au milieu de la route."
+    },
+    {
+      "usage": "Pose-le derrière un coin, avec un allié dedans. Il reste 5 s en place.",
+      "erreur": "Le poser là où l’ennemi lance déjà ses grenades."
+    },
+    {
+      "usage": "Vise le sol près de la cible ou le corps d’un tank. Elles reviennent en 6 s.",
+      "erreur": "Les tirer à bout portant : tu te blesses aussi."
+    },
+    {
+      "usage": "Commence par le soutien ou le héros en vol. Tire aussi tes roquettes pendant ce temps.",
+      "erreur": "L’ouvrir de face devant un écran frais."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu vises des cibles mobiles : tes roquettes volent 50 % plus vite.",
+      "Utile si tu gardes la visière pour les gros combats : les roquettes reviennent très vite alors."
+    ],
+    "major": [
+      "Utile si tu passes ton temps sur les côtés.",
+      "Utile si tu ne peux pas rester sur place : il te rend 30 PV par seconde et accélère tes tirs de 20 % pendant 5 s."
+    ]
+  },
+  "contre": [
+    "Fais-le sortir de son champ, il ne le retrouve qu’après 15 s.",
+    "Pendant sa visière, cache-toi 6 s derrière un mur.",
+    "Approche par un coin, il n’a rien pour te repousser."
+  ],
+  "duels": {
+    "dmon": "Son écran avale ton chargeur. Contourne-la en sprint ou vise ceux qu’elle ne couvre pas.",
+    "doomfist": "Il est plus rapide que ton sprint. Reste près d’un allié avec un contrôle et ne tire pas dans sa parade, elle renforce son direct.",
+    "freja": "Tire quand elle vise en l’air, elle ralentit. Cache-toi du carreau derrière un coin.",
+    "genji": "Cesse de tirer pendant sa riposte, puis reprends. Ne lance jamais les roquettes dedans.",
+    "jetpack-cat": "Vide ton chargeur dès qu’elle est à découvert. La visière la suit en vol.",
+    "juno": "Tire quand elle plane, elle n’a que 225 PV. Roquettes quand elle se pose.",
+    "pharah": "Garde le viseur sur elle en continu. Déplace-toi après chaque roquette qu’elle tire.",
+    "vendetta": "Elle arrive vite et bloque. Cours vers ton équipe en gardant les roquettes pour son dos."
+  },
+  "etiquettes": [
+    "tir-instantane",
+    "anti-air",
+    "soin-zone",
+    "auto-soin",
+    "degats-zone"
+  ]
+}

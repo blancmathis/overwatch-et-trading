@@ -1,0 +1,104 @@
+{
+  "id": "hudson",
+  "empreinte": "1ef8f5fc2d13",
+  "essentiel": {
+    "plan": "Va où l’on se bat pour l’objectif, bloque avec le parapluie et frappe de près.",
+    "force": "Tu vois à travers les murs les ennemis qui sont sur l’objectif.",
+    "erreur": "Sortir le parapluie trop tôt : il ne dure que 2 s."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "Le balancement et le moment du parapluie s’apprennent, le revolver est simple."
+  },
+  "jeu": {
+    "placement": "Tourne autour de l’objectif, à un angle de lui. Tu sais où attaquer grâce à Filature, donc choisis le côté sans défense.",
+    "cibles": "Prends le héros isolé que tu vois sur l’objectif. Castagne le ralentit de moitié, il ne pourra pas revenir vers les siens.",
+    "ultime": "Extinction des feux réduit la vue des ennemis touchés à 10 m et te donne 50 % de vitesse. Lance-la avant d’entrer, puis attaque du côté qu’ils ne voient pas."
+  },
+  "enchainements": [
+    {
+      "nom": "Entrée au grappin",
+      "etapes": [
+        "Tour de main",
+        "Castagne",
+        "Interrogateur"
+      ],
+      "but": "Tu arrives d’en haut, tu ralentis la cible et tu tires de près."
+    },
+    {
+      "nom": "Bloquer et répondre",
+      "etapes": [
+        "Paracoup",
+        "Interrogateur",
+        "Castagne"
+      ],
+      "but": "Le parapluie avale le gros tir, puis tu punis sa recharge."
+    },
+    {
+      "nom": "Nuit noire",
+      "etapes": [
+        "Extinction des feux",
+        "Tour de main",
+        "Castagne"
+      ],
+      "but": "L’ennemi perd la vue, tu arrives avant qu’il te trouve."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Regarde les silhouettes avant d’entrer : combien sont-ils, et lequel est seul. Dis-le à ton équipe.",
+      "erreur": "Foncer sur l’objectif sans lire cette information."
+    },
+    {
+      "usage": "Vise bien le centre : cette balle fait 35 dégâts, les autres 11 chacune. Tire de près pour que tout touche.",
+      "erreur": "Tirer de loin en comptant sur la dispersion."
+    },
+    {
+      "usage": "Ouvre-le face à un gros coup ou pour couvrir une traversée. Il ne casse pas, mais ne protège que d’un côté.",
+      "erreur": "L’ouvrir contre une petite arme et manquer l’ultime suivant."
+    },
+    {
+      "usage": "Frappe à 3,5 m, puis reste collé pendant le ralentissement de 2 s.",
+      "erreur": "Partir en avant pour voyager : tu perds ton contrôle."
+    },
+    {
+      "usage": "Accroche un point haut et lâche au sommet du balancement. Garde-le pour ressortir si tu es entré à pied.",
+      "erreur": "T’accrocher à la vue de toute l’équipe."
+    },
+    {
+      "usage": "Lance-la sur un groupe : elle touche à 12 m à la ronde. Tu tires aussi 30 % plus vite, donc attaque tout de suite.",
+      "erreur": "La lancer quand personne ne peut te suivre."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu protèges ton équipe d’une longue rafale : le parapluie dure 1 s de plus.",
+      "Utile si tu vis loin des soutiens : les kits te rendent 30 PV de plus."
+    ],
+    "major": [
+      "Utile si tu entres souvent avec Castagne : l’impact te rend 75 points de bouclier en 2 s.",
+      "Utile si tu finis souvent tes cibles, car Castagne revient à chaque élimination."
+    ]
+  },
+  "contre": [
+    "Sur l’objectif, il te voit : attends-le à un angle, pas au milieu.",
+    "Ne tire pas dans son parapluie, il est incassable : contourne-le ou attends 2 à 3 s.",
+    "Garde un recul pour son arrivée au contact, son revolver faiblit avec la distance."
+  ],
+  "duels": {
+    "brigitte": "Sa Charge de bouclier te repousse même à travers ton parapluie. Entre quand elle vient de l’utiliser, ou prends l’autre côté de l’objectif.",
+    "doctrine": "Castagne avant son élan. S’il s’envole, suis-le au grappin.",
+    "hazard": "Ouvre le parapluie quand il lève sa garde. Frappe quand il baisse les bras.",
+    "jetpack-cat": "Monte au grappin et tire à courte distance. Elle n’a que 225 PV.",
+    "mizuki": "Sa chaîne entrave tes déplacements, grappin compris. Laisse-la partir sur un autre avant d’entrer.",
+    "reinhardt": "Reste au revolver, hors des 4 m du marteau. Garde le parapluie pour sa Frappe de feu.",
+    "wrecking-ball": "Filature te montre quand il touche l’objectif. Castagne au moment où il ralentit, puis vide le revolver.",
+    "wuyang": "Sa vague te renvoie. Entre dans les 14 s qui suivent, par un angle qu’il ne voit pas."
+  },
+  "etiquettes": [
+    "ecran",
+    "controle",
+    "grande-mobilite",
+    "repousse"
+  ]
+}

@@ -1,0 +1,730 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>Carnet du bot</title>
+<link rel="icon" href="data:,">
+<style>
+:root {
+  --fond: oklch(0.975 0.006 235);
+  --feuille: oklch(0.998 0.002 235);
+  --creux: oklch(0.945 0.010 235);
+  --actif: var(--feuille);
+  --trait: oklch(0.875 0.014 240);
+  --encre: oklch(0.245 0.035 255);
+  --encre-2: oklch(0.465 0.030 252);
+  --bot: oklch(0.480 0.160 258);
+  --bot-voile: oklch(0.480 0.160 258 / .11);
+  --bot-texte: oklch(0.990 0.004 240);
+  --ref: oklch(0.600 0.022 250);
+  --bot-A: oklch(0.480 0.160 258);
+  --bot-E: oklch(0.620 0.125 78);
+  --bot-F: oklch(0.620 0.200 350);
+  --gain: oklch(0.470 0.105 163);
+  --perte: oklch(0.530 0.165 38);
+  --avis: oklch(0.945 0.045 88);
+  --avis-encre: oklch(0.375 0.065 72);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fond: oklch(0.185 0.020 255);
+    --feuille: oklch(0.225 0.023 255);
+    --creux: oklch(0.275 0.026 255);
+    --actif: oklch(0.395 0.034 255);
+    --trait: oklch(0.355 0.027 255);
+    --encre: oklch(0.945 0.008 240);
+    --encre-2: oklch(0.755 0.022 245);
+    --bot: oklch(0.755 0.125 245);
+    --bot-voile: oklch(0.755 0.125 245 / .16);
+    --bot-texte: oklch(0.190 0.030 255);
+    --ref: oklch(0.640 0.020 250);
+    --bot-A: oklch(0.660 0.150 250);
+    --bot-E: oklch(0.700 0.130 80);
+    --bot-F: oklch(0.640 0.200 340);
+    --gain: oklch(0.795 0.130 163);
+    --perte: oklch(0.755 0.135 45);
+    --avis: oklch(0.310 0.042 80);
+    --avis-encre: oklch(0.895 0.065 88);
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { scrollbar-color: var(--trait) var(--fond); -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--fond); color: var(--encre);
+  font: 400 1rem/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+::selection { background: var(--bot); color: var(--bot-texte); }
+:focus-visible { outline: 2px solid var(--bot); outline-offset: 2px; border-radius: 4px; }
+main, header, footer { max-width: 1440px; margin-inline: auto; padding-inline: clamp(16px, 3vw, 40px); }
+h1, h2, p, table, fieldset, dl, dd { margin: 0; padding: 0; border: 0; }
+h1, h2 { text-wrap: balance; letter-spacing: -.015em; line-height: 1.2; }
+h2 { font-size: 1.25rem; font-weight: 650; }
+.discret { color: var(--encre-2); }
+.gain { color: var(--gain); }
+.perte { color: var(--perte); }
+
+.avis { background: var(--avis); color: var(--avis-encre); }
+.avis p { max-width: 1440px; margin-inline: auto; padding: 9px clamp(16px, 3vw, 40px); font-size: .9375rem; }
+
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding-block: 24px 20px; }
+h1 { font-size: 1.5rem; font-weight: 700; }
+.telecharger {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px;
+  border-radius: 8px; background: var(--bot); color: var(--bot-texte); font-weight: 600; text-decoration: none;
+  transition: filter .15s;
+}
+.telecharger:hover { filter: brightness(1.12); }
+.telecharger svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+.choix { display: flex; flex-wrap: wrap; gap: 16px 32px; }
+legend { padding: 0; margin-bottom: 6px; font-size: .875rem; color: var(--encre-2); }
+.options { display: flex; background: var(--creux); border-radius: 10px; padding: 3px; }
+.options label { position: relative; flex: 1 1 auto; cursor: pointer; }
+.options input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.options span {
+  display: flex; flex-direction: column; justify-content: center; min-height: 44px; padding: 4px 14px;
+  border-radius: 8px; line-height: 1.25; font-weight: 600; font-size: .9375rem; white-space: nowrap; transition: background .15s;
+}
+.options small { font-weight: 400; font-size: .8125rem; color: var(--encre-2); }
+.options label:hover span { background: color-mix(in oklch, var(--actif) 55%, transparent); }
+.options input:checked + span { background: var(--actif); box-shadow: 0 1px 3px oklch(0.2 0.03 255 / .2); }
+.options input:checked + span b { color: var(--bot); }
+.options a { flex: 1 1 auto; color: inherit; text-decoration: none; border-radius: 8px; }
+.options a:hover span { background: color-mix(in oklch, var(--actif) 55%, transparent); }
+.options input:focus-visible + span { outline: 2px solid var(--bot); outline-offset: 1px; }
+.options b { font-weight: 650; }
+.regle { margin-top: 12px; max-width: 72ch; color: var(--encre-2); }
+
+.bilan { display: grid; grid-template-columns: minmax(330px, 5fr) 9fr; gap: 32px 48px; margin-top: 28px; padding-block: 28px; border-block: 1px solid var(--trait); }
+.bilan > * { min-width: 0; }
+#verdict { font-size: clamp(1.625rem, 2.5vw, 2.125rem); font-weight: 700; letter-spacing: -.025em; }
+#ecart { margin-top: 8px; }
+.comparaison { width: 100%; margin-top: 20px; border-collapse: collapse; }
+.comparaison th { font-weight: 400; text-align: left; color: var(--encre-2); }
+.comparaison thead th { font-size: .875rem; padding-bottom: 6px; vertical-align: bottom; }
+.comparaison :is(td, thead th:not(:first-child)) { text-align: right; }
+.comparaison tbody :is(th, td) { padding: 9px 0; border-top: 1px solid var(--trait); vertical-align: baseline; }
+.comparaison td { padding-left: 12px !important; white-space: nowrap; }
+.comparaison td:nth-child(2) { font-weight: 650; font-size: 1.125rem; }
+.comparaison td small { display: block; font-size: .875rem; font-weight: 400; }
+.comparaison i { display: inline-block; width: 14px; height: 3px; margin-right: 6px; vertical-align: middle; border-radius: 2px; background: var(--bot); }
+.comparaison i.ref { background: var(--ref); }
+#prudence { margin-top: 16px; font-size: .9375rem; }
+
+.tete-courbe { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 20px; }
+#lecture { font-size: .9375rem; min-height: 1.5em; }
+#lecture b { font-weight: 650; }
+#lecture .bot { color: var(--bot); }
+.courbe { display: block; width: 100%; height: 390px; margin-top: 10px; touch-action: pan-y; cursor: crosshair; }
+.courbe text { fill: var(--encre-2); font-size: 12.5px; }
+.courbe .grille { stroke: var(--trait); stroke-width: 1; }
+.courbe .depart { stroke: var(--encre-2); stroke-width: 1; stroke-dasharray: 2 4; }
+.courbe .ligne { fill: none; stroke-linejoin: round; stroke: var(--bot); stroke-width: 2; }
+.courbe .ligne.ref { stroke: var(--ref); stroke-width: 1.5; }
+#courbe .bande { fill: var(--bot-voile); }
+#courbe .rail { fill: var(--creux); }
+#courbe .pos { cursor: pointer; }
+#courbe .pos.g { fill: var(--gain); }
+#courbe .pos.p { fill: var(--perte); }
+#courbe .pos:hover { opacity: .7; }
+.courbe .curseur { stroke: var(--encre-2); stroke-width: 1; }
+.aide { font-size: .875rem; color: var(--encre-2); margin-top: 6px; }
+
+.trades { margin-top: 36px; }
+.tete-trades { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px 24px; margin-bottom: 14px; }
+#somme { margin-top: 4px; color: var(--encre-2); }
+.tableau { width: 100%; border-collapse: collapse; background: var(--feuille); font-size: .9375rem; line-height: 1.4; }
+.tableau th { position: sticky; top: 0; z-index: 1; background: var(--creux); text-align: left; font-size: .875rem; font-weight: 600; padding: 10px 12px; vertical-align: bottom; }
+.tableau td { padding: 12px; border-top: 1px solid var(--trait); vertical-align: top; }
+.tableau .n { text-align: right; white-space: nowrap; }
+.tableau small { display: block; font-size: .875rem; color: var(--encre-2); }
+.tableau td.gain small, .tableau td.perte small { color: inherit; }
+.tableau .net { font-weight: 650; }
+.tableau .date { white-space: nowrap; }
+.tableau .raison { min-width: 170px; max-width: 320px; }
+.tableau .phrase { min-width: 210px; max-width: 330px; }
+#lignes tr { cursor: pointer; transition: background .15s; }
+#lignes tr:hover, #lignes tr.choisi { background: var(--bot-voile); }
+.vide { padding: 32px 12px; background: var(--feuille); color: var(--encre-2); }
+
+.mots { margin-top: 44px; padding-top: 28px; border-top: 1px solid var(--trait); }
+.mots dl { margin-top: 16px; columns: 3 300px; column-gap: 40px; }
+.mots div { break-inside: avoid; padding-bottom: 14px; }
+.mots dt { font-weight: 650; }
+.mots dd { color: var(--encre-2); font-size: .9375rem; }
+/* Vue « En direct » */
+.options.vues span { padding-inline: 18px; }
+.etat { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: .9375rem; color: var(--encre-2); }
+.etat b { color: var(--encre); font-weight: 650; }
+.point { width: 10px; height: 10px; border-radius: 50%; background: var(--ref); }
+.point.marche { background: var(--gain); }
+.point.arrete { background: var(--perte); }
+.alerte { margin-top: 12px; padding: 10px 14px; border-radius: 8px; background: var(--avis); color: var(--avis-encre); font-size: .9375rem; max-width: 80ch; }
+.bilan .verdict { margin-top: 14px; font-size: clamp(1.625rem, 2.5vw, 2.125rem); font-weight: 700; letter-spacing: -.025em; }
+.pourquoi { margin-top: 8px; max-width: 60ch; }
+.sous-titre { margin-top: 4px; color: var(--encre-2); max-width: 75ch; }
+.decision { margin-top: 14px; }
+.pastille { display: inline-block; width: 11px; height: 11px; margin-right: 7px; border-radius: 3px; background: var(--c); }
+.pastille.ref { height: 0; border-top: 2px dashed var(--ref); border-radius: 0; background: none; vertical-align: middle; }
+.classement { width: 100%; margin-top: 18px; border-collapse: collapse; }
+.classement th { font-size: .875rem; font-weight: 400; color: var(--encre-2); text-align: left; padding: 0 0 6px; vertical-align: bottom; }
+.classement tbody :is(th, td) { padding: 11px 0; border-top: 1px solid var(--trait); vertical-align: baseline; }
+.classement tbody th { white-space: nowrap; font-size: 1rem; font-weight: 650; color: var(--encre); }
+.classement small { display: block; font-size: .875rem; font-weight: 400; color: var(--encre-2); }
+.classement .n { text-align: right; white-space: nowrap; padding-left: 14px; }
+.classement .fort { font-size: 1.125rem; font-weight: 650; }
+.classement tbody th small { padding-left: 18px; }
+.classement .absent :is(th, td) { color: var(--encre-2); font-weight: 400; }
+.notes { margin: 14px 0 0; padding: 0; list-style: none; font-size: .9375rem; color: var(--encre-2); max-width: 62ch; }
+.notes li + li { margin-top: 4px; }
+.courbe.trois { height: 440px; }
+.courbe .bot { fill: none; stroke: var(--c); stroke-width: 2; stroke-linejoin: round; }
+.courbe .garder { fill: none; stroke: var(--ref); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.courbe .nom { fill: var(--encre); font-weight: 650; }
+.courbe .rond { fill: var(--c); stroke: var(--fond); stroke-width: 2; }
+.lus { display: flex; flex-wrap: wrap; gap: 2px 18px; margin-top: 8px; font-size: .9375rem; }
+.lus b { font-weight: 650; }
+.lus time { min-width: 7.5em; color: var(--encre-2); }
+.jour { margin-top: 36px; }
+.tableau .nom-bot { white-space: nowrap; }
+.tableau details { margin-top: 6px; font-size: .875rem; color: var(--encre-2); }
+.tableau summary { cursor: pointer; padding: 4px 0; }
+.tableau ol { margin: 4px 0 0; padding-left: 18px; }
+.tableau li + li { margin-top: 4px; }
+#vue-direct .trades .tableau, #vue-direct .trades .vide { margin-top: 14px; }
+.voir { margin-top: 44px; padding-top: 28px; border-top: 1px solid var(--trait); }
+.info { display: inline-block; margin-left: 8px; padding: 2px 10px; border-radius: 99px; background: var(--creux); color: var(--encre-2); font-size: .8125rem; font-weight: 600; letter-spacing: 0; vertical-align: middle; }
+.marches { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 48px; margin-top: 24px; }
+.marches > * { min-width: 0; }
+h3, h4, .signaux { margin: 0; padding: 0; }
+h3 { font-size: 1.125rem; font-weight: 650; }
+h4 { margin-top: 18px; font-size: .9375rem; font-weight: 650; }
+.mini { display: block; width: 100%; height: 220px; margin-top: 12px; }
+.mini text { fill: var(--encre-2); font-size: 12.5px; }
+.mini .grille { stroke: var(--trait); }
+.mini path { fill: none; stroke: var(--bot); stroke-width: 2; stroke-linejoin: round; }
+.mini path.ref { stroke: var(--ref); stroke-width: 2; stroke-dasharray: 5 4; }
+.legende { display: flex; flex-wrap: wrap; gap: 2px 18px; margin-top: 6px; font-size: .875rem; color: var(--encre-2); }
+.legende i { display: inline-block; width: 18px; border-top: 2px solid var(--bot); margin-right: 6px; vertical-align: middle; }
+.legende i.ref { border-top: 2px dashed var(--ref); }
+.signaux { list-style: none; }
+.signaux li { padding: 9px 0; border-top: 1px solid var(--trait); }
+.signaux li:first-child { border-top: 0; }
+.signaux small { display: block; font-size: .875rem; color: var(--encre-2); }
+
+footer { margin-top: 28px; padding-block: 20px 40px; font-size: .875rem; color: var(--encre-2); }
+footer p { max-width: 75ch; }
+
+@media (max-width: 1080px) {
+  .bilan, .marches { grid-template-columns: 1fr; }
+  .tableau, .tableau tbody { display: block; background: none; }
+  .tableau thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .tableau tr { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; padding: 16px; margin-bottom: 12px; background: var(--feuille); border: 1px solid var(--trait); border-radius: 10px; }
+  .tableau td { display: block; padding: 0; border: 0; max-width: none !important; min-width: 0 !important; }
+  .tableau td::before { content: attr(data-titre); display: block; font-size: .8125rem; font-weight: 400; color: var(--encre-2); }
+  .tableau .n { text-align: left; white-space: normal; }
+  .tableau .nom-bot { order: -3; grid-column: 1 / -1; }
+  .tableau .nom-bot::before, .tableau .decide::before { content: none; }
+  .decision .pourquoi-bot { grid-column: 1 / -1; }
+  .tableau .crypto { order: -2; font-size: 1.125rem; }
+  .tableau .net { order: -1; text-align: right; font-size: 1.125rem; }
+  .tableau .crypto::before, .tableau .net::before, .tableau .phrase::before { content: none; }
+  .tableau .phrase { grid-column: 1 / -1; order: -1; }
+  .tableau [data-titre="Raison d’entrée"], .tableau [data-titre="Raison de sortie"] { order: 1; }
+  .tableau [data-titre="Mise"], .tableau [data-titre="Frais"] { order: 2; }
+}
+@media (max-width: 640px) {
+  .choix, .choix fieldset, .telecharger, header fieldset { width: 100%; }
+  .telecharger { justify-content: center; }
+  .versions { display: grid; grid-template-columns: 1fr 1fr; }
+  .options span { white-space: normal; padding-inline: 10px; }
+  .classement tbody th, .classement .fort { font-size: .9375rem; }
+  .classement .n { padding-left: 6px; }
+  .options.vues span { padding-inline: 6px; text-align: center; }
+  .courbe, .courbe.trois { height: 300px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+@media print { .choix, .telecharger, header fieldset, .filtre { display: none; } .tableau th { position: static; } }
+</style>
+</head>
+<body>
+<div class="avis"><p id="avis"></p></div>
+<header>
+  <h1>Carnet du bot</h1>
+  <fieldset aria-label="Vue"><div class="options vues" id="vues"></div></fieldset>
+  <a class="telecharger" download="trades-bot.xlsx" href="data:application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;base64,__EXCEL__">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Télécharger l’Excel</a>
+</header>
+<main>
+  <noscript><p>Cette page a besoin de JavaScript pour afficher les trades. Le fichier Excel contient les mêmes chiffres.</p></noscript>
+  <div id="vue-direct">
+    <section class="bilan" aria-label="État de la simulation">
+      <div>
+        <p class="etat" id="d-etat"></p>
+        <div id="d-alertes"></div>
+        <h2 class="verdict" id="d-verdict"></h2>
+        <table class="classement">
+          <thead><tr><th scope="col">Bot</th><th scope="col" class="n">Valeur, en USDT</th><th scope="col" class="n">Gain</th></tr></thead>
+          <tbody id="d-classement"></tbody>
+        </table>
+        <ul class="notes" id="d-notes"></ul>
+      </div>
+      <div>
+        <h2>Valeur de chaque portefeuille, en USDT</h2>
+        <p class="lus" id="d-lecture"></p>
+        <svg id="d-courbe" class="courbe trois" tabindex="0" role="img" aria-label="Courbes de la valeur des portefeuilles. Flèches gauche et droite pour lire une date."></svg>
+        <p class="vide" id="d-sans-courbe" hidden>La courbe commence au départ du premier bot.</p>
+      </div>
+    </section>
+
+    <section class="jour">
+      <h2>La décision du jour</h2>
+      <p class="sous-titre" id="d-regle"></p>
+      <table class="tableau decision">
+        <thead><tr id="d-cryptos"></tr></thead>
+        <tbody id="d-decisions"></tbody>
+      </table>
+      <p class="vide" id="d-sans-cours" hidden>Aucun cours n’a encore été lu. Les décisions s’afficheront à la prochaine mise à jour avec réseau.</p>
+    </section>
+
+    <section class="trades">
+      <h2>Positions ouvertes</h2>
+      <p class="sous-titre" id="d-somme-ouverts"></p>
+      <table class="tableau" id="d-ouverts">
+        <thead><tr><th scope="col">Bot</th><th scope="col">Crypto</th><th scope="col">Entrée</th><th scope="col" class="n">Mise</th><th scope="col">Raison d’entrée</th><th scope="col" class="n">Dernier cours</th><th scope="col" class="n">Frais</th><th scope="col" class="n">Gain ou perte</th><th scope="col">Depuis l’achat</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section class="trades">
+      <h2>Trades fermés</h2>
+      <p class="sous-titre" id="d-somme-fermes"></p>
+      <table class="tableau" id="d-fermes">
+        <thead><tr><th scope="col">Bot</th><th scope="col">Crypto</th><th scope="col">Entrée</th><th scope="col" class="n">Mise</th><th scope="col">Raison d’entrée</th><th scope="col">Sortie</th><th scope="col">Raison de sortie</th><th scope="col" class="n">Frais</th><th scope="col" class="n">Gain ou perte</th><th scope="col">Ce qui s’est passé</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section class="voir" id="d-voir">
+      <h2>Les cours et leur moyenne <span class="info">Pour information</span></h2>
+      <p class="sous-titre">La moyenne de 200 jours décide pour Suiveur de tendance et Prudent. <strong>Les bougies et les figures notées ici ne décident d’aucun ordre.</strong> Tout vient des journées terminées.</p>
+      <div class="marches" id="d-marches"></div>
+    </section>
+  </div>
+
+  <div id="vue-tests" hidden>
+  <form class="choix">
+    <fieldset><legend>Version du bot</legend><div class="options versions" id="versions"></div></fieldset>
+    <fieldset><legend>Période testée</legend><div class="options" id="periodes"></div></fieldset>
+  </form>
+  <p class="regle" id="regle"></p>
+
+  <section class="bilan" aria-label="Résultat">
+    <div>
+      <h2 id="verdict" aria-live="polite"></h2>
+      <p id="ecart"></p>
+      <table class="comparaison">
+        <thead><tr><td></td><th scope="col"><i></i>Le bot</th><th scope="col"><i class="ref"></i>Acheter et garder</th></tr></thead>
+        <tbody id="comparaison"></tbody>
+      </table>
+      <p id="prudence" class="discret"></p>
+    </div>
+    <div>
+      <div class="tete-courbe"><h2>Valeur du portefeuille, en USDT</h2><p id="lecture"></p></div>
+      <svg id="courbe" class="courbe" tabindex="0" role="img" aria-label="Courbe de la valeur du portefeuille. Flèches gauche et droite pour lire une date."></svg>
+      <p class="aide">Les barres du bas montrent quand le bot avait des BTC ou des ETH : <span class="gain">vert, trade gagnant</span> ; <span class="perte">orange, trade perdant</span>. Cliquer sur une barre mène au trade.</p>
+    </div>
+  </section>
+
+  <section class="trades">
+    <div class="tete-trades">
+      <div><h2>Les trades, un par un</h2><p id="somme" aria-live="polite"></p></div>
+      <fieldset class="filtre"><legend>Afficher</legend><div class="options" id="filtres"></div></fieldset>
+    </div>
+    <table class="tableau">
+      <thead><tr><th scope="col">Crypto</th><th scope="col">Entrée</th><th scope="col" class="n">Mise</th><th scope="col">Raison d’entrée</th><th scope="col">Sortie</th><th scope="col">Raison de sortie</th><th scope="col" class="n">Frais</th><th scope="col" class="n">Gain ou perte</th><th scope="col">Ce qui s’est passé</th></tr></thead>
+      <tbody id="lignes"></tbody>
+    </table>
+    <p class="vide" id="vide" hidden>Aucun trade de ce type pour cette version et cette période.</p>
+  </section>
+  </div>
+
+  <section class="mots"><h2>Les mots</h2><dl id="lexique"></dl></section>
+</main>
+<footer><p>Montants en USDT, frais compris, avant impôts. Le bot décide à la fin d’une journée et passe son ordre au début de la suivante. Une journée de cours finit à minuit UTC : 1 h à Paris en hiver, 2 h en été. « Ce qui s’est passé » vient seulement des prix, des dates et des frais : la page ne dit pas pourquoi le marché a bougé. « Au plus haut » compte les prix de fin de journée.</p></footer>
+
+<script type="application/json" id="donnees">__DONNEES__</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById("donnees").textContent);
+const $ = id => document.getElementById(id);
+const JOUR = 864e5;
+const etat = { vue: "direct", version: "A", periode: D.periodes[0].cle, filtre: "tous", choisi: null, jour: null };
+let cas, periode;
+
+/* Écriture française des nombres et des dates */
+const nombre = (v, d = 0, signe = false) => new Intl.NumberFormat("fr-FR", {
+  minimumFractionDigits: d, maximumFractionDigits: d, signDisplay: signe ? "exceptZero" : "auto" }).format(v).replace("-", "−");
+const pct = (v, signe = true) => nombre(v * 100, 1, signe) + "\u00a0%";
+const premier = s => s.replace(/^1(?= \p{L})/u, "1er"); /* « 1er déc. », jamais « 1 déc. » */
+const date = (iso, options = { day: "numeric", month: "short", year: "numeric" }) =>
+  premier(new Intl.DateTimeFormat("fr-FR", { timeZone: "UTC", ...options }).format(typeof iso === "number" ? iso : Date.parse(iso)));
+const mois = iso => date(iso, { month: "short", year: "numeric" });
+const ton = v => v > 0 ? "gain" : v < 0 ? "perte" : "";
+
+function el(nom, attributs = {}, ...enfants) {
+  const svg = ["g", "path", "line", "rect", "text", "circle"].includes(nom);
+  const e = svg ? document.createElementNS("http://www.w3.org/2000/svg", nom) : document.createElement(nom);
+  for (const [k, v] of Object.entries(attributs)) if (v !== null) e.setAttribute(k, v);
+  e.append(...enfants);
+  return e;
+}
+
+function options(id, nom, liste) {
+  $(id).replaceChildren(...liste.map(([valeur, titre, detail]) => {
+    const entree = el("input", { type: "radio", name: nom, value: valeur });
+    entree.checked = etat[nom] === valeur;
+    entree.addEventListener("change", () => {
+      etat[nom] = valeur;
+      ({ filtre: trades, vue: montrer }[nom] ?? tout)();
+    });
+    return el("label", {}, entree, el("span", {}, el("b", {}, titre), ...(detail ? [el("small", {}, detail)] : [])));
+  }));
+}
+
+function bilan() {
+  const c = cas, final = D.capital + c.gain, finalRef = D.capital + c.reference_gain;
+  $("regle").textContent = D.versions.find(v => v.cle === etat.version).texte;
+  $("verdict").textContent = nombre(D.capital) + " USDT sont devenus " + nombre(final) + " USDT.";
+  const ecart = c.gain - c.reference_gain;
+  $("ecart").textContent = "C’est " + nombre(Math.abs(ecart)) + " USDT de " + (ecart >= 0 ? "plus" : "moins") +
+    " qu’avec « acheter et garder », du " + date(periode.debut) + " au " + date(periode.fin) + ".";
+  const montant = v => el("td", { class: ton(v) }, nombre(v, 0, true), el("small", {}, pct(v / D.capital)));
+  const ligne = (titre, ...cellules) => el("tr", {}, el("th", { scope: "row" }, titre), ...cellules);
+  $("comparaison").replaceChildren(
+    ligne("Capital de départ", el("td", {}, nombre(D.capital)), el("td", {}, nombre(D.capital))),
+    ligne("Valeur finale", el("td", {}, nombre(final)), el("td", {}, nombre(finalRef))),
+    ligne("Gain ou perte", montant(c.gain), montant(c.reference_gain)),
+    ligne("Pire baisse", el("td", {}, pct(-c.baisse)), el("td", {}, pct(-c.reference_baisse))));
+  const gros = Math.max(0, ...c.trades.map(t => t.gain));
+  $("prudence").textContent = "À lire avec prudence : " + c.trades.length + " trades, c’est peu pour conclure." +
+    (gros ? " Le plus gros trade rapporte " + nombre(gros) + " USDT à lui seul." : "");
+}
+
+/* Courbe */
+let geo;
+const jourDe = iso => Math.round((Date.parse(iso) - Date.parse(periode.debut)) / JOUR);
+function pas(max) {
+  const p = 10 ** Math.floor(Math.log10(max / 4));
+  return [1, 2, 2.5, 5, 10].map(m => m * p).find(v => max / v <= 5);
+}
+function courbe() {
+  const svg = $("courbe"), L = svg.clientWidth, H = svg.clientHeight;
+  if (!L) return;
+  const n = cas.valeurs.length;
+  const max = Math.max(...cas.valeurs, ...cas.reference) * 1.04, p = pas(max);
+  const g = 52, bas = H - 74;
+  const x = j => g + j / (n - 1) * (L - g - 4), y = v => bas - v / max * (bas - 8);
+  geo = { x, y, n, g, L, bas };
+  const parts = [];
+  for (let v = 0; v <= max; v += p) parts.push(
+    el("line", { class: "grille", x1: g, x2: L, y1: y(v), y2: y(v) }),
+    el("text", { x: g - 8, y: y(v) + 4, "text-anchor": "end" }, nombre(v)));
+  const a1 = +periode.debut.slice(0, 4) + 1, a2 = +periode.fin.slice(0, 4);
+  for (let a = a1; a <= a2; a++) parts.push(el("text", { x: x(jourDe(a + "-01-01")), y: bas + 18, "text-anchor": "middle" }, a));
+  parts.push(el("g", { id: "bande" }), el("line", { class: "depart", x1: g, x2: L, y1: y(D.capital), y2: y(D.capital) }));
+  const trace = valeurs => "M" + valeurs.map((v, j) => x(j).toFixed(1) + " " + y(v).toFixed(1)).join("L");
+  parts.push(el("path", { class: "ligne ref", d: trace(cas.reference) }), el("path", { class: "ligne", d: trace(cas.valeurs) }));
+  ["BTC", "ETH"].forEach((crypto, i) => {
+    const yy = bas + 30 + i * 22;
+    parts.push(el("text", { x: g - 8, y: yy + 12, "text-anchor": "end" }, crypto),
+      el("rect", { class: "rail", x: g, y: yy, width: L - g - 4, height: 16, rx: 3 }));
+    for (const t of cas.trades.filter(t => t.crypto === crypto)) {
+      const x1 = x(jourDe(t.date_entree));
+      const r = el("rect", { class: "pos " + (t.gain > 0 ? "g" : "p"), x: x1, y: yy, height: 16, width: Math.max(2, x(jourDe(t.date_sortie)) - x1 - .5) });
+      r.addEventListener("click", () => {
+        if (etat.filtre !== "tous") { etat.filtre = "tous"; trades(); }
+        choisir(t.numero);
+        document.querySelector("tr.choisi").scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      });
+      parts.push(r);
+    }
+  });
+  parts.push(el("g", { id: "curseur" }));
+  svg.setAttribute("viewBox", "0 0 " + L + " " + H);
+  svg.replaceChildren(...parts);
+  bande(etat.choisi);
+  lire(etat.jour);
+}
+function bande(numero) {
+  const t = cas.trades.find(t => t.numero === numero);
+  $("bande").replaceChildren(...(t ? [el("rect", { class: "bande", x: geo.x(jourDe(t.date_entree)), y: 8, height: geo.bas - 8,
+    width: Math.max(3, geo.x(jourDe(t.date_sortie)) - geo.x(jourDe(t.date_entree))) })] : []));
+}
+function lire(jour) {
+  etat.jour = jour;
+  const j = jour ?? geo.n - 1;
+  const quand = date(Date.parse(periode.debut) + j * JOUR);
+  $("lecture").replaceChildren(quand + " : ", el("b", { class: "bot" }, "bot " + nombre(cas.valeurs[j])),
+    ", ", el("b", { class: "discret" }, "acheter et garder " + nombre(cas.reference[j])));
+  $("curseur").replaceChildren(...(jour === null ? [] : [
+    el("line", { class: "curseur", x1: geo.x(j), x2: geo.x(j), y1: 8, y2: geo.bas }),
+    el("circle", { cx: geo.x(j), cy: geo.y(cas.reference[j]), r: 3.5, fill: "var(--ref)" }),
+    el("circle", { cx: geo.x(j), cy: geo.y(cas.valeurs[j]), r: 4, fill: "var(--bot)" })]));
+}
+$("courbe").addEventListener("pointermove", e => {
+  const j = Math.round((e.offsetX - geo.g) / (geo.L - geo.g - 4) * (geo.n - 1));
+  lire(Math.min(geo.n - 1, Math.max(0, j)));
+});
+$("courbe").addEventListener("mousedown", e => e.preventDefault()); /* pas de cadre de focus à la souris */
+$("courbe").addEventListener("pointerleave", () => lire(null));
+$("courbe").addEventListener("blur", () => lire(null));
+$("courbe").addEventListener("keydown", e => {
+  const d = { ArrowLeft: -7, ArrowRight: 7 }[e.key];
+  if (!d) return;
+  e.preventDefault();
+  lire(Math.min(geo.n - 1, Math.max(0, (etat.jour ?? geo.n - 1) + d)));
+});
+
+/* Tableau */
+function choisir(numero) {
+  etat.choisi = numero;
+  for (const tr of $("lignes").children) tr.classList.toggle("choisi", +tr.dataset.numero === numero);
+  bande(numero);
+}
+const td = (titre, classe, ...contenu) => el("td", { "data-titre": titre, class: classe }, ...contenu);
+const debutLigne = t => [
+  td("Crypto", "crypto", el("b", {}, t.crypto), el("small", {}, "n° " + t.numero)),
+  td("Entrée", "date", date(t.date_entree), el("small", {}, "à " + nombre(t.prix_entree, 2))),
+  td("Mise", "n", nombre(t.mise, 2)),
+  td("Raison d’entrée", "raison", t.raison_entree)];
+const finLigne = (t, titre) => [
+  td("Frais", "n", nombre(t.frais, 2)),
+  td("Gain ou perte", "n net " + ton(t.gain), ...(t.gain === null ? ["inconnu"] : [nombre(t.gain, 2, true), el("small", {}, pct(t.gain_pct))])),
+  td(titre, "phrase", t.phrase)];
+const ligneTrade = t => el("tr", { "data-numero": t.numero },
+  ...debutLigne(t),
+  td("Sortie", "date", date(t.date_sortie), el("small", {}, "à " + nombre(t.prix_sortie, 2))),
+  td("Raison de sortie", "raison", t.raison_sortie),
+  ...finLigne(t, "Ce qui s’est passé"));
+function trades() {
+  const gagnants = cas.trades.filter(t => t.gain > 0), perdants = cas.trades.filter(t => t.gain < 0);
+  options("filtres", "filtre", [["tous", "Tous", ""], ["gagnants", "Gagnants", ""], ["perdants", "Perdants", ""]]
+    .map(([v, t]) => [v, t + " (" + { tous: cas.trades, gagnants, perdants }[v].length + ")"]));
+  const vus = { tous: cas.trades, gagnants, perdants }[etat.filtre];
+  const somme = vus.reduce((s, t) => s + t.gain, 0), frais = vus.reduce((s, t) => s + t.frais, 0);
+  $("somme").replaceChildren(vus.length + " trades. Total : ", el("strong", { id: "total", class: ton(somme) }, nombre(somme, 2, true) + " USDT"),
+    ", après " + nombre(frais, 2) + " USDT de frais.");
+  $("vide").hidden = vus.length > 0;
+  $("lignes").replaceChildren(...vus.map(t => {
+    const tr = ligneTrade(t);
+    tr.addEventListener("click", () => choisir(etat.choisi === t.numero ? null : t.numero));
+    tr.addEventListener("pointerenter", () => bande(t.numero));
+    tr.addEventListener("pointerleave", () => bande(etat.choisi));
+    return tr;
+  }));
+  if (etat.choisi) choisir(etat.choisi);
+}
+
+/* En direct */
+const X = D.direct;
+const heure = iso => new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" })
+  .format(Date.parse(iso)).replace(/,? (?=\d\d:)/, " à ").replace(/^1(?= \p{L})/u, "1er");
+const pastille = cle => el("i", { class: "pastille", style: "--c: var(--bot-" + cle + ")", "aria-hidden": "true" });
+function etatDirect() {
+  const n = X.bots.filter(b => b.marche).length, arretes = X.bots.filter(b => b.marche === false);
+  const [classe, texte] = arretes.length ? ["arrete", (arretes.length > 1 ? "Bots arrêtés : " : "Bot arrêté : ") + arretes.map(b => b.nom).join(", ")]
+    : n ? ["marche", n + (n > 1 ? " bots en marche" : " bot en marche")] : ["", "Aucun bot en marche"];
+  $("d-etat").replaceChildren(el("span", { class: "point " + classe }), el("b", {}, texte), el("span", {}, "Mis à jour le " + heure(X.maj)));
+  const alertes = [];
+  if (Date.now() - Date.parse(X.maj) > 2 * 36e5) alertes.push("Ces données ont plus de deux heures. Recharger la page. Si la date ne change pas, la mise à jour automatique ne tourne pas : le Mac était peut-être éteint ou en veille.");
+  if (X.date_cours && !X.cours_frais) alertes.push("Les cours n’ont pas pu être mis à jour. Les chiffres utilisent les derniers cours gardés, du " + heure(X.date_cours) + ".");
+  alertes.push(...X.alertes);
+  $("d-alertes").replaceChildren(...alertes.map(a => el("p", { class: "alerte" }, a)));
+}
+
+/* Les trois portefeuilles sur le même axe, plus « acheter et garder » en pointillés */
+const series = [...X.bots.filter(b => b.courbe.length).map(b => ({ cle: b.cle, nom: b.nom, points: b.courbe })),
+  ...(X.garder.length ? [{ cle: null, nom: "Acheter et garder", points: X.garder }] : [])]
+  .map(s => ({ ...s, points: s.points.map(([t, v]) => [Date.parse(t), v]) }));
+const moments = [...new Set(series.flatMap(s => s.points.map(p => p[0])))].sort((a, b) => a - b);
+let geoDirect;
+const valeurA = (s, t) => { let v = null; for (const p of s.points) { if (p[0] > t) break; v = p[1]; } return v; };
+const style = s => s.cle ? "--c: var(--bot-" + s.cle + ")" : "--c: var(--ref)";
+function courbeDirect() {
+  const svg = $("d-courbe"), L = svg.clientWidth, H = svg.clientHeight;
+  $("d-sans-courbe").hidden = moments.length > 1;
+  svg.style.display = $("d-lecture").style.display = moments.length > 1 ? "" : "none";
+  if (!L || moments.length < 2) return;
+  const valeurs = series.flatMap(s => s.points.map(p => p[1])), marge = 0.004 * X.capital;
+  const lo = Math.min(...valeurs) - marge, hi = Math.max(...valeurs) + marge, p = pas((hi - lo) * 1.2);
+  const min = Math.floor(lo / p) * p, max = Math.ceil(hi / p) * p, g = 48, d = 30, bas = H - 24;
+  const t0 = moments[0], t1 = moments.at(-1);
+  const x = t => g + (t - t0) / (t1 - t0) * (L - g - d), y = v => bas - (v - min) / (max - min) * (bas - 10);
+  const parts = [];
+  for (let v = min; v <= max + p / 2; v += p) parts.push(el("line", { class: Math.abs(v - X.capital) < p / 2 ? "depart" : "grille", x1: g, x2: L - d, y1: y(v), y2: y(v) }),
+    el("text", { x: g - 8, y: y(v) + 4, "text-anchor": "end" }, nombre(v)));
+  const jours = (t1 - t0) / JOUR, saut = Math.max(1, Math.ceil(jours / Math.max(2, Math.floor((L - g - d) / 90))));
+  for (let t = Math.ceil(t0 / JOUR) * JOUR; t <= t1; t += saut * JOUR)
+    if (x(t) > g + 16 && x(t) < L - d - 12) parts.push(el("text", { x: x(t), y: H - 6, "text-anchor": "middle" }, date(t, { day: "numeric", month: "short" })));
+  for (const s of [...series].reverse()) parts.push(el("path", { class: s.cle ? "bot" : "garder", style: style(s),
+    d: s.points.map(([t, v], j) => (j ? "L" : "M") + x(t).toFixed(1) + " " + y(v).toFixed(1)).join("") }));
+  /* Lettres au bout des courbes, écartées d’au moins 15 px */
+  const noms = series.filter(s => s.cle).map(s => ({ cle: s.cle, y: y(s.points.at(-1)[1]) })).sort((a, b) => a.y - b.y);
+  noms.forEach((n, j) => { if (j) n.y = Math.max(n.y, noms[j - 1].y + 15); });
+  const trop = noms.length ? Math.max(0, noms.at(-1).y - bas) : 0;
+  for (const n of noms) parts.push(el("text", { class: "nom", x: L - d + 8, y: n.y - trop + 4 }, n.cle));
+  parts.push(el("g", { id: "d-curseur" }));
+  svg.setAttribute("viewBox", "0 0 " + L + " " + H);
+  svg.replaceChildren(...parts);
+  geoDirect = { x, y, bas, g, d, L, t0, t1 };
+  lireDirect(null);
+}
+function lireDirect(j) {
+  etat.moment = j;
+  const t = moments[j ?? moments.length - 1];
+  $("d-lecture").replaceChildren(el("time", {}, j === null || j === moments.length - 1 ? "Maintenant" : date(t)),
+    ...series.map(s => { const v = valeurA(s, t);
+      return el("span", {}, s.cle ? pastille(s.cle) : el("i", { class: "pastille ref", "aria-hidden": "true" }), s.nom + " ", el("b", {}, v === null ? "pas encore" : nombre(v, 2))); }));
+  const { x, y, bas } = geoDirect;
+  $("d-curseur").replaceChildren(...(j === null ? [] : [el("line", { class: "curseur", x1: x(t), x2: x(t), y1: 8, y2: bas }),
+    ...series.filter(s => valeurA(s, t) !== null).map(s => el("circle", { class: "rond", style: style(s), cx: x(t), cy: y(valeurA(s, t)), r: 5 }))]));
+}
+$("d-courbe").addEventListener("pointermove", e => {
+  const { g, d, L, t0, t1 } = geoDirect, t = t0 + (e.offsetX - g) / (L - g - d) * (t1 - t0);
+  lireDirect(moments.reduce((m, v, j) => Math.abs(v - t) < Math.abs(moments[m] - t) ? j : m, 0));
+});
+$("d-courbe").addEventListener("mousedown", e => e.preventDefault());
+for (const nom of ["pointerleave", "blur"]) $("d-courbe").addEventListener(nom, () => geoDirect && lireDirect(null));
+$("d-courbe").addEventListener("keydown", e => {
+  const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key];
+  if (!d || !geoDirect) return;
+  e.preventDefault();
+  lireDirect(Math.min(moments.length - 1, Math.max(0, (etat.moment ?? moments.length - 1) + d)));
+});
+function mini(m, L) {
+  const g = m.graphique, n = g.clotures.length, H = 220, bas = H - 24, gauche = 56;
+  const valeurs = [...g.clotures, ...g.moyennes.filter(v => v !== null)];
+  const lo = Math.min(...valeurs), hi = Math.max(...valeurs), p = pas((hi - lo) * 1.2);
+  const min = Math.floor(lo / p) * p, max = Math.ceil(hi / p) * p;
+  const x = j => gauche + j / (n - 1) * (L - gauche - 6), y = v => bas - (v - min) / (max - min) * (bas - 10);
+  const trace = serie => serie.map((v, j) => v === null ? "" : (j && serie[j - 1] !== null ? "L" : "M") + x(j).toFixed(1) + " " + y(v).toFixed(1)).join("");
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  for (const [k, v] of Object.entries({ class: "mini", viewBox: "0 0 " + L + " " + H, role: "img",
+    "aria-label": m.crypto + " : cours et moyenne de 200 jours sur " + n + " jours. Dernière clôture " + nombre(m.cloture) + ", moyenne " + nombre(m.moyenne) + "." })) svg.setAttribute(k, v);
+  for (let v = min; v <= max + p / 2; v += p) svg.append(
+    el("line", { class: "grille", x1: gauche, x2: L, y1: y(v), y2: y(v) }), el("text", { x: gauche - 8, y: y(v) + 4, "text-anchor": "end" }, nombre(v)));
+  for (let j = 0; j < n; j++) {
+    const jour = new Date(Date.parse(g.debut) + j * JOUR);
+    if (jour.getUTCDate() === 1 && x(j) < L - 20) svg.append(el("text", { x: x(j), y: H - 6, "text-anchor": "middle" }, date(+jour, { month: "short" })));
+  }
+  svg.append(el("path", { class: "ref", d: trace(g.moyennes) }), el("path", { d: trace(g.clotures) }));
+  return svg;
+}
+/* Le tracé suit la largeur réelle : les textes gardent leur taille sur téléphone. */
+function minis() {
+  document.querySelectorAll("#d-marches .cadre").forEach((cadre, i) => {
+    if (cadre.clientWidth) cadre.replaceChildren(mini(X.marches[i], cadre.clientWidth));
+  });
+}
+function marche(m) {
+  const liste = (titre, signaux, vide) => [el("h4", {}, titre), signaux.length
+    ? el("ul", { class: "signaux" }, ...signaux.map(s => el("li", {}, el("b", {}, s.nom), ", " + date(s.date, { day: "numeric", month: "short" }) + " · ",
+        el("span", { class: { hausse: "gain", baisse: "perte" }[s.sens] ?? "discret" }, { hausse: "▲ signe de hausse", baisse: "▼ signe de baisse" }[s.sens] ?? "sans direction"), el("small", {}, s.texte))))
+    : el("p", { class: "discret" }, vide)];
+  return el("div", {}, el("h3", {}, m.crypto + " : courbe " + m.courbe.type), el("p", { class: "sous-titre" }, m.courbe.texte),
+    el("p", { class: "sous-titre" }, "Clôture du " + date(m.date, { day: "numeric", month: "short" }) + " : ", el("b", {}, nombre(m.cloture, 2)), ". Moyenne de 200 jours : " + nombre(m.moyenne, 2) + ". Écart : " + pct(m.ecart) + "."),
+    el("div", { class: "cadre" }), el("p", { class: "legende" }, el("span", {}, el("i"), "Cours de fin de journée"), el("span", {}, el("i", { class: "ref" }), "Moyenne de 200 jours")),
+    m.analyse_du ? el("p", { class: "sous-titre" }, "Bougies et figures lues jusqu’au " + date(m.analyse_du, { day: "numeric", month: "short" }) + ", comme dans l’onglet « Dans sa tête ».") : "",
+    ...liste("Bougies des " + X.jours_bougies + " derniers jours", m.bougies, m.analyse_du ? "Aucune bougie parlante." : "La lecture du graphique manque."),
+    ...liste("Figures des " + X.jours_figures + " derniers jours", m.figures, m.analyse_du ? "Aucune figure confirmée." : "La lecture du graphique manque."));
+}
+const cellBot = b => td("Bot", "nom-bot", pastille(b.cle), el("b", {}, b.nom));
+/* Le détail des ordres, seulement quand le bot a acheté ou vendu en plusieurs fois */
+function avecOrdres(tr, t) {
+  if (t.ordres.length > (t.date_sortie ? 2 : 1)) tr.querySelector(".phrase").append(el("details", {}, el("summary", {}, "Voir les ordres : " + t.nb_ordres),
+    el("ol", {}, ...t.ordres.map(o => el("li", {}, date(o.date, { day: "numeric", month: "short" }) + " : " + o.action.toLowerCase() + " de " + nombre(o.montant, 2) + " USDT à " + nombre(o.prix, 2) + (o.raison ? ". " + o.raison : "") + ".")))));
+  return tr;
+}
+const avecBot = (tr, t) => { tr.prepend(cellBot(t.bot)); return avecOrdres(tr, t); };
+function direct() {
+  etatDirect();
+  $("d-verdict").textContent = X.classement.phrase;
+  $("d-notes").replaceChildren(...X.classement.notes.map(n => el("li", {}, n)));
+  $("d-classement").replaceChildren(...[...X.bots].sort((a, b) => (a.rang ?? 9) - (b.rang ?? 9)).map(b => {
+    const absent = !b.lance;
+    const depuis = b.illisible ? "base illisible" : absent ? "pas encore lancé" : "depuis le " + date(b.depart, { day: "numeric", month: "short", timeZone: "Europe/Paris" });
+    return el("tr", { class: absent ? "absent" : null }, el("th", { scope: "row" }, pastille(b.cle), b.nom, el("small", {}, depuis)),
+      el("td", { class: "n" }, el("span", { class: absent ? "" : "fort" }, absent ? "—" : b.valeur === null ? "inconnue" : nombre(b.valeur, 2)),
+        ...(absent || b.valeur === null ? [] : [el("small", {}, "fermés " + nombre(b.realise, 2, true)), el("small", {}, "ouverts " + nombre(b.latent, 2, true))])),
+      el("td", { class: "n" }, el("span", { class: absent ? "" : "fort " + ton(b.gain_pct) }, b.gain_pct === null ? "—" : pct(b.gain_pct))));
+  }));
+  if (X.garder.length) $("d-classement").append(el("tr", { class: "absent" }, el("th", { scope: "row" }, el("i", { class: "pastille ref", "aria-hidden": "true" }), "Acheter et garder", el("small", {}, "pour comparer")),
+    el("td", { class: "n" }, nombre(X.garder.at(-1)[1], 2)), el("td", { class: "n" }, pct(X.garder.at(-1)[1] / X.capital - 1))));
+  $("d-sans-cours").hidden = X.marches.length > 0;
+  document.querySelector(".decision").hidden = $("d-regle").hidden = $("d-voir").hidden = !X.marches.length;
+  if (X.marches.length) $("d-regle").textContent = "Prise sur la clôture du " + date(X.marches[0].date) + ". « Tient » est la part de la moitié déjà placée à cette clôture. Prudent et Trader graphique ont deux moitiés fixes, BTC et ETH. Suiveur de tendance partage tout son argent en deux à chaque achat.";
+  $("d-cryptos").replaceChildren(...["Bot", ...X.marches.map(m => m.crypto), "Pourquoi"].map(t => el("th", { scope: "col" }, t)));
+  $("d-decisions").replaceChildren(...X.bots.map(b => el("tr", {},
+    td("Bot", "nom-bot", pastille(b.cle), el("b", {}, b.nom)),
+    ...X.marches.map((m, j) => { const c = b.decisions[j];
+      return td(m.crypto, "", ...(c ? [el("b", {}, c.nom), el("small", {}, c.texte)] : ["—"])); }),
+    td("Pourquoi", "pourquoi-bot", b.pourquoi, el("small", {}, b.regle)))));
+  const tableau = (id, liste, rendu, somme, vide) => {
+    $(id).hidden = !liste.length;
+    $(id).tBodies[0].replaceChildren(...liste.map(rendu));
+    $("d-somme-" + id.slice(2)).textContent = liste.length ? somme : vide;
+  };
+  const tous = nom => X.bots.flatMap(b => b[nom].map(t => ({ ...t, bot: b })));
+  tableau("d-ouverts", tous("positions"), p => avecBot(el("tr", {}, ...debutLigne(p),
+    td("Dernier cours", "n", p.prix === null ? "inconnu" : nombre(p.prix, 2), el("small", {}, "arrêt à " + nombre(p.arret, 2))),
+    ...finLigne(p, "Depuis l’achat")), p),
+    "Le gain ou la perte est celui d’une vente au dernier cours" + (X.date_cours ? ", lu le " + heure(X.date_cours) : "") + ". Les frais d’achat et de vente sont comptés. « Arrêt » est le prix de la vente de sécurité.",
+    "Aucune. Tout l’argent fictif attend en USDT.");
+  const fermes = tous("trades").sort((a, b) => a.date_sortie < b.date_sortie ? 1 : a.date_sortie > b.date_sortie ? -1 : 0);
+  tableau("d-fermes", fermes, t => avecBot(ligneTrade(t), t),
+    fermes.length + (fermes.length > 1 ? " trades fermés. " : " trade fermé. ") + X.bots.filter(b => b.trades.length).map(b => b.nom + " : " + b.trades.length + ", " + nombre(b.realise, 2, true) + " USDT").join(". ") + ".",
+    "Aucun pour l’instant. Un trade apparaît ici après sa vente.");
+  $("d-marches").replaceChildren(...X.marches.map(marche));
+}
+function montrer() {
+  const enDirect = etat.vue === "direct";
+  $("vue-direct").hidden = !enDirect;
+  $("vue-tests").hidden = enDirect;
+  $("avis").replaceChildren(el("strong", {}, enDirect ? "Simulations en direct, argent fictif." : "Test sur le passé, argent fictif."),
+    enDirect ? " Les bots n’utilisent aucun argent réel." : " Un gain passé ne garantit aucun gain futur.");
+  enDirect ? history.replaceState(null, "", "#direct") : tout();
+}
+
+function tout() {
+  cas = D.cas.find(c => c.version === etat.version && c.periode === etat.periode);
+  periode = D.periodes.find(p => p.cle === etat.periode);
+  etat.choisi = etat.jour = null;
+  history.replaceState(null, "", "#" + etat.version + "-" + etat.periode);
+  bilan(); courbe(); trades();
+}
+
+const [v, p] = location.hash.slice(1).split("-");
+if (D.cas.some(c => c.version === v && c.periode === p)) Object.assign(etat, { vue: "tests", version: v, periode: p });
+options("vues", "vue", [["direct", "En direct"], ["tests", "Tests passés"]]);
+if (D.analyse) $("vues").append(el("a", { href: "analyse.html" }, el("span", {}, "Dans sa tête")));
+$("vues").append(el("a", { href: "http://127.0.0.1:5650/" }, el("span", {}, "À toi d’abord")));
+options("versions", "version", D.versions.map(v => [v.cle, v.cle, v.nom]));
+options("periodes", "periode", D.periodes.map(p => [p.cle, p.nom, mois(p.debut) + " → " + mois(p.fin)]));
+$("lexique").replaceChildren(...Object.entries(D.lexique).map(([mot, sens]) => el("div", {}, el("dt", {}, mot), el("dd", {}, sens))));
+direct();
+montrer();
+setInterval(etatDirect, 6e4);
+new ResizeObserver(minis).observe($("d-marches"));
+new ResizeObserver(courbeDirect).observe($("d-courbe"));
+new ResizeObserver(courbe).observe($("courbe"));
+</script>
+</body>
+</html>

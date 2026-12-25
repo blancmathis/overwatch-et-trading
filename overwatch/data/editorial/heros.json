@@ -1,0 +1,560 @@
+{
+ "ana": {
+  "resume": "Ana soigne et frappe de très loin, et chacune de ses trois capacités peut gagner un combat à elle seule. La grenade coupe tous les soins adverses pendant 3 s, la fléchette endort un ennemi en plein ultime, le nanoboost transforme un allié en menace. En échange, elle n’a aucun déplacement.",
+  "usages": [
+   "Reste loin derrière ton tank. Tire sans lunette de près, avec la lunette quand la cible est loin ou petite.",
+   "Garde-la pour un ennemi qui plonge sur toi ou pour couper un ultime canalisé. Ne la lance pas « pour voir ».",
+   "Vise d’abord un groupe d’ennemis blessés : bloquer leurs soins vaut mieux qu’un petit soin. Sinon, lance-la sur ton tank en danger.",
+   "Donne-le à un allié qui a déjà sa cible à portée. Il rend 250 PV : il sert aussi à sauver."
+  ]
+ },
+ "anran": {
+  "resume": "Anran brûle ses cibles, puis double les dégâts de son Soufflet sur les ennemis déjà en feu. Elle entre vite avec deux charges de ruée, esquive tout avec Flambée ondoyante et peut même renaître grâce à son ultime.",
+  "usages": [
+   "Commence par eux : ils posent la brûlure qui prépare le reste.",
+   "À garder pour une cible déjà en feu : les dégâts passent de 36 à 72.",
+   "Lance-la au milieu de plusieurs ennemis pour esquiver leur riposte et te soigner.",
+   "Une charge pour entrer, une charge pour sortir.",
+   "Vise un groupe serré ou une cible sans mobilité.",
+   "Reste près du combat quand ton ultime est prêt : ta mort devient une seconde entrée.",
+   "Fais tourner la brûlure sur plusieurs cibles au lieu de t’acharner sur une seule."
+  ]
+ },
+ "ashe": {
+  "resume": "Ashe contrôle les longues lignes de vue avec un fusil précis et une dynamite qui brûle tout un groupe. B.O.B. ajoute un corps solide sur le point. Son canon scié lui donne une vraie sortie quand on la plonge.",
+  "usages": [
+   "Tire à la lunette à distance, sans lunette dès qu’un ennemi est à moins de 10 m.",
+   "Garde-le pour repousser un plongeur ou monter en hauteur.",
+   "Lance-la au-dessus du groupe et tire dessus en l’air : elle passe par-dessus les écrans.",
+   "Envoie-le sur un point disputé ou derrière la ligne adverse, pas dans le vide."
+  ]
+ },
+ "baptiste": {
+  "resume": "Baptiste combine de bons dégâts, des soins de zone et le Champ d’immortalité, l’une des meilleures réponses à un gros ultime. Il aime les équipes groupées qui tiennent une position.",
+  "usages": [
+   "Alterne : rafales sur l’ennemi, puis projectile de soin aux pieds du groupe.",
+   "Utilise-la quand un allié passe sous la moitié de ses PV : le soin immédiat double.",
+   "Pose-le derrière un mur ou un pilier. Il n’a que 150 PV et l’ennemi le visera d’abord.",
+   "Place-la entre ton équipe et un couloir, puis tirez tous à travers.",
+   "Monte sur un toit pour tirer et soigner sans être gêné par les écrans."
+  ]
+ },
+ "bastion": {
+  "resume": "En configuration d’assaut, Bastion a l’un des plus gros débits de dégâts du jeu : il fait fondre les tanks et les écrans. Hors de cette fenêtre, il est lent et facile à viser. Tout se joue sur le bon moment.",
+  "usages": [
+   "Active-la quand le tank adverse s’est engagé et n’a plus de défense.",
+   "Sers-t’en à moyenne distance en attendant la prochaine transformation.",
+   "Fais-la rebondir derrière un angle, ou sous toi pour gagner de la hauteur.",
+   "Transforme-toi à couvert, jamais au milieu du champ de tir.",
+   "Vise les sorties et les zones où l’ennemi est ralenti ou bloqué."
+  ]
+ },
+ "brigitte": {
+  "resume": "Brigitte protège ses alliés de près. Son fléau soigne tout le groupe pendant qu’elle frappe, et ses coups repoussent les plongeurs. Elle affiche un des meilleurs taux de victoire des soutiens.",
+  "usages": [
+   "Touche n’importe quel ennemi toutes les 4 s pour garder Inspiration active.",
+   "Lance-le avant que l’allié soit bas : la plus grande partie du soin prend 2 s.",
+   "Utilise-le pour toucher à distance, ou pour chasser un ennemi du bord d’une falaise.",
+   "Lève-le pour traverser une ligne de vue. Avec 300 PV, il ne remplace pas un tank.",
+   "Garde-la pour l’ennemi qui plonge sur ton second soutien.",
+   "Lance-le avant l’assaut, pour que les PV en plus aient le temps de s’accumuler.",
+   "Surveille cet effet : c’est ta principale source de soins."
+  ]
+ },
+ "cassidy": {
+  "resume": "Cassidy punit tout ce qui approche. Deux ou trois balles bien placées suffisent, et sa grenade flash empêche les héros mobiles de fuir. Il garde les soutiens mieux que la plupart des tireurs.",
+  "usages": [
+   "Reste entre 10 et 20 m : au-delà, les dégâts chutent.",
+   "Roule vers un abri : elle recharge ton arme et réduit les dégâts de moitié.",
+   "Attends que l’ennemi ait utilisé son déplacement, ou coupe-lui la retraite.",
+   "Active-le depuis une hauteur ou un angle. Même sans tuer, il oblige l’ennemi à se cacher."
+  ]
+ },
+ "dmon": {
+  "resume": "D.Mon avance derrière un écran de 650 PV, puis change de rythme avec sa propulsion et sa frappe. Son ultime augmente de 50 % les dégâts subis par les ennemis touchés. Elle est faite pour le corps à corps.",
+  "usages": [
+   "C’est ton arme principale dès que tu es à moins de 4 m.",
+   "Utilise-le pour finir une cible, sans méca, en attendant le retour du tien.",
+   "Lève-le pour approcher, baisse-le pour frapper. S’il casse, recule 5 s.",
+   "Lance-la pour entrer ou pour repousser un ennemi de tes soutiens.",
+   "Sers-t’en quand la cible est hors de portée du sabre.",
+   "Économise le carburant pour sortir du combat.",
+   "Éloigne-toi tout de suite : la pilote n’a que 175 PV.",
+   "Touche un maximum d’ennemis juste avant que ton équipe tire.",
+   "Rappelle-le à côté d’un ennemi : l’arrivée inflige aussi des dégâts."
+  ]
+ },
+ "doctrine": {
+  "resume": "Doctrine soigne à moyenne distance et renforce ses capacités avec Imprégnation. Ses drones donnent 30 % de vitesse d’attaque à un allié, et son ultime réduit la santé maximale adverse. Il est fort derrière un tank solide, fragile face aux héros qui plongent.",
+  "usages": [
+   "Tire dans l’axe de ton tank : le projectile imprégné traverse et touche plusieurs cibles.",
+   "Décide avant le combat où iront tes deux charges : soin, vitesse ou fuite.",
+   "Pose-les sur ton meilleur tireur au début de l’échange. Imprègne-les si tu es visé aussi.",
+   "Garde-le pour fuir. Imprégné, il te permet de voler vers une hauteur.",
+   "Lance-la sur un combat groupé : elle affaiblit l’ennemi et protège tes alliés en même temps."
+  ]
+ },
+ "domina": {
+  "resume": "Domina verrouille un couloir avec un écran en segments et un rayon qui finit par un tir puissant. Ses dégâts de capacités rendent ses boucliers. Elle a l’un des meilleurs taux de victoire des tanks, surtout sur les longues lignes de vue.",
+  "usages": [
+   "Garde le rayon sur la cible jusqu’au tir final : c’est lui qui fait mal.",
+   "Pose-la juste avant de prendre une ligne de vue, pas quand tu es déjà blessée.",
+   "Garde-les pour les plongeurs, et pousse-les contre un mur pour les étourdir.",
+   "Fais-la exploser au milieu du groupe : plus tu touches de cibles, plus tu te soignes.",
+   "Isole le tank ou un soutien : l’écran coupe les soins venus de l’extérieur."
+  ]
+ },
+ "doomfist": {
+  "resume": "Doomfist choisit quand le combat commence. Il traverse les lignes, isole un soutien contre un mur et repart. C’est l’un des héros les plus bannis en classé. Il demande de bien compter ses recharges et souffre contre les tanks qui le bloquent.",
+  "usages": [
+   "Tire entre deux capacités : l’arme se recharge toute seule.",
+   "Vise un mur derrière la cible. Garde-le pour sortir si l’attaque échoue.",
+   "Sers-t’en pour entrer ou pour revenir vers tes soutiens.",
+   "Bloque un gros tir pour renforcer ton prochain direct.",
+   "Utilise-la pour finir des soutiens blessés, ou simplement pour survivre."
+  ]
+ },
+ "dva": {
+  "resume": "D.Va va partout et efface les projectiles avec sa matrice. Elle protège un allié en l’air aussi bien qu’elle chasse un sniper. Son taux de victoire est bas en ce moment : les mêlées et les rayons ignorent sa matrice.",
+  "usages": [
+   "Colle ta cible : les dégâts s’effondrent avec la distance.",
+   "Garde tes distances et tire jusqu’au retour du méca.",
+   "Une charge vers une cible isolée, puis reviens protéger ton équipe.",
+   "Active-la par petites touches sur les tirs importants, jamais en continu.",
+   "Lance-les pendant le vol, pour arriver avec tous tes dégâts.",
+   "Envoie le méca au-dessus ou derrière l’ennemi : il doit quitter son abri.",
+   "Rappelle-le près d’un ennemi : l’atterrissage inflige 250 dégâts.",
+   "Cours vers un abri dès l’éjection."
+  ]
+ },
+ "echo": {
+  "resume": "Écho attaque depuis le ciel et achève tout ce qui passe sous la moitié de ses PV. Son ultime copie un ennemi, donc elle s’adapte à chaque partie. Elle est fragile face aux tirs instantanés.",
+  "usages": [
+   "Tire à moyenne distance, juste après les bombes.",
+   "Colle-les sur un tank ou un groupe : elles préparent le rayon.",
+   "Prends de la hauteur, puis plane derrière un toit au lieu de rester à découvert.",
+   "Attends que la cible soit sous 50 % de ses PV : les dégâts explosent.",
+   "Copie un tank pour gagner des PV, et son ultime si le combat dure.",
+   "Utilise-le pour rester en l’air pendant que Vol se recharge."
+  ]
+ },
+ "emre": {
+  "resume": "Emre est un fusilier souple : rafales précises, grenade à rebond et régénération rapide. Son ultime le transforme en canon pendant quelques secondes. Il ne domine rien, mais il n’est jamais inutile.",
+  "usages": [
+   "Tire à la lunette de loin, à la hanche de près.",
+   "Fais-la rebondir derrière un écran ou dans un angle fermé.",
+   "Active-le à portée du groupe et alterne tirs légers et tirs lourds.",
+   "Cache-toi quelques secondes : la régénération démarre plus vite que chez les autres."
+  ]
+ },
+ "freja": {
+  "resume": "Freja tire des carreaux explosifs après chaque ruée et ne reste jamais au même endroit. Elle est redoutable contre les cibles lentes. Il faut un bon rythme : ruée, visée, tir, et on recommence.",
+  "usages": [
+   "Lance-le sur un groupe : les bolas attirent les voisins vers la victime.",
+   "Utilise-la pour recharger Dans le mille, pas seulement pour fuir.",
+   "C’est ta vraie source de dégâts : tire après chaque ruée.",
+   "Monte pour voir par-dessus les écrans, mais redescends vite."
+  ]
+ },
+ "genji": {
+  "resume": "Genji entre, élimine une cible blessée et repart grâce à la recharge immédiate de sa frappe. Sa riposte punit les gros projectiles. Il gagne souvent en ce moment, mais les rayons le gênent, car sa riposte ne les arrête pas.",
+  "usages": [
+   "Lance l’éventail de près, le tir groupé à distance.",
+   "Garde-la pour un tir puissant ou un ultime, pas pour des dégâts légers.",
+   "Sers-t’en pour achever : une élimination la recharge tout de suite.",
+   "Sors-la quand les capacités de protection adverses sont utilisées.",
+   "Attaque depuis un mur ou un toit, jamais de face."
+  ]
+ },
+ "hanzo": {
+  "resume": "Hanzo peut tuer d’une seule flèche et contrôle un couloir avec Rafale. Sa flèche sonique donne des informations à toute l’équipe. Il préfère les cibles prévisibles et les passages étroits.",
+  "usages": [
+   "Tire à hauteur de tête dans les couloirs où l’ennemi doit passer.",
+   "Garde-les pour un tank ou un plongeur proche de toi.",
+   "Tire-la avant l’assaut, au-dessus du point ou dans un angle.",
+   "Utilise-la pour esquiver ou atteindre une hauteur.",
+   "Lance-la à travers un mur sur un groupe bloqué ou ralenti.",
+   "Change de hauteur après chaque élimination."
+  ]
+ },
+ "hazard": {
+  "resume": "Danger bondit sur les cibles fragiles, se protège derrière ses pointes et coupe le terrain avec son mur. Il punit les héros isolés. Face aux tanks lourds comme Mauga et Orisa, il évite le combat de front.",
+  "usages": [
+   "Tire à courte portée, juste après l’atterrissage.",
+   "Active-la quand les ennemis te visent : les pointes ripostent toutes seules.",
+   "Saute sur une cible isolée, puis frappe pour la repousser vers ton équipe.",
+   "Coupe la retraite d’un ennemi, ou bloque un couloir d’attaque.",
+   "Lance-le sur un groupe : les cibles ne peuvent plus bouger.",
+   "Prends des chemins en hauteur pour surprendre l’arrière."
+  ]
+ },
+ "hudson": {
+  "resume": "Hudson enquête sur l’objectif : il voit à travers les murs ceux qui le capturent. Il bloque avec son parapluie, frappe et se balance avec son grappin. Arrivé en saison 6, il est déjà beaucoup joué.",
+  "usages": [
+   "Regarde l’objectif avant d’entrer : tu sais qui est là et par où passer.",
+   "Reste à courte portée : la balle centrale fait la moitié des dégâts.",
+   "Ouvre-le pour approcher ou pour couvrir un allié qui recule.",
+   "Fonce sur une cible isolée : le ralentissement l’empêche de fuir.",
+   "Sers-t’en pour arriver par les hauteurs, ou pour partir.",
+   "Lance-la au début de l’assaut : l’ennemi voit mal, ton équipe avance."
+  ]
+ },
+ "illari": {
+  "resume": "Illari délègue ses soins à son pylône et se bat presque comme un héros de dégâts. Ses tirs chargés touchent fort à distance. Si le pylône tombe, elle soigne beaucoup moins.",
+  "usages": [
+   "Attends la charge complète : 75 dégâts contre 25. Soigne au rayon seulement en urgence.",
+   "Vise un groupe, puis demande à l’équipe de tirer sur les cibles marquées.",
+   "Cache-le en hauteur, avec une vue sur le combat mais pas sur l’ennemi.",
+   "Garde-la pour repousser un plongeur ou monter sur un toit."
+  ]
+ },
+ "jetpack-cat": {
+  "resume": "Jetpack Cat vole en continu et transporte un allié. Elle dépose un tank lent sur une hauteur ou ramène un joueur en danger. Les tireurs précis sont son vrai problème : elle n’a que 225 PV.",
+  "usages": [
+   "Reste à moyenne portée et bouge toujours.",
+   "Garde du carburant pour fuir, surtout quand tu portes quelqu’un.",
+   "Transporte un héros lent mais dangereux vers un angle inattendu.",
+   "Lance-le au milieu du groupe : les soins accélèrent avec le temps.",
+   "Plonge sur une cible isolée et emporte-la loin de son équipe."
+  ]
+ },
+ "junker-queen": {
+  "resume": "La Reine des Junkers se soigne en blessant ses ennemis. Son cri accélère toute l’équipe, son ultime bloque les soins. Elle a l’un des meilleurs taux de victoire du jeu, surtout quand les alliés la suivent de près.",
+  "usages": [
+   "Tire de très près : la plupart des plombs doivent toucher.",
+   "Lance-le au début de l’assaut, pour que l’équipe arrive avec toi.",
+   "Touche plusieurs ennemis : la recharge baisse de 2 s par cible.",
+   "Traverse le groupe adverse quand il est blessé : les soins sont bloqués.",
+   "Garde toujours une blessure active : elle te soigne à 250 %."
+  ]
+ },
+ "junkrat": {
+  "resume": "Chacal inonde les couloirs de grenades sans devoir viser juste. Son piège et sa mine punissent les héros qui foncent. Il est faible contre les cibles en l’air ou lointaines.",
+  "usages": [
+   "Tire dans les couloirs et derrière les angles, pas en terrain ouvert.",
+   "Une mine pour l’ennemi, une mine pour t’échapper.",
+   "Pose-le près de tes soutiens ou dans un passage obligé.",
+   "Passe par un toit ou derrière un mur : l’ennemi l’entend arriver.",
+   "Meurs au contact si tu ne peux plus fuir : les bombes peuvent encore tuer."
+  ]
+ },
+ "juno": {
+  "resume": "Juno accélère toute l’équipe avec son hyperanneau et soigne plusieurs alliés à la fois avec ses torpilles. Son rayon orbital suit un assaut et augmente les dégâts. Elle est simple à placer dans presque toutes les compos.",
+  "usages": [
+   "Suis ta cible à moyenne portée : l’arme soigne et blesse sans changer de mode.",
+   "Verrouille un maximum d’alliés et d’ennemis avant de tirer.",
+   "Envoie-le dans le sens de l’assaut, pas sur ta position actuelle.",
+   "Place-le entre ton équipe et l’objectif, juste avant d’entrer.",
+   "Garde-le pour esquiver un plongeur.",
+   "Saute et plane pour soigner par-dessus la mêlée."
+  ]
+ },
+ "kiriko": {
+  "resume": "Kiriko est le deuxième soutien le plus joué en classé, juste après Moira, car elle sait tout faire. Elle se téléporte vers un allié, efface une grenade d’Ana ou un gel avec son suzu, et élimine à la tête avec ses kunais.",
+  "usages": [
+   "Soigne au calme, puis passe aux kunais dès que l’équipe est stable.",
+   "Vise la tête : c’est ta seule vraie menace.",
+   "Garde-le pour fuir ou rejoindre un allié qui attaque seul.",
+   "Attends l’effet important : grenade d’Ana, gel, immobilisation. Ne le gaspille pas en soin simple.",
+   "Lance-la dans le sens de l’assaut, avant le premier échange."
+  ]
+ },
+ "lifeweaver": {
+  "resume": "Vital sauve ce que les autres perdent. Son emprise ramène un allié condamné, sa plateforme donne une hauteur ou bloque des tirs. Il soigne très bien, mais inflige peu de dégâts, donc il a besoin d’une équipe qui tue.",
+  "usages": [
+   "Charge toujours la fleur au maximum avant de la lâcher.",
+   "Tire dès que personne n’est blessé : ne reste jamais inactif.",
+   "Donne une hauteur à un tireur, ou soulève un ennemi en plein ultime.",
+   "Garde-le pour esquiver ; il te soigne aussi un peu.",
+   "Attends que l’allié soit vraiment condamné. Ne casse pas l’attaque de ton tank.",
+   "Plante-le sur l’objectif ou derrière un mur : il bloque aussi le passage."
+  ]
+ },
+ "lucio": {
+  "resume": "Lúcio décide de la vitesse du combat. Il fait entrer toute l’équipe avant que l’ennemi soit prêt, repousse un assaut avec son onde et annule un gros ultime avec Mur de son.",
+  "usages": [
+   "Tire en visant la tête quand l’ennemi se concentre sur ton tank.",
+   "Vitesse pour entrer ou sortir, soins pendant l’échange.",
+   "Amplifie la vitesse au départ de l’assaut, ou les soins sous le feu.",
+   "Repousse un plongeur, ou pousse un ennemi dans le vide.",
+   "Lance-le juste avant l’impact d’un ultime : il diminue vite.",
+   "Reste sur les murs : tu es très difficile à toucher."
+  ]
+ },
+ "mauga": {
+  "resume": "Mauga détruit les tanks qui viennent à lui et enferme l’équipe adverse avec son ultime. Il se soigne avec ses dégâts, donc il doit toujours tirer. Il souffre quand on bloque ses soins ou qu’on reste loin.",
+  "usages": [
+   "Charge pour entrer ou pour couper un ultime ennemi : rien ne t’arrête.",
+   "Active-le quand tu as une grosse cible à portée : sans dégâts, pas de soin.",
+   "Enflamme d’abord la cible, puis tire avec l’autre canon pour les critiques.",
+   "Enferme deux ou trois ennemis, et reste collé à eux."
+  ]
+ },
+ "mei": {
+  "resume": "Mei coupe une équipe en deux avec son mur, ralentit tout ce qui approche et survit seule grâce à sa cryostase. Elle tient un point étroit mieux que presque tous les héros de dégâts.",
+  "usages": [
+   "Souffle de près pour ralentir, stalactite de loin pour tuer.",
+   "Lance-la pour survivre à un ultime ou pour gagner du temps sur le point.",
+   "Lève-le derrière le tank adverse : il se retrouve seul face à ton équipe.",
+   "Jette-le sur un point disputé ou un passage étroit."
+  ]
+ },
+ "mercy": {
+  "resume": "Ange augmente les dégâts d’un tireur, le soigne et peut le ressusciter. Elle est toujours en mouvement et reste facile à prendre en main. Sa valeur dépend beaucoup du partenaire qu’elle suit.",
+  "usages": [
+   "Soigne quand c’est nécessaire, augmente les dégâts le reste du temps.",
+   "Sors-le seulement si tu es seule face à un ennemi blessé.",
+   "Change de cible souvent, et annule ton vol pour changer de direction.",
+   "Attends que la zone soit sûre : tu es lente et exposée pendant le sort.",
+   "Tombe lentement derrière un abri, pas à découvert.",
+   "Active-la pour suivre un long combat et aider toute l’équipe."
+  ]
+ },
+ "mizuki": {
+  "resume": "Mizuki soigne autour de lui tant qu’il est actif, puis lance un chapeau qui rebondit d’allié en allié. Sa chaîne bloque les fuites et son sanctuaire absorbe les projectiles. Il est à l’aise au milieu du groupe.",
+  "usages": [
+   "Fais-le rebondir dans les espaces fermés pour toucher plusieurs fois.",
+   "Lance-le sur un groupe serré : il soigne à chaque rebond.",
+   "Attrape un ennemi qui vient d’utiliser son déplacement.",
+   "Avance pour attaquer, puis reviens à ta place avant la riposte.",
+   "Pose-le sous ton équipe quand les gros projectiles arrivent.",
+   "Alterne attaque et soins : l’aura monte quand tu es actif."
+  ]
+ },
+ "moira": {
+  "resume": "Moira soigne de gros groupes sans viser avec précision et fuit presque tout avec Volatilité. C’est le soutien le plus joué en classé. Elle n’a pas d’outil pour bloquer un ultime, donc sa position compte beaucoup.",
+  "usages": [
+   "Soigne plusieurs alliés alignés, et attaque pour recharger ton énergie.",
+   "Envoie-le dans un espace fermé : il rebondit plus longtemps.",
+   "Garde-le pour fuir. Sans lui, tu es une cible facile.",
+   "Vise une ligne qui traverse alliés et ennemis."
+  ]
+ },
+ "orisa": {
+  "resume": "Orisa tient sa place et avance à son rythme. Blindage et Rotation de javelot la rendent très solide, et son javelot stoppe les charges.",
+  "usages": [
+   "Tire sans arrêt, mais surveille la chaleur.",
+   "Garde-le pour interrompre un ultime ou pousser un ennemi contre un mur.",
+   "Active-le quand l’ennemi concentre ses tirs ou ses étourdissements.",
+   "Sers-t’en pour avancer sous les projectiles.",
+   "Attire le groupe, puis laisse charger si personne ne peut fuir."
+  ]
+ },
+ "pharah": {
+  "resume": "Pharah attaque d’un angle que beaucoup de héros ne peuvent pas atteindre. Un tir direct fait 120 dégâts et sa conflagration sort l’ennemi de sa position. Les tireurs instantanés sont sa limite.",
+  "usages": [
+   "Vise les pieds : l’explosion touche même si tu rates de peu.",
+   "Change d’angle après deux ou trois tirs.",
+   "Monte seulement quand un abri est proche.",
+   "Pousse un ennemi hors de son abri, ou dans le vide.",
+   "Lance-le d’un angle caché, à courte distance.",
+   "Alterne vol et chute pour être plus dure à viser."
+  ]
+ },
+ "ramattra": {
+  "resume": "Ramattra a deux visages : à distance, il pose une barrière et tire ; de près, sa forme de némésis frappe à travers les écrans. Son vortex ramène les héros volants au sol.",
+  "usages": [
+   "Tire de loin pendant que la forme de némésis se recharge.",
+   "Pose-la pour couvrir l’avancée, juste avant de changer de forme.",
+   "Active la forme quand l’ennemi est assez proche pour ne plus fuir.",
+   "Lance-le sur un héros mobile ou volant avant d’approcher.",
+   "Déclenche-la au contact : elle dure tant que des ennemis restent proches."
+  ]
+ },
+ "reaper": {
+  "resume": "Faucheur détruit les tanks de près et se soigne avec 30 % de ses dégâts. Il arrive par derrière, vide ses fusils et repart en forme spectrale. À distance, il ne lui reste que Sinistres gâchettes.",
+  "usages": [
+   "Touche à moins de 8 m, en visant le haut du corps.",
+   "Téléporte-toi hors de vue : l’ennemi entend le sort.",
+   "Garde-la pour sortir, pas pour entrer.",
+   "Tombe d’une hauteur sur un groupe déjà occupé.",
+   "Vise les tanks quand tu es blessé : ils te soignent."
+  ]
+ },
+ "reinhardt": {
+  "resume": "Reinhardt mène l’assaut. Son écran protège l’approche, son marteau touche tout le groupe et son Choc sismique peut finir un combat. Il a le meilleur taux de victoire officiel de tous les héros en Europe. Il déteste les ennemis en l’air.",
+  "usages": [
+   "Baisse l’écran pour frapper quand l’ennemi est à portée, et vise plusieurs cibles.",
+   "Utilise-la contre une cible isolée ou déjà étourdie. Ratée, elle te tue.",
+   "Lance-la à travers les écrans pendant l’approche.",
+   "Marche avec ton équipe, pas devant elle. Relève-le avant qu’il casse.",
+   "Attends que l’écran adverse soit baissé, puis frappe au sol."
+  ]
+ },
+ "roadhog": {
+  "resume": "Chopper attrape une cible et l’élimine avant que son équipe réagisse. Son compacteur absorbe les projectiles et les renvoie. Sa grande taille charge les ultimes adverses, donc il faut jouer les angles.",
+  "usages": [
+   "Tire de près, surtout juste après un crochet.",
+   "Absorbe un gros tir, puis renvoie la boule sur un groupe.",
+   "Vise une cible sans abri, et compte les 6 s entre deux essais.",
+   "Soigne-toi derrière un angle, pas au milieu du feu.",
+   "Pousse un groupe contre un mur ou hors du point."
+  ]
+ },
+ "shion": {
+  "resume": "Shion arrive à moto, vide ses pistolets et disparaît. Exécution fait jusqu’à 140 dégâts à bout portant. Elle gagne plus qu’elle ne perd en Europe, mais n’a que 250 PV dans la mêlée.",
+  "usages": [
+   "Tire au rythme maximum à moyenne portée.",
+   "Colle la cible pour toucher avec toute la rafale.",
+   "Contourne à moto, puis lance-la sur le groupe pour ouvrir le combat.",
+   "Garde-la pour la riposte ennemie : elle donne des PV temporaires.",
+   "Traverse un groupe blessé, dans un endroit étroit."
+  ]
+ },
+ "sierra": {
+  "resume": "Sierra marque une cible et ses balles la suivent toutes seules. Son drone d’ancrage lui donne un grappin là où elle veut. Elle est très souvent bannie en classé, car elle punit même les cibles rapides.",
+  "usages": [
+   "Tire en continu : la précision augmente avec la durée.",
+   "Marque la cible que toute l’équipe veut éliminer.",
+   "Vise le sol sous l’ennemi pour toucher avec le centre de l’onde.",
+   "Place-le en hauteur avant le combat pour avoir une sortie.",
+   "Lance-le dans la longueur d’un couloir."
+  ]
+ },
+ "sigma": {
+  "resume": "Sigma tient une ligne de vue avec un écran qu’il déplace à volonté, absorbe les tirs et assomme avec son rocher. Il est excellent en longue distance, plus faible quand on le colle.",
+  "usages": [
+   "Fais rebondir les sphères derrière les angles.",
+   "Absorbe un gros tir : il devient un bouclier.",
+   "Lance-la sur une cible occupée pour la renverser.",
+   "Bouge-le sans cesse. Rappelle-le avant qu’il casse.",
+   "Lève un groupe après l’usage des capacités de fuite : le choc retire 50 % des PV max."
+  ]
+ },
+ "sojourn": {
+  "resume": "Sojourn charge son canon, puis perce une tête à distance. Sa glissade la rend difficile à coincer. C’est l’un des taux de victoire les plus bas du moment : elle demande une visée très régulière.",
+  "usages": [
+   "Charge avec le tir automatique, puis place le tir puissant à la tête.",
+   "Glisse puis saute pour prendre un angle en hauteur.",
+   "Lance-le dans un passage étroit ou sur un ennemi coincé.",
+   "Active-le quand plusieurs cibles sont visibles : chaque tir se recharge seul."
+  ]
+ },
+ "soldier-76": {
+  "resume": "Soldat : 76 fait un peu de tout : tir régulier, roquettes, soin et sprint. Il est parfait pour apprendre et pour punir les cibles volantes. Il manque d’un outil pour renverser un combat perdu.",
+  "usages": [
+   "Tire en longues rafales à moyenne portée.",
+   "Sprinte pour changer d’angle, pas en face de l’ennemi.",
+   "Pose-le derrière un abri où l’équipe peut rester.",
+   "Tire-les quand la cible est immobile ou blessée.",
+   "Active-la en hauteur, sur un groupe à découvert."
+  ]
+ },
+ "sombra": {
+  "resume": "Sombra est maintenant soutien. Elle soigne avec Correctif, crée une zone qui aide les alliés et affaiblit les ennemis, et se rend invisible après son transducteur. Son IEM ouvre un combat à elle seule.",
+  "usages": [
+   "Tire de près sur une cible déjà attaquée.",
+   "Soigne un allié isolé, et pirate les kits de soins près du point.",
+   "Lance-le au centre du combat : il soigne et blesse en même temps.",
+   "Garde-le pour fuir ou rejoindre un allié.",
+   "Déclenche-la au milieu du groupe quand ton équipe est prête."
+  ]
+ },
+ "symmetra": {
+  "resume": "Symmetra fond les écrans et les tanks avec un rayon qui monte jusqu’à 180 dégâts par seconde. Ses tourelles ralentissent, son téléporteur déplace toute l’équipe. Peu jouée, elle demande un plan clair.",
+  "usages": [
+   "Charge le rayon sur un écran ou un tank, puis change de cible.",
+   "Groupe-les derrière un angle plutôt que de les disperser.",
+   "Emmène l’équipe sur une hauteur ou derrière l’ennemi.",
+   "Coupe une ligne de vue pendant un ultime adverse."
+  ]
+ },
+ "torbjorn": {
+  "resume": "La tourelle de Torbjörn surveille un angle toute seule pendant que ses rivets frappent fort. Surcharge le rend solide quand on vient le chercher.",
+  "usages": [
+   "Tir long à distance, tir court dès que l’ennemi arrive au contact.",
+   "Répare la tourelle entre deux combats, pas pendant.",
+   "Place-la hors du chemin principal, avec une vue sur tes soutiens.",
+   "Active-la avant un duel, pas quand tu es presque mort.",
+   "Couvre l’objectif ou un passage étroit : les flaques détruisent l’armure."
+  ]
+ },
+ "tracer": {
+  "resume": "Tracer attaque l’arrière, force deux ennemis à se retourner et repart. Ses trois transferts et son rappel la rendent presque impossible à attraper. Elle demande beaucoup de précision et n’a que 175 PV.",
+  "usages": [
+   "Reste à moins de 10 m et vide le chargeur sur une cible fragile.",
+   "Garde toujours une charge pour esquiver.",
+   "Utilise-le pour revenir en arrière après avoir trop pris de dégâts.",
+   "Colle-la sur un tank blessé ou un soutien immobile."
+  ]
+ },
+ "vendetta": {
+  "resume": "Vendetta tranche avec une grande épée et finit ses enchaînements par un coup vertical de 120 dégâts. Elle vole jusqu’à son épée lancée et bloque de face.",
+  "usages": [
+   "Va au bout de l’enchaînement : le dernier coup est de loin le plus fort.",
+   "Lève-la pour approcher, puis frappe quand l’ennemi recharge.",
+   "Lance-toi au milieu de plusieurs cibles.",
+   "Lance l’épée derrière la cible pour couper sa fuite.",
+   "Utilise-la contre un ennemi hors de portée de la lame.",
+   "Frappe un tank derrière son écran : l’attaque perce la plupart des défenses."
+  ]
+ },
+ "venture": {
+  "resume": "Venture surgit du sol, enchaîne trois coups et repart sous terre. Le personnage est peu joué mais gagne souvent. Il est très fort dans les espaces fermés et faible contre les héros en l’air.",
+  "usages": [
+   "Reste à courte portée : la charge explose vite.",
+   "Sers-t’en pour entrer, ou sous terre pour aller plus loin.",
+   "Passe sous l’ennemi, puis sors derrière lui avec la charge pleine.",
+   "Vise un groupe devant toi : chaque onde peut éliminer."
+  ]
+ },
+ "widowmaker": {
+  "resume": "Fatale peut éliminer n’importe quel héros fragile d’un seul tir à la tête. Sur une carte ouverte, elle interdit un couloir entier. Au contact, elle est presque sans défense.",
+  "usages": [
+   "Vise la tête à pleine charge, et change de place après chaque tir.",
+   "Prends une hauteur au début, puis garde-le pour fuir.",
+   "Pose-la sur le chemin que prendra ton agresseur.",
+   "Lance-la avant un assaut : toute l’équipe voit les cibles."
+  ]
+ },
+ "winston": {
+  "resume": "Winston saute sur un soutien, l’enferme dans sa bulle et reste collé à lui. Son arme ne demande pas de viser et ignore la riposte de Genji.",
+  "usages": [
+   "Reste au contact et touche plusieurs cibles. Le tir chargé sert à finir de loin.",
+   "Saute sur la cible, puis garde le saut suivant pour repartir.",
+   "Pose la bulle entre la cible et ses soigneurs.",
+   "Repousse un soutien loin de son équipe, ou utilise-la pour survivre."
+  ]
+ },
+ "wrecking-ball": {
+  "resume": "Bouldozer perturbe sans arrêt. Il traverse la ligne adverse, attire les regards et repart plus vite que tout le monde. Il cherche les héros isolés, et craint les ralentissements.",
+  "usages": [
+   "Tire entre deux passages, sur une cible déjà touchée.",
+   "Tourne autour d’un pilier pour garder ta vitesse de choc.",
+   "Roule pour arriver ou fuir, jamais pour attendre.",
+   "Frappe le sol après avoir projeté un groupe.",
+   "Active-le au milieu de plusieurs ennemis : tu gagnes plus de PV.",
+   "Couvre l’objectif ou une retraite, surtout en prolongation."
+  ]
+ },
+ "wuyang": {
+  "resume": "Wuyang guide ses orbes d’eau à la main et soigne une cible en même temps. Sa vague repousse un assaut, et son ultime protège puis explose. Il demande de l’entraînement, car il faut viser et surveiller son équipe à la fois.",
+  "usages": [
+   "Contrôle l’orbe jusqu’à l’impact : le tir renforcé touche bien plus fort.",
+   "Laisse le soin passif sur le tank, et soigne à la main en urgence.",
+   "Sers-t’en pour atteindre une hauteur ou fuir.",
+   "Mets la bulle sur l’allié qui plonge au milieu du groupe adverse.",
+   "Lance-la à travers tes alliés vers l’ennemi : elle soigne et repousse."
+  ]
+ },
+ "zarya": {
+  "resume": "Zarya transforme les tirs ennemis en puissance. Ses écrans protègent un allié ou elle-même, et chargent son arme. C’est le héros le plus banni en classé en Europe, alors que son taux de victoire est bas.",
+  "usages": [
+   "Touche sans arrêt : à pleine énergie, ton rayon détruit tout de près.",
+   "Active-le quand tu es visée, pas par réflexe.",
+   "Protège l’allié qui attaque ou celui qui va être étourdi.",
+   "Attire le groupe quand un allié a de gros dégâts de zone prêts.",
+   "Garde ton énergie haute : elle baisse avec le temps."
+  ]
+ },
+ "zenyatta": {
+  "resume": "Zenyatta rend une cible bien plus fragile avec Discorde et frappe fort pour un soutien. Transcendance soigne plus vite que la plupart des dégâts continus, mais ne sauve pas d’une grosse explosion. Il n’a aucune fuite, donc il a besoin de protection.",
+  "usages": [
+   "Charge le tir secondaire derrière un angle, puis surprends.",
+   "Pose-le sur la cible que l’équipe vise déjà, et annonce-la.",
+   "Laisse-le sur l’allié qui travaille loin de toi.",
+   "Garde-la pour un ultime adverse qui dure.",
+   "Repousse un plongeur, puis recule vers ton équipe."
+  ]
+ }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "sombra",
+  "empreinte": "3da6489aa18b",
+  "essentiel": {
+    "plan": "Soigne avec Correctif, jette le Cyberespace sur le combat et disparais avant d’être prise.",
+    "force": "Le Cyberespace soigne tes alliés et baisse de 40 % les dégâts et les soins adverses.",
+    "erreur": "Rester invisible sans soigner : Correctif marche aussi en furtivité."
+  },
+  "difficulte": {
+    "note": 3,
+    "raison": "Tu es soutien, mais tu te caches, pirates et te bats de près avec 225 PV."
+  },
+  "jeu": {
+    "placement": "Reste à moins de 17 m de tes alliés pour Correctif. Garde un endroit sûr où jeter ta balise.",
+    "cibles": "Tire de près sur un ennemi seul ou presque mort. Pirate un kit de soins près du combat pour ton équipe.",
+    "ultime": "L’IEM retire 20 % des PV actuels, casse les écrans et bloque les capacités 3 s dans 15 m. Annonce-la : c’est ton équipe qui doit suivre."
+  },
+  "enchainements": [
+    {
+      "nom": "Ouvrir le combat",
+      "etapes": [
+        "Transducteur",
+        "IEM",
+        "Pistolet mitrailleur"
+      ],
+      "but": "Tu arrives cachée, tu bloques leurs capacités et ton équipe entre."
+    },
+    {
+      "nom": "Soutien de zone",
+      "etapes": [
+        "Cyberespace",
+        "Correctif"
+      ],
+      "but": "La zone aide tout le groupe, Correctif s’occupe du plus blessé."
+    },
+    {
+      "nom": "Se sauver",
+      "etapes": [
+        "Cyberespace",
+        "Transducteur"
+      ],
+      "but": "La zone les affaiblit pendant que ta balise t’emmène."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Tire de tout près dans le dos d’une cible. De loin, seulement pour finir.",
+      "erreur": "Commencer un duel de face."
+    },
+    {
+      "usage": "Donne-le avant que l’allié soit bas : il agit pendant 10 s. Pirate aussi une tourelle ou un objet gênant.",
+      "erreur": "Garder les deux charges en réserve pendant que tes alliés perdent des PV."
+    },
+    {
+      "usage": "Vise le sol là où ton tank se bat contre eux. Elle dure 3 s, donc choisis bien le moment.",
+      "erreur": "La lancer sur des alliés déjà soignés, sans ennemi."
+    },
+    {
+      "usage": "Lance la balise derrière un mur ou en hauteur, puis change de place sans être vue. Tu es invisible jusqu’à 6,5 s.",
+      "erreur": "La jeter vers l’ennemi pour attaquer : tu n’as plus de fuite pendant 7,5 s."
+    },
+    {
+      "usage": "Entre invisible et déclenche au milieu du groupe. Juste après, lance Cyberespace au même endroit.",
+      "erreur": "La lancer seule, loin de ton équipe."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tes alliés sont près de toi pendant l’IEM : elle leur applique aussi Correctif.",
+      "Utile si tu te sauves souvent sous la moitié de tes PV."
+    ],
+    "major": [
+      "Utile si tu pirates beaucoup de kits de soins.",
+      "Utile si tes alliés tombent souvent sous la moitié de leurs PV : le Cyberespace les soigne deux fois plus."
+    ]
+  },
+  "contre": [
+    "Reste assez près d’un allié pour qu’il t’aide, sans te coller à lui : elle cherche le joueur seul, et son IEM touche à 15 m.",
+    "Force-la à se téléporter, puis cherche-la : elle reste invisible 6,5 s au plus, et sa balise met 7,5 s à revenir.",
+    "Quand son ultime est prêt, garde un mur à côté de toi : les murs arrêtent l’IEM, pas les écrans."
+  ],
+  "duels": {
+    "hudson": "Téléporte-toi avant sa Castagne. L’IEM annule son parapluie.",
+    "junker-queen": "Téléporte-toi quand elle crie. Jette le Cyberespace sur elle : ses dégâts et ses soins baissent de 40 %.",
+    "kiriko": "Le suzu nettoie l’IEM. Attends qu’elle l’ait lancé : il met 14 s à revenir.",
+    "mauga": "Jette le Cyberespace sur lui quand il se soigne en tirant. Garde l’IEM pour sa cage, car elle détruit la barrière.",
+    "roadhog": "Reste hors de vue de son crochet. L’IEM retire 20 % de ses PV et bloque son inhalateur pendant 3 s.",
+    "sojourn": "Elle te touche de loin avant que tu agisses. Reste cachée jusqu’à ce qu’elle ait utilisé son Tacle.",
+    "tracer": "Elle est faite pour se battre de près. Lance la balise vers un allié, pas dans un coin vide.",
+    "venture": "Téléporte-toi dès que Venture s’enfouit. L’émersion frappe jusqu’à 7 m autour."
+  },
+  "etiquettes": [
+    "invisibilite",
+    "soin-zone",
+    "soin-cible",
+    "controle",
+    "grande-mobilite"
+  ]
+}

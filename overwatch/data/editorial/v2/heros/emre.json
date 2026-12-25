@@ -1,0 +1,95 @@
+{
+  "id": "emre",
+  "empreinte": "76fa24d33116",
+  "essentiel": {
+    "plan": "Tire par rafales à moyenne distance et fais rebondir tes grenades là où l’ennemi se cache.",
+    "force": "Ta régénération démarre après 4 s sans combat et rend 30 PV d’un coup.",
+    "erreur": "Chercher seul une élimination contre un sniper : tes dégâts sont étalés."
+  },
+  "difficulte": {
+    "note": 1,
+    "raison": "Une arme précise, une grenade et des soins automatiques : le kit pardonne beaucoup."
+  },
+  "jeu": {
+    "placement": "Garde un mur à côté de toi : tire, cache-toi quelques secondes, reviens soigné. Reste près de ton autre tireur pour viser la même cible.",
+    "cibles": "Use les cibles sans fuite et les héros en vol avec la lunette. Lance une grenade derrière l’écran adverse.",
+    "ultime": "Protocole de remplacement dure 8,8 s : alterne tirs légers et tir lourd, qui revient en 2,5 s. Active-le à couvert, puis avance avec ton équipe."
+  },
+  "enchainements": [
+    {
+      "nom": "Débusquer",
+      "etapes": [
+        "Cybergrenade",
+        "Fusil à rafales synthétique"
+      ],
+      "but": "La grenade fait sortir la cible de son abri, ta rafale l’attend."
+    },
+    {
+      "nom": "Double grenade",
+      "etapes": [
+        "Cybergrenade",
+        "Cybergrenade",
+        "Fusil à rafales synthétique"
+      ],
+      "but": "Deux grenades sur un groupe lent, puis tu finis le plus blessé."
+    },
+    {
+      "nom": "Tenir un duel",
+      "etapes": [
+        "Fusil à rafales synthétique",
+        "Organes altérés",
+        "Fusil à rafales synthétique"
+      ],
+      "but": "Tu casses la vue 4 s, tu récupères tes PV et tu reprends l’échange."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Zoome dès que la cible est loin, la portée utile augmente. Lâche la rafale quand le viseur est posé.",
+      "erreur": "Tirer sans arrêt : la recharge dure 1,8 s."
+    },
+    {
+      "usage": "Fais-la rebondir sur un mur pour qu’elle explose derrière un coin. Tu as deux charges, garde-en une pour te défendre.",
+      "erreur": "La lancer aux pieds d’un ennemi rapide sans rebond prévu."
+    },
+    {
+      "usage": "Vise le tank avec le tir lourd, 175 dégâts s’il touche. Tire les légers sur ceux qui l’entourent.",
+      "erreur": "L’activer quand l’ennemi se cache déjà."
+    },
+    {
+      "usage": "Pense à quitter le combat dès que tu es à la moitié. Ta régénération ne dépend d’aucun soutien.",
+      "erreur": "Reprendre un tir juste avant les 4 s : tu recommences l’attente."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si ton ultime sert à bloquer l’ennemi : les tirs légers ralentissent de 30 %.",
+      "Utile si tu dois souvent fuir ou te replacer : le Pistolet drainant ajoute 15 % de vitesse quand tu ne tires pas."
+    ],
+    "major": [
+      "Utile si tu vises bien au Pistolet drainant : chaque tir direct le refroidit et le prolonge.",
+      "Utile si tu vises des tanks : une grenade collée ajoute 40 dégâts."
+    ]
+  },
+  "contre": [
+    "Ne le laisse pas respirer : après 4 s sans coup reçu, il récupère ses PV.",
+    "Éloigne-toi des murs quand il lance une grenade, elle rebondit avant d’exploser.",
+    "Pendant son ultime de presque 9 s, recule et casse la vue."
+  ],
+  "duels": {
+    "brigitte": "Tiens plus de 6 m et use son petit bouclier. Lance une grenade derrière elle, sur ses alliés.",
+    "doctrine": "Les drones ne durent que 5 s. Cache-toi pendant ce temps, puis reprends le duel.",
+    "junkrat": "Reste loin de lui et des murs où ses grenades rebondissent. Avance d’angle en angle et regarde le sol pour son piège.",
+    "lifeweaver": "Tes dégâts étalés sont soignés. Cale tes grenades sur l’attaque d’un allié pour tuer d’un coup.",
+    "mercy": "Tire sur Ange, pas sur son tireur, dès qu’elle s’arrête. À défaut, refuse l’échange à distance.",
+    "pharah": "Zoome et tire quand elle retombe. Déplace-toi entre deux rafales, ses roquettes visent le sol.",
+    "widowmaker": "N’essaie pas de la battre de loin. Fais rebondir une grenade sur sa position ou approche à couvert.",
+    "zenyatta": "Prends-le à la lunette d’un côté. Si sa discorde est sur toi, casse la vue plus de 1,5 s."
+  },
+  "etiquettes": [
+    "tir-instantane",
+    "anti-air",
+    "auto-soin",
+    "degats-zone"
+  ]
+}

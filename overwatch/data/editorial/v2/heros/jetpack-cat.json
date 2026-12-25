@@ -1,0 +1,100 @@
+{
+  "id": "jetpack-cat",
+  "empreinte": "84e199c55763",
+  "essentiel": {
+    "plan": "Reste en l’air, soigne au passage et transporte l’allié qui a besoin d’un meilleur endroit.",
+    "force": "Tu portes un allié, tu le soignes de 25 PV par seconde et il va 30 % plus vite.",
+    "erreur": "Planer sans bouger devant un tireur précis."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "Voler est agréable, mais porter quelqu’un au bon endroit demande de l’accord."
+  },
+  "jeu": {
+    "placement": "Vole derrière les toits et les murs hauts, à portée de ton groupe. Descends dès qu’un tireur te regarde.",
+    "cibles": "Transporte un tank lent vers une hauteur ou sors un allié blessé du combat. Pour les soins, vise le groupe : tes projectiles partent en volée.",
+    "ultime": "Chat perché plonge au sol, renverse les ennemis dans 6 m et attache le plus proche à toi. Emporte-le loin de ses soutiens ou vers tes alliés prêts à tirer."
+  },
+  "enchainements": [
+    {
+      "nom": "Dépose rapide",
+      "etapes": [
+        "Soutien aéroporté",
+        "Vol frénétique"
+      ],
+      "but": "Tu accroches l’allié et tu le mènes sur un angle que l’ennemi ne surveille pas."
+    },
+    {
+      "nom": "Enlèvement",
+      "etapes": [
+        "Chat perché",
+        "Vol frénétique",
+        "Coussinets biotiques"
+      ],
+      "but": "Tu attaches une cible et tu l’éloignes avant que son équipe réagisse."
+    },
+    {
+      "nom": "Se dégager",
+      "etapes": [
+        "Ronronnement",
+        "Vol frénétique"
+      ],
+      "but": "Le ronronnement repousse les voisins, puis tu montes."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Soigne à moins de 40 m, en gardant la cible au centre. Le même tir blesse l’ennemi s’il passe devant.",
+      "erreur": "Arrêter de soigner pour chercher des éliminations."
+    },
+    {
+      "usage": "Garde toujours un peu de carburant pour fuir. Change de direction en accélérant.",
+      "erreur": "Vider la jauge avec un allié accroché : elle remonte plus lentement."
+    },
+    {
+      "usage": "Préviens ton allié et choisis un héros fort de près mais lent. Relâche-le au-dessus de l’ennemi.",
+      "erreur": "Porter quelqu’un au-dessus de cinq tireurs."
+    },
+    {
+      "usage": "Descends au milieu des tiens et laisse passer les impulsions : elles accélèrent avec le temps. Le ronronnement repousse aussi un plongeur.",
+      "erreur": "L’activer en hauteur, à plus de 10 m du groupe."
+    },
+    {
+      "usage": "Vise un sol dégagé près d’un soutien. L’ultime remplit aussi ton carburant.",
+      "erreur": "Emmener un tank plein de vie sur tes propres soutiens."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu manques souvent de carburant : soigner aux coussinets t’en rend.",
+      "Utile si tu portes souvent un allié sous le feu, pour 50 points de bouclier."
+    ],
+    "major": [
+      "Utile si ton équipe reste groupée autour de toi.",
+      "Utile si l’on te colle souvent : toutes les 6 s, ton coup de mêlée fait 40 dégâts et ralentit de 30 %."
+    ]
+  },
+  "contre": [
+    "Prends un tireur instantané : elle n’a que 225 PV et peu d’abris en l’air.",
+    "Attaque-la quand elle transporte un allié : son carburant remonte plus lentement, donc elle fuit moins bien.",
+    "Quand elle plonge, écarte-toi de plus de 6 m du point d’impact. Si un allié est emporté, Vital peut le reprendre avec son emprise."
+  ],
+  "duels": {
+    "ashe": "Reste derrière un toit. Traverse ses lignes de vue en accélérant, jamais en planant.",
+    "cassidy": "Garde plus de 7 m contre sa grenade flash et ne passe pas à découvert. Si elle te touche, tu perds Vol frénétique pendant 1,2 s.",
+    "hazard": "Sa Garde hérissée vise seule jusqu’à 7 m. Soigne de plus haut et ne transporte personne près de lui.",
+    "pharah": "Accélère pour quitter la zone de ses roquettes. Tu bouges mieux en l’air, elle a besoin de retomber.",
+    "reinhardt": "Son marteau ne te touche pas en l’air, mais évite ses Frappes de feu. Attends qu’il ait utilisé Charge pour l’emporter avec Chat perché, car elle casse le lien.",
+    "soldier-76": "Casse la vue dès qu’il te vise, ne reste jamais à découvert. Pendant sa visière de 6 s, pose-toi derrière un mur.",
+    "wuyang": "Vole au-dessus de sa vague, elle suit le sol. Ses orbes peuvent te suivre en l’air : passe derrière un mur.",
+    "zenyatta": "Attaque d’en haut et par derrière, il n’a aucune fuite. Une volée puis un mur, et recommence."
+  },
+  "etiquettes": [
+    "vol",
+    "grande-mobilite",
+    "soin-zone",
+    "soin-cible",
+    "vitesse-equipe",
+    "controle"
+  ]
+}

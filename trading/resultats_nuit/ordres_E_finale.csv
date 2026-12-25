@@ -1,0 +1,97 @@
+bot,periode,trade,paire,date,action,prix,quantite,quantite_apres,montant_usdt,raison
+E,finale,1,ETH/USDT,2023-01-13,acheter,1415.91,0.6115,0.6115,865.83,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 46 % par an, part 87 %"
+E,finale,1,ETH/USDT,2023-01-21,alleger,1658.53,0.1443,0.46720000000000006,239.33,"Allègement : volatilité 59 % par an, part 68 % au lieu de 89 %"
+E,finale,1,ETH/USDT,2023-05-17,acheter,1824.21,0.1334,0.6006,243.35,"Renfort : volatilité 44 % par an, part 91 % au lieu de 70 %"
+E,finale,1,ETH/USDT,2023-08-18,vendre,1681.49,0.6006,0.0,1009.9,Tendance : cours sous la moyenne 200 j
+E,finale,2,BTC/USDT,2023-01-14,acheter,19930.01,0.04521,0.04521,901.04,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 44 % par an, part 91 %"
+E,finale,2,BTC/USDT,2023-02-16,alleger,24322.87,0.01181,0.0334,287.25,"Allègement : volatilité 58 % par an, part 69 % au lieu de 93 %"
+E,finale,2,BTC/USDT,2023-03-07,acheter,22409.41,0.01021,0.043609999999999996,228.8,"Renfort : volatilité 46 % par an, part 87 % au lieu de 67 %"
+E,finale,2,BTC/USDT,2023-03-14,alleger,24112.27,0.01605,0.027559999999999998,387.0,"Allègement : volatilité 72 % par an, part 56 % au lieu de 88 %"
+E,finale,2,BTC/USDT,2023-04-09,acheter,27938.38,0.01007,0.03763,281.34,"Renfort : volatilité 49 % par an, part 81 % au lieu de 59 %"
+E,finale,2,BTC/USDT,2023-08-18,vendre,26623.41,0.03763,0.0,1001.84,Tendance : cours sous la moyenne 200 j
+E,finale,3,BTC/USDT,2023-08-30,acheter,27716.34,0.04367,0.04367,1210.37,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 41 % par an, part 97 %"
+E,finale,3,BTC/USDT,2023-08-31,vendre,27299.99,0.04367,0.0,1192.19,Tendance : cours sous la moyenne 200 j
+E,finale,4,BTC/USDT,2023-10-17,acheter,28500.77,0.04263,0.04263,1214.99,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 34 % par an, part 100 %"
+E,finale,4,BTC/USDT,2023-10-24,alleger,33069.99,0.01197,0.03066,395.85,"Allègement : volatilité 55 % par an, part 72 % au lieu de 100 %"
+E,finale,4,BTC/USDT,2023-11-05,acheter,35062.06,0.00893,0.03959,313.1,"Renfort : volatilité 42 % par an, part 95 % au lieu de 73 %"
+E,finale,4,BTC/USDT,2024-01-13,alleger,42782.74,0.0122,0.027389999999999998,521.95,"Allègement : volatilité 60 % par an, part 66 % au lieu de 96 %"
+E,finale,4,BTC/USDT,2024-02-02,acheter,43082.95,0.00835,0.035739999999999994,359.74,"Renfort : volatilité 46 % par an, part 87 % au lieu de 67 %"
+E,finale,4,BTC/USDT,2024-02-29,alleger,62432.11,0.01001,0.025729999999999996,624.95,"Allègement : volatilité 61 % par an, part 65 % au lieu de 91 %"
+E,finale,4,BTC/USDT,2024-03-21,alleger,67840.51,0.00772,0.018009999999999995,523.73,"Allègement : volatilité 85 % par an, part 47 % au lieu de 67 %"
+E,finale,4,BTC/USDT,2024-04-21,acheter,64940.58,0.00794,0.025949999999999994,515.63,"Renfort : volatilité 60 % par an, part 66 % au lieu de 46 %"
+E,finale,4,BTC/USDT,2024-06-03,acheter,67765.62,0.00785,0.0338,531.96,"Renfort : volatilité 46 % par an, part 88 % au lieu de 67 %"
+E,finale,4,BTC/USDT,2024-07-05,vendre,57050.02,0.0338,0.0,1928.29,Tendance : cours sous la moyenne 200 j
+E,finale,5,ETH/USDT,2023-10-25,acheter,1784.98,0.6085,0.6085,1086.16,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 41 % par an, part 97 %"
+E,finale,5,ETH/USDT,2023-10-28,vendre,1779.41,0.6085,0.0,1082.77,Tendance : cours sous la moyenne 200 j
+E,finale,6,ETH/USDT,2023-10-30,acheter,1795.14,0.6181,0.6181,1109.58,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 36 % par an, part 100 %"
+E,finale,6,ETH/USDT,2023-11-10,alleger,2121.33,0.2257,0.39239999999999997,478.78,"Allègement : volatilité 63 % par an, part 64 % au lieu de 100 %"
+E,finale,6,ETH/USDT,2023-12-26,acheter,2271.36,0.1292,0.5216,293.46,"Renfort : volatilité 46 % par an, part 87 % au lieu de 65 %"
+E,finale,6,ETH/USDT,2024-01-11,alleger,2584.37,0.1749,0.34669999999999995,452.01,"Allègement : volatilité 68 % par an, part 59 % au lieu de 89 %"
+E,finale,6,ETH/USDT,2024-02-01,acheter,2283.15,0.1288,0.4754999999999999,294.07,"Renfort : volatilité 52 % par an, part 77 % au lieu de 56 %"
+E,finale,6,ETH/USDT,2024-03-20,alleger,3158.65,0.1759,0.2995999999999999,555.61,"Allègement : volatilité 77 % par an, part 52 % au lieu de 82 %"
+E,finale,6,ETH/USDT,2024-05-09,acheter,2974.2,0.1271,0.4266999999999999,378.02,"Renfort : volatilité 56 % par an, part 72 % au lieu de 50 %"
+E,finale,6,ETH/USDT,2024-05-21,alleger,3661.79,0.1979,0.22879999999999992,724.67,"Allègement : volatilité 98 % par an, part 41 % au lieu de 76 %"
+E,finale,6,ETH/USDT,2024-06-06,acheter,3866.0,0.1129,0.3416999999999999,436.47,"Renfort : volatilité 64 % par an, part 63 % au lieu de 42 %"
+E,finale,6,ETH/USDT,2024-06-23,acheter,3495.76,0.124,0.4656999999999999,433.47,"Renfort : volatilité 49 % par an, part 82 % au lieu de 60 %"
+E,finale,6,ETH/USDT,2024-07-05,vendre,3059.7,0.4657,0.0,1424.9,Tendance : cours sous la moyenne 200 j
+E,finale,7,ETH/USDT,2024-07-13,acheter,3133.89,0.4445,0.4445,1393.01,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 51 % par an, part 79 %"
+E,finale,7,ETH/USDT,2024-07-26,vendre,3175.47,0.4445,0.0,1411.5,Tendance : cours sous la moyenne 200 j
+E,finale,8,BTC/USDT,2024-07-14,acheter,59204.01,0.03561,0.03561,2108.25,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 42 % par an, part 94 %"
+E,finale,8,BTC/USDT,2024-08-04,vendre,60697.99,0.03561,0.0,2161.46,Tendance : cours sous la moyenne 200 j
+E,finale,9,ETH/USDT,2024-07-27,acheter,3274.6,0.3917,0.3917,1282.66,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 55 % par an, part 72 %"
+E,finale,9,ETH/USDT,2024-08-02,vendre,3203.4,0.3917,0.0,1254.77,Tendance : cours sous la moyenne 200 j
+E,finale,10,BTC/USDT,2024-08-24,acheter,64037.24,0.02243,0.02243,1436.36,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 63 % par an, part 63 %"
+E,finale,10,BTC/USDT,2024-08-27,vendre,62834.0,0.02243,0.0,1409.37,Tendance : cours sous la moyenne 200 j
+E,finale,11,BTC/USDT,2024-09-25,acheter,64262.7,0.03261,0.03261,2095.61,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 43 % par an, part 94 %"
+E,finale,11,BTC/USDT,2024-09-26,vendre,63152.01,0.03261,0.0,2059.39,Tendance : cours sous la moyenne 200 j
+E,finale,12,BTC/USDT,2024-09-27,acheter,65173.99,0.03087,0.03087,2011.92,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 44 % par an, part 92 %"
+E,finale,12,BTC/USDT,2024-10-01,vendre,63327.6,0.03087,0.0,1954.92,Tendance : cours sous la moyenne 200 j
+E,finale,13,BTC/USDT,2024-10-15,acheter,66084.0,0.02938,0.02938,1941.55,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 44 % par an, part 92 %"
+E,finale,13,BTC/USDT,2024-11-12,alleger,88648.0,0.01114,0.01824,987.54,"Allègement : volatilité 69 % par an, part 58 % au lieu de 94 %"
+E,finale,13,BTC/USDT,2024-12-06,acheter,96945.63,0.00605,0.02429,586.52,"Renfort : volatilité 50 % par an, part 81 % au lieu de 61 %"
+E,finale,13,BTC/USDT,2025-02-25,acheter,91552.88,0.00613,0.03042,561.22,"Renfort : volatilité 38 % par an, part 100 % au lieu de 80 %"
+E,finale,13,BTC/USDT,2025-03-03,alleger,94269.99,0.00994,0.020479999999999998,937.04,"Allègement : volatilité 59 % par an, part 67 % au lieu de 100 %"
+E,finale,13,BTC/USDT,2025-03-10,vendre,80734.48,0.02048,0.0,1653.44,Tendance : cours sous la moyenne 200 j
+E,finale,14,ETH/USDT,2024-11-09,acheter,2961.75,0.3224,0.3224,954.87,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 73 % par an, part 55 %"
+E,finale,14,ETH/USDT,2025-02-03,vendre,2869.68,0.3224,0.0,925.18,Tendance : cours sous la moyenne 200 j
+E,finale,15,BTC/USDT,2025-03-13,acheter,83680.12,0.01767,0.01767,1478.63,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 70 % par an, part 57 %"
+E,finale,15,BTC/USDT,2025-03-14,vendre,81115.78,0.01767,0.0,1433.32,Tendance : cours sous la moyenne 200 j
+E,finale,16,BTC/USDT,2025-03-15,acheter,83983.19,0.01742,0.01742,1462.99,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 69 % par an, part 58 %"
+E,finale,16,BTC/USDT,2025-03-17,vendre,82574.52,0.01742,0.0,1438.45,Tendance : cours sous la moyenne 200 j
+E,finale,17,BTC/USDT,2025-03-20,acheter,86845.93,0.01768,0.01768,1535.44,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 65 % par an, part 62 %"
+E,finale,17,BTC/USDT,2025-03-21,vendre,84223.38,0.01768,0.0,1489.07,Tendance : cours sous la moyenne 200 j
+E,finale,18,BTC/USDT,2025-03-24,acheter,86082.5,0.01882,0.01882,1620.07,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 60 % par an, part 67 %"
+E,finale,18,BTC/USDT,2025-03-29,vendre,84424.38,0.01882,0.0,1588.87,Tendance : cours sous la moyenne 200 j
+E,finale,19,BTC/USDT,2025-04-23,acheter,93442.99,0.01733,0.01733,1619.37,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 59 % par an, part 68 %"
+E,finale,19,BTC/USDT,2025-05-04,acheter,95856.42,0.00549,0.02282,526.25,"Renfort : volatilité 44 % par an, part 90 % au lieu de 68 %"
+E,finale,19,BTC/USDT,2025-10-18,vendre,106431.68,0.02282,0.0,2428.77,Tendance : cours sous la moyenne 200 j
+E,finale,20,ETH/USDT,2025-06-10,acheter,2680.13,0.3446,0.3446,923.57,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 74 % par an, part 54 %"
+E,finale,20,ETH/USDT,2025-06-13,vendre,2642.66,0.3446,0.0,910.66,Tendance : cours sous la moyenne 200 j
+E,finale,21,ETH/USDT,2025-07-03,acheter,2570.41,0.3936,0.3936,1011.71,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 67 % par an, part 60 %"
+E,finale,21,ETH/USDT,2025-07-05,vendre,2508.04,0.3936,0.0,987.16,Tendance : cours sous la moyenne 200 j
+E,finale,22,ETH/USDT,2025-07-06,acheter,2516.42,0.4199,0.4199,1056.64,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 63 % par an, part 64 %"
+E,finale,22,ETH/USDT,2025-08-13,alleger,4590.52,0.1259,0.294,577.95,"Allègement : volatilité 75 % par an, part 54 % au lieu de 77 %"
+E,finale,22,ETH/USDT,2025-09-22,acheter,4444.98,0.1191,0.41309999999999997,529.4,"Renfort : volatilité 54 % par an, part 74 % au lieu de 53 %"
+E,finale,22,ETH/USDT,2025-10-11,alleger,3829.72,0.1385,0.27459999999999996,530.42,"Allègement : volatilité 84 % par an, part 47 % au lieu de 71 %"
+E,finale,22,ETH/USDT,2025-11-05,vendre,3287.05,0.2746,0.0,902.62,Tendance : cours sous la moyenne 200 j
+E,finale,23,BTC/USDT,2025-10-20,acheter,108642.77,0.02274,0.02274,2470.54,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 43 % par an, part 93 %"
+E,finale,23,BTC/USDT,2025-10-23,vendre,107567.45,0.02274,0.0,2446.08,Tendance : cours sous la moyenne 200 j
+E,finale,24,BTC/USDT,2025-10-24,acheter,110078.19,0.02302,0.02302,2534.0,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 41 % par an, part 97 %"
+E,finale,24,BTC/USDT,2025-10-31,vendre,108322.87,0.02302,0.0,2493.59,Tendance : cours sous la moyenne 200 j
+E,finale,25,BTC/USDT,2025-11-01,acheter,109608.01,0.02335,0.02335,2559.35,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 37 % par an, part 100 %"
+E,finale,25,BTC/USDT,2025-11-04,vendre,106583.05,0.02335,0.0,2488.71,Tendance : cours sous la moyenne 200 j
+E,finale,26,ETH/USDT,2025-11-06,acheter,3424.29,0.3013,0.3013,1031.74,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 80 % par an, part 50 %"
+E,finale,26,ETH/USDT,2025-11-07,vendre,3315.14,0.3013,0.0,998.85,Tendance : cours sous la moyenne 200 j
+E,finale,27,ETH/USDT,2025-11-08,acheter,3436.04,0.3004,0.3004,1032.19,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 78 % par an, part 51 %"
+E,finale,27,ETH/USDT,2025-11-09,vendre,3401.51,0.3004,0.0,1021.81,Tendance : cours sous la moyenne 200 j
+E,finale,28,ETH/USDT,2025-11-10,acheter,3583.46,0.288,0.288,1032.04,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 78 % par an, part 51 %"
+E,finale,28,ETH/USDT,2025-11-12,vendre,3417.76,0.288,0.0,984.31,Tendance : cours sous la moyenne 200 j
+E,finale,29,BTC/USDT,2026-08-20,acheter,69334.78,0.03565,0.03565,2471.78,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 39 % par an, part 100 %"
+E,finale,29,BTC/USDT,2026-08-22,alleger,78338.03,0.00976,0.025890000000000003,764.58,"Allègement : volatilité 55 % par an, part 73 % au lieu de 100 %"
+E,finale,29,BTC/USDT,2026-09-03,acheter,77340.01,0.00785,0.033740000000000006,607.12,"Renfort : volatilité 42 % par an, part 95 % au lieu de 73 %"
+E,finale,29,BTC/USDT,2026-11-13,vendre,71460.0,0.03374,0.0,2411.06,Tendance : cours sous la moyenne 200 j
+E,finale,30,ETH/USDT,2026-08-20,acheter,2252.81,0.4294,0.4294,967.36,"Tendance : cours au-dessus de la moyenne 200 j ; volatilité 81 % par an, part 50 %"
+E,finale,30,ETH/USDT,2026-09-11,acheter,2438.27,0.1741,0.6035,424.5,"Renfort : volatilité 55 % par an, part 73 % au lieu de 52 %"
+E,finale,30,ETH/USDT,2026-10-04,acheter,2687.24,0.1637,0.7672000000000001,439.9,"Renfort : volatilité 42 % par an, part 95 % au lieu de 75 %"
+E,finale,30,ETH/USDT,2026-11-06,alleger,2238.01,0.1997,0.5675000000000001,446.93,"Allègement : volatilité 58 % par an, part 69 % au lieu de 94 %"
+E,finale,30,ETH/USDT,2026-11-09,vendre,2127.46,0.5675,0.0,1207.33,Tendance : cours sous la moyenne 200 j

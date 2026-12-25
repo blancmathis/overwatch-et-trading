@@ -1,0 +1,99 @@
+{
+  "id": "ramattra",
+  "empreinte": "bef9691d4921",
+  "essentiel": {
+    "plan": "Tire et pose ta barrière à distance, puis change de forme pour finir au poing.",
+    "force": "Tes poings traversent les écrans et frappent tous ceux qui sont derrière.",
+    "erreur": "Passer en némésis trop loin : tu perds tes 8 s à marcher."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "Tu choisis entre deux formes ; le reste est lisible."
+  },
+  "jeu": {
+    "placement": "Reste à un coin, à une dizaine de mètres. Avance derrière ta barrière et change de forme quand le contact est sûr.",
+    "cibles": "En omniaque, use leur écran ou un héros en vol. En némésis, prends le groupe caché derrière le tank.",
+    "ultime": "Annihilation dure plus longtemps tant qu’elle blesse quelqu’un, jusqu’à 20 s. Lance-la au milieu d’un combat serré, puis reste collé à eux."
+  },
+  "enchainements": [
+    {
+      "nom": "Cloué au sol",
+      "etapes": [
+        "Vortex vorace",
+        "Martèlement (forme de némésis)"
+      ],
+      "but": "Le vortex ralentit de 40 %, tes poings ont le temps de tomber."
+    },
+    {
+      "nom": "Avancée couverte",
+      "etapes": [
+        "Barrière du vide (forme d’omniaque)",
+        "Martèlement (forme de némésis)",
+        "Vortex vorace"
+      ],
+      "but": "La barrière mange les tirs jusqu’au contact."
+    },
+    {
+      "nom": "Essaim",
+      "etapes": [
+        "Vortex vorace",
+        "Annihilation",
+        "Martèlement (forme de némésis)"
+      ],
+      "but": "Les ennemis ralentis restent plus longtemps dans l’essaim."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Tire en continu à moyenne distance : tes dégâts ne baissent pas avec l’éloignement. C’est ton arme d’attente.",
+      "erreur": "Tirer sur un tank soigné, sans plan pour la suite."
+    },
+    {
+      "usage": "Pose-la là où tes tireurs vont passer. Elle a 1000 PV mais dure 4 s.",
+      "erreur": "La poser dès le début, avant le premier tir adverse."
+    },
+    {
+      "usage": "Frappe à travers les écrans et touche plusieurs ennemis alignés. Change de forme quand la cible est à portée de bras.",
+      "erreur": "Rester en némésis face à des héros en l’air."
+    },
+    {
+      "usage": "Lance-le au pied d’un groupe ou sous un héros volant : il le ramène au sol.",
+      "erreur": "Le lancer après que l’ennemi a fui."
+    },
+    {
+      "usage": "Garde un vortex pour retenir les ennemis dedans. Reste en vue d’eux : un écran ou un mur coupe l’essaim.",
+      "erreur": "L’activer seul contre une équipe qui peut reculer."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu tues souvent en némésis : chaque élimination la prolonge.",
+      "Utile si ton équipe avance à couvert : la barrière est 25 % plus grande et dure 25 % plus longtemps."
+    ],
+    "major": [
+      "Utile si tu tires longtemps à distance : l’accélérateur ajoute des salves de 6 projectiles.",
+      "Utile si tu te bats dans ton vortex : il te soigne alors."
+    ]
+  },
+  "contre": [
+    "Recule dès qu’il passe en némésis : la forme ne dure que 8 s.",
+    "Ne lève pas d’écran contre ses poings, ils passent.",
+    "Pendant son ultime, éloigne-toi à plus de 13 m ou passe derrière un écran : l’essaim s’éteint sans cible."
+  ],
+  "duels": {
+    "ashe": "Elle te blesse pendant la marche. Barrière d’abord, forme de némésis au coin du mur.",
+    "brigitte": "Ignore son bouclier, frappe le groupe derrière. Attention à sa charge, qui te repousse.",
+    "dmon": "Garde ta némésis pour quand son écran est levé. Frappe au travers.",
+    "doctrine": "Il s’envole quand tu changes de forme. Garde le vortex pour le ramener au sol.",
+    "hazard": "Attends son saut, puis cloue-le avec le vortex. Au contact, tu tiens mieux que lui.",
+    "pharah": "Sans vortex, tes poings ne servent à rien contre elle. Garde-le pour sa descente ou protège tes tireurs.",
+    "winston": "Lance le vortex sous lui : il le ralentit et le ramène au sol. Passe en némésis et frappe-le à travers sa bulle.",
+    "zenyatta": "Marqué par sa discorde, tu fonds avant d’arriver. Passe par les coins et pose la barrière entre vous."
+  },
+  "etiquettes": [
+    "ecran",
+    "controle",
+    "anti-air",
+    "degats-zone"
+  ]
+}

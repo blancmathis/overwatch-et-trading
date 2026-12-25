@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>Dans la tête du bot</title>
+<link rel="icon" href="data:,">
+<style>
+/*__page.css__*/
+</style>
+</head>
+<body>
+<div class="avis"><p id="avis"></p><div id="alertes"></div></div>
+<header>
+  <h1>Dans la tête du bot</h1>
+  <nav class="options" aria-label="Pages du carnet"><a href="index.html">En direct</a><a href="index.html#A-etude">Tests passés</a><a href="#poste" aria-current="page">Dans sa tête</a><a href="http://127.0.0.1:5650/">À toi d’abord</a></nav>
+  <div class="options" id="films" role="radiogroup" aria-label="Graphique à lire"></div>
+</header>
+<main>
+  <noscript><p>Cette page a besoin de JavaScript pour dessiner le graphique.</p></noscript>
+  <p class="vide" id="sans-film" hidden>Aucun graphique à lire pour l’instant. Il s’affichera après la prochaine mise à jour.</p>
+  <div id="contenu" hidden>
+  <section class="poste" id="poste" aria-label="Le graphique et ce que le bot en pense">
+    <div class="voix" id="voix">
+      <div aria-live="polite" id="parole">
+        <p id="quand"></p>
+        <h2 id="pensee"></h2>
+        <p id="raison"></p>
+      </div>
+      <div class="commandes">
+        <button type="button" class="principal" id="suivre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h7M5 12h11M5 19h14"/></svg>Suis son raisonnement</button>
+        <span class="pas-a-pas" id="pas-a-pas" hidden>
+          <button type="button" class="rond" id="e-avant" aria-label="Étape précédente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
+          <button type="button" class="rond plein" id="e-pause"></button>
+          <button type="button" class="rond" id="e-apres" aria-label="Étape suivante"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+          <button type="button" class="texte" id="e-quitter">Quitter</button>
+        </span>
+      </div>
+    </div>
+
+    <div class="graphe">
+      <div class="bots" id="bots" role="radiogroup" aria-label="Bot dont les achats et les ventes sont dessinés"></div>
+      <div class="tete-graphe">
+        <p id="lecture"></p>
+        <div class="zoom">
+          <button type="button" class="texte" id="recaler" hidden>Revenir au jour choisi</button>
+          <button type="button" class="carre" id="moins" aria-label="Voir plus large"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12"/></svg></button>
+          <button type="button" class="carre" id="plus" aria-label="Voir de plus près"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12M12 6v12"/></svg></button>
+        </div>
+      </div>
+      <div class="cadre" id="cadre">
+        <canvas id="toile" tabindex="0" role="img" aria-describedby="aide-graphe"></canvas>
+        <div class="bulle" id="bulle" hidden></div>
+      </div>
+      <div class="temps" id="temps">
+        <div class="boutons">
+          <button type="button" class="rond" id="ordre-avant" aria-label="Ordre précédent de ce bot" title="Ordre précédent de ce bot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m17 6-6 6 6 6M7 6v12"/></svg></button>
+          <button type="button" class="rond" id="jour-avant" aria-label="Un jour avant" title="Un jour avant (flèche gauche)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
+          <button type="button" class="rond plein" id="lire"></button>
+          <button type="button" class="rond" id="jour-apres" aria-label="Un jour après" title="Un jour après (flèche droite)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+          <button type="button" class="rond" id="ordre-apres" aria-label="Ordre suivant de ce bot" title="Ordre suivant de ce bot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 6 6 6-6 6M17 6v12"/></svg></button>
+        </div>
+        <div class="options petites" id="vitesses" role="radiogroup" aria-label="Vitesse de lecture"></div>
+        <label class="date"><span class="cache">Aller au jour</span><input type="date" id="date"></label>
+        <button type="button" class="second" id="suite" aria-pressed="false"></button>
+      </div>
+      <div class="frise"><canvas id="frise" aria-hidden="true"></canvas><input type="range" id="curseur" min="0" step="1" aria-label="Jour affiché"></div>
+      <p class="aide" id="aide-graphe"></p>
+    </div>
+
+    <aside class="panneau" aria-label="Pourquoi">
+      <section class="suggere" aria-labelledby="t-suggere">
+        <h2 id="t-suggere">Ce que le graphique suggère</h2>
+        <p class="fort" id="verdict-lecture"></p>
+        <p class="qui" id="qui-suggere"></p>
+        <div class="pesee">
+          <svg id="balance" viewBox="0 0 340 152" role="img" aria-label="">
+            <path class="pied" d="M170 110v34M142 148h56"/>
+            <g id="fleau"><path class="barre" d="M10 110H330"/><g id="pile-baisse"></g><g id="pile-hausse"></g></g>
+            <circle class="pivot" cx="170" cy="110" r="6"/>
+          </svg>
+          <p class="camps"><span id="camp-baisse"></span><span id="camp-hausse"></span></p>
+        </div>
+        <div id="bloc-indices">
+          <div class="tete-liste"><h3>Ses indices</h3><div class="options petites" id="niveaux" role="radiogroup" aria-label="Nombre d’indices affichés"></div></div>
+          <div class="familles" id="familles" role="group" aria-label="Familles d’indices" hidden></div>
+          <div id="indices"></div>
+        </div>
+        <div id="bloc-etapes" hidden>
+          <div class="tete-liste"><h3>Son raisonnement</h3></div>
+          <ol id="etapes"></ol>
+        </div>
+      </section>
+      <section class="prouve" aria-labelledby="t-prouve">
+        <h2 id="t-prouve">Ce qui est prouvé</h2>
+        <dl id="prouve"></dl>
+      </section>
+    </aside>
+  </section>
+
+  <section class="equipe" aria-labelledby="t-equipe">
+    <h2 id="t-equipe">Les trois bots, ce jour-là</h2>
+    <p class="aide" id="departs"></p>
+    <div class="trois" id="equipe"></div>
+  </section>
+
+  <section class="avenir" aria-label="Ce qui peut arriver">
+    <div><h2>La force du mouvement</h2><div id="force"></div></div>
+    <div><h2>Le sens du mouvement</h2><div id="prevision"></div></div>
+    <div><h2>Si… alors…</h2><div id="scenarios"></div></div>
+  </section>
+
+  <section class="mots" id="mots">
+    <h2>Les mots</h2>
+    <dl class="fiches methode" id="mots-methode"></dl>
+    <h2>Tout ce que le bot sait reconnaître</h2>
+    <p class="aide" id="mots-aide"></p>
+    <div id="mots-familles"></div>
+  </section>
+  </div>
+</main>
+<footer><p id="pied"></p></footer>
+<script type="application/octet-stream" id="donnees">__FILMS__</script>
+<script>
+"use strict";
+/*__outils.js__*/
+/*__noyau.js__*/
+/*__lexique.js__*/
+/*__page.js__*/
+</script>
+</body>
+</html>

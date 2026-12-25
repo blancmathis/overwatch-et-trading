@@ -1,0 +1,99 @@
+{
+  "id": "sierra",
+  "empreinte": "baa2100677cd",
+  "essentiel": {
+    "plan": "Marque une cible, tire pendant 3 s et garde ton drone pour changer de place.",
+    "force": "Tes balles suivent toutes seules la cible marquée.",
+    "erreur": "Marquer un héros derrière un écran ou prêt à disparaître."
+  },
+  "difficulte": {
+    "note": 1,
+    "raison": "Le marquage vise pour toi ; il te reste à choisir la bonne cible."
+  },
+  "jeu": {
+    "placement": "Tiens la distance moyenne avec un drone déjà posé derrière toi ou sur un toit. Déplace-toi pendant que tes balles suivent la cible.",
+    "cibles": "Marque les héros rapides juste après leur fuite, ou un grand tank. Les soutiens isolés viennent ensuite.",
+    "ultime": "Le Défricheur avance en larguant 23 bombes. Lance-le dans la longueur d’un couloir, derrière l’ennemi, pour l’obliger à avancer vers vous."
+  },
+  "enchainements": [
+    {
+      "nom": "Marquer et charger",
+      "etapes": [
+        "Tir téléguidé",
+        "Charge sismique",
+        "Fusil LX"
+      ],
+      "but": "Le tir marque, l’onde blesse, les balles font le reste."
+    },
+    {
+      "nom": "Nouvel angle",
+      "etapes": [
+        "Drone d’ancrage",
+        "Tir téléguidé",
+        "Fusil LX"
+      ],
+      "but": "Tu montes au grappin et tu tires d’un endroit inattendu."
+    },
+    {
+      "nom": "Pris en étau",
+      "etapes": [
+        "Défricheur",
+        "Tir téléguidé",
+        "Fusil LX"
+      ],
+      "but": "Les bombes poussent la cible, ton tir la suit."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Garde la détente : la spirale se resserre en 0,75 s. Tire par longues rafales sur les cibles marquées.",
+      "erreur": "Tirer par petits coups, tu restes toujours dispersée."
+    },
+    {
+      "usage": "Touche la tête quand tu peux, puis tire sans arrêt pendant 3 s : tes balles guidées n’usent pas ton chargeur.",
+      "erreur": "La tirer quand la cible part derrière un mur."
+    },
+    {
+      "usage": "Vise le sol juste devant l’ennemi : l’onde part en éventail sur 12 m. Elle fait 100 dégâts dans l’axe et 60 sur les côtés.",
+      "erreur": "L’envoyer contre un mur ou un écran : l’onde s’arrête là."
+    },
+    {
+      "usage": "Pose-le avant le combat, à moins de 19 m. Il a 125 PV et reste 9 s.",
+      "erreur": "Le poser sur le chemin de l’ennemi qui le casse."
+    },
+    {
+      "usage": "Lance-le de loin, à couvert. Puis marque ceux qui sortent.",
+      "erreur": "Le lancer en travers du couloir."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si ton drone et ton grappin te manquent souvent de quelques mètres.",
+      "Utile si tu cherches des échanges courts : tes tirs deviennent précis 70 % plus vite."
+    ],
+    "major": [
+      "Utile si tu joues loin de tes soutiens.",
+      "Utile si tu touches souvent au tir téléguidé : ta cadence monte de 20 % pendant 2 s."
+    ]
+  },
+  "contre": [
+    "Quand tu es marqué, casse la vue ou passe un écran devant toi pendant 3 s.",
+    "Repère son drone, il a 125 PV et annonce sa fuite.",
+    "Montre-toi par courts passages : il lui faut 0,75 s de tir pour devenir précise."
+  ],
+  "duels": {
+    "brigitte": "Son bouclier avale tes balles. Passe derrière elle ou tire sur ses alliés.",
+    "domina": "Marque-la quand elle quitte ses segments. Change d’angle au grappin.",
+    "genji": "Il renvoie tes balles guidées. Arrête de tirer pendant sa riposte, puis charge sismique.",
+    "junker-queen": "Tire pendant tout son trajet. Garde le drone pour son cri, elle va plus vite alors.",
+    "mauga": "Marque-le dès qu’il avance, il est énorme. Repars au grappin avant sa charge.",
+    "moira": "Elle s’efface dès que tu marques. Garde le tir jusqu’à la fin de Volatilité.",
+    "winston": "Grappin dès qu’il saute. Marque-le en l’air avant qu’il pose la bulle.",
+    "zarya": "Attends la fin de sa bulle, 2,25 s, avant de marquer. Reste au-delà de 15 m."
+  },
+  "etiquettes": [
+    "degats-zone",
+    "anti-air",
+    "grande-mobilite"
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "widowmaker",
+  "empreinte": "99593e37870b",
+  "essentiel": {
+    "plan": "Prends une longue ligne de vue, charge à fond et tire à la tête, puis change de place.",
+    "force": "Un tir plein fait 120 dégâts au corps, et une tête suffit contre la plupart des héros fragiles.",
+    "erreur": "Rester au même endroit après la première élimination."
+  },
+  "difficulte": {
+    "note": 3,
+    "raison": "Ta valeur vient presque entièrement de ta précision."
+  },
+  "jeu": {
+    "placement": "Tiens un perchoir avec deux sorties, à 20 m ou plus de l’ennemi. Garde le grappin pour partir, la mine à l’entrée.",
+    "cibles": "Cherche les têtes des soutiens et des autres tireurs. Tire sur le tank seulement s’il est presque mort.",
+    "ultime": "Infravision montre tout le monde à toute ton équipe pendant 15 s. Lance-la avant l’assaut, puis vise la porte où tu les vois arriver."
+  },
+  "enchainements": [
+    {
+      "nom": "Changer d’angle",
+      "etapes": [
+        "Grappin",
+        "Baiser de la veuve"
+      ],
+      "but": "Ils regardent ton ancien perchoir, tu tires d’un autre."
+    },
+    {
+      "nom": "Alarme",
+      "etapes": [
+        "Mine venimeuse",
+        "Baiser de la veuve"
+      ],
+      "but": "La mine te dit qu’on arrive et use le plongeur avant ton tir."
+    },
+    {
+      "nom": "Lecture totale",
+      "etapes": [
+        "Infravision",
+        "Grappin",
+        "Baiser de la veuve"
+      ],
+      "but": "Tu vois leur trajet et tu prends la ligne qui les coupe."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Attends la charge pleine, puis place le viseur sur le coin à hauteur de tête. Contre un plongeur, passe à l’arme automatique.",
+      "erreur": "Tirer trop vite : un tir à peine chargé fait 12 dégâts."
+    },
+    {
+      "usage": "Repère le prochain rebord avant d’en avoir besoin. Il porte à 20 m.",
+      "erreur": "L’utiliser pour monter, puis te faire prendre là-haut."
+    },
+    {
+      "usage": "Pose-la derrière toi sur l’escalier ou le rebord. Elle empoisonne pour 125 dégâts en tout.",
+      "erreur": "La poser devant, où tu ne risques rien."
+    },
+    {
+      "usage": "Annonce-la, toute l’équipe en profite. Lance-la dès qu’un combat se prépare, elle revient vite.",
+      "erreur": "La garder pour toi tout le match."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu recharges trop souvent : un tir à la lunette coûte 3 balles au lieu de 5.",
+      "Utile si tu tires juste après le grappin."
+    ],
+    "major": [
+      "Utile si des plongeurs te tuent plus souvent que les tireurs.",
+      "Utile si tu prends le temps de charger ton tir : il monte à 125 % et traverse les ennemis alignés."
+    ]
+  },
+  "contre": [
+    "Change de couvert à des moments irréguliers et évite les longues lignes droites.",
+    "Envoie un plongeur par le côté, près d’elle elle a peu de défense.",
+    "Mets un écran dans sa ligne ou bats-toi à l’intérieur."
+  ],
+  "duels": {
+    "ashe": "Reste entre 35 et 50 m : son fusil y faiblit, le tien pas encore. Décale-toi après chaque tir.",
+    "cassidy": "Tiens-le au bout du couloir. S’il disparaît, change de perchoir avant qu’il arrive.",
+    "doomfist": "Il monte vite. Garde le grappin et la mine pour lui, et joue moins loin de l’équipe.",
+    "hazard": "Son saut porte à 15 m : reste au-delà. Demande un allié près de toi quand il a disparu.",
+    "pharah": "En l’air, elle n’a aucun abri. Attends le haut de son saut et tire.",
+    "symmetra": "Casse ses tourelles et son téléporteur d’abord. Elle ne peut presque rien à ta distance.",
+    "winston": "Grappin dès qu’il saute, pas quand la bulle est posée. Mets la mine où il va atterrir.",
+    "wrecking-ball": "Il te bouscule de ton perchoir. Prends un endroit étroit et reviens près de tes soutiens."
+  },
+  "etiquettes": [
+    "elimine-un-tir",
+    "tir-instantane",
+    "anti-air"
+  ]
+}

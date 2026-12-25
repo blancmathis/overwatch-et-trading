@@ -1,0 +1,103 @@
+{
+  "id": "juno",
+  "empreinte": "12c80ccd6c40",
+  "essentiel": {
+    "plan": "Accélère l’équipe avec l’anneau, verrouille tout le monde et reste en mouvement.",
+    "force": "Une salve de torpilles rend 85 PV par allié, puis 50 de plus, et frappe aussi l’ennemi.",
+    "erreur": "Poser l’hyperanneau quand personne n’est prêt à passer dedans."
+  },
+  "difficulte": {
+    "note": 1,
+    "raison": "Les torpilles cherchent leur cible et tes bottes te laissent planer hors de danger."
+  },
+  "jeu": {
+    "placement": "Reste à mi-distance, un peu en hauteur, avec vue sur toute l’équipe. Garde Vol plané pour fuir, pas pour voyager.",
+    "cibles": "Vise au Médiblaster l’allié le plus blessé. Avec les torpilles, prends plusieurs alliés et les ennemis en vol dans la même fenêtre.",
+    "ultime": "Envoie le Rayon orbital dans le sens où ton équipe avance. Il soigne 85 PV par seconde et donne 30 % de dégâts à ceux qui le suivent."
+  },
+  "enchainements": [
+    {
+      "nom": "Assaut lancé",
+      "etapes": [
+        "Hyperanneau",
+        "Rayon orbital",
+        "Torpilles à neutrons"
+      ],
+      "but": "L’équipe accélère, suit le rayon et reçoit des soins pendant l’entrée."
+    },
+    {
+      "nom": "Soin de masse",
+      "etapes": [
+        "Torpilles à neutrons",
+        "Médiblaster"
+      ],
+      "but": "Les torpilles touchent tout le monde, puis tu complètes le plus blessé."
+    },
+    {
+      "nom": "Repli",
+      "etapes": [
+        "Vol plané",
+        "Bottes martiennes"
+      ],
+      "but": "Tu files de côté, puis tes sauts te gardent en l’air jusqu’à un abri."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Le même tir soigne et blesse : passe d’un allié à un ennemi sans changer d’arme. Reste à moins de 25 m, il faiblit au-delà.",
+      "erreur": "Vider tes 180 projectiles sur l’écran d’un tank."
+    },
+    {
+      "usage": "Attends que plusieurs cibles soient verrouillées avant de tirer. Le verrouillage prend entre 0,5 et 1 s par cible.",
+      "erreur": "Tirer pour un seul allié à peine blessé."
+    },
+    {
+      "usage": "Lance-le derrière ton tank, dans l’axe. Avance avec lui, car il ne s’arrête pas.",
+      "erreur": "Le placer en travers du couloir : il quitte le combat."
+    },
+    {
+      "usage": "Pose l’anneau devant ton équipe, à la sortie du départ ou avant une entrée. Il dure 6 s, chacun garde la vitesse 3 s.",
+      "erreur": "L’envoyer dans l’équipe adverse."
+    },
+    {
+      "usage": "Garde-le pour échapper à un plongeur. Change d’axe pendant les 4 s.",
+      "erreur": "L’utiliser au début, puis rester à découvert."
+    },
+    {
+      "usage": "Double saut, puis plane au-dessus des ondes au sol. Change de côté en l’air.",
+      "erreur": "Planer longtemps dans la vue d’un tireur instantané."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu cherches surtout à verrouiller vite tes alliés.",
+      "Utile si tes torpilles touchent souvent plusieurs ennemis : chacun rend 1 s de recharge."
+    ],
+    "major": [
+      "Utile si des héros de mêlée te poursuivent : un troisième saut t’aide à sortir.",
+      "Utile si tu soignes beaucoup en Vol plané."
+    ]
+  },
+  "contre": [
+    "Tire quand elle plane, sa trajectoire devient lisible.",
+    "Cache-toi quand elle verrouille : sans vue, pas de torpille sur toi.",
+    "Plonge après Vol plané, il lui faut 6 s pour repartir."
+  ],
+  "duels": {
+    "ashe": "Marche derrière les abris plutôt que de voler. Traverse les couloirs avec l’anneau.",
+    "pharah": "Verrouille-la dès qu’elle monte, 85 dégâts par torpille la gênent beaucoup. Reste près d’un mur contre ses roquettes.",
+    "reinhardt": "Pose l’anneau derrière ton équipe pour reculer. Saute et plane quand il lance Choc sismique.",
+    "soldier-76": "Ne plane pas en face de lui. Garde un mur entre vous et verrouille depuis le coin.",
+    "torbjorn": "Pose l’anneau pour que ton équipe traverse vite le champ de la tourelle. Tes torpilles ne verrouillent que les héros : envoie-les sur lui.",
+    "tracer": "Ton vol plané ne suffit pas à la semer. Reste contre un allié et verrouille-la quand elle attaque.",
+    "winston": "Il suit tes sauts. Vole juste après son atterrissage, pas avant : son prochain saut n’est pas encore prêt.",
+    "zenyatta": "Il n’a pas de fuite : torpilles et blaster ensemble. Ton équipe accélérée finit le travail."
+  },
+  "etiquettes": [
+    "vitesse-equipe",
+    "amplification",
+    "soin-zone",
+    "soin-cible",
+    "anti-air"
+  ]
+}

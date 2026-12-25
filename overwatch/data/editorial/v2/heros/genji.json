@@ -1,0 +1,96 @@
+{
+  "id": "genji",
+  "empreinte": "d575cae671ad",
+  "essentiel": {
+    "plan": "Attends qu’une cible soit blessée, frappe avec la ruée et repars quand elle tombe.",
+    "force": "Une élimination remet ta Frappe du vent à zéro : tu peux enchaîner ou t’enfuir.",
+    "erreur": "Ouvrir le combat avec la Frappe du vent : tu te retrouves au milieu sans sortie."
+  },
+  "difficulte": {
+    "note": 3,
+    "raison": "Tu dois lire les PV adverses et bien placer une riposte de 1,5 s au plus."
+  },
+  "jeu": {
+    "placement": "Joue les hauteurs et les côtés grâce à l’escalade et au double saut. Lance des shurikens de loin en attendant l’ouverture.",
+    "cibles": "Prends un soutien blessé ou un tireur qui vient d’utiliser sa fuite. Laisse les héros à rayon à tes alliés : ta riposte ne les arrête pas.",
+    "ultime": "Dégaine la Lame du dragon sur des cibles entamées : chaque coup fait 100 dégâts pendant 6 s. Pars d’un angle, pas de face, et garde la Frappe du vent pour passer d’une cible à l’autre."
+  },
+  "enchainements": [
+    {
+      "nom": "Élimination rapide",
+      "etapes": [
+        "Shuriken",
+        "Frappe du vent",
+        "Mêlée"
+      ],
+      "but": "Les shurikens, la frappe et le coup de mêlée font environ 180 dégâts, assez pour une cible déjà blessée."
+    },
+    {
+      "nom": "Lame et élan",
+      "etapes": [
+        "Lame du dragon",
+        "Frappe du vent"
+      ],
+      "but": "La frappe te colle à la cible suivante, et chaque mort la recharge."
+    },
+    {
+      "nom": "Renvoyer puis punir",
+      "etapes": [
+        "Riposte",
+        "Frappe du vent"
+      ],
+      "but": "Le tireur est touché par ses propres balles, tu le termines."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Au loin, lance les trois shurikens en ligne. De près, l’arc de cercle touche mieux.",
+      "erreur": "Gaspiller les 30 projectiles sur un tank plein."
+    },
+    {
+      "usage": "Lève-la quand un gros projectile part vers toi, et regarde celui que tu veux toucher. Elle bloque aussi les coups de mêlée.",
+      "erreur": "La lever contre un rayon : il passe et tu ne peux pas tirer."
+    },
+    {
+      "usage": "Vise la cible qui a moins de 60 PV, ou un point de fuite. Tu avances de 15 m.",
+      "erreur": "L’utiliser pour voyager plus vite avant le combat."
+    },
+    {
+      "usage": "Active-la hors de vue, ton équipe déjà engagée. Frappe à 5 m, sans coller plus que nécessaire.",
+      "erreur": "Dégainer devant un tank qui te repousse."
+    },
+    {
+      "usage": "Grimpe pour tirer d’en haut et changer d’angle. Garde le second saut pour éviter un coup.",
+      "erreur": "Grimper un mur à la vue d’un sniper."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu touches souvent en mêlée : la Frappe du vent revient 3 s plus tôt.",
+      "Utile si tu meurs souvent pendant ton ultime : chaque coup de lame te rend 30 % des dégâts."
+    ],
+    "major": [
+      "Utile si tu finis des cibles sous la moitié de leurs PV : la Frappe du vent y ajoute 25 dégâts.",
+      "Utile si l’ennemi te tire beaucoup dessus : la riposte te rend 50 PV par seconde."
+    ]
+  },
+  "contre": [
+    "Cesse le feu dès que sa riposte est levée, elle ne dure que 1,5 s.",
+    "Soigne tôt les alliés blessés : sans élimination, il reste 8 s sans Frappe du vent.",
+    "Quand il dégaine, éloigne-toi de tes alliés et garde un contrôle ou un recul pour lui."
+  ],
+  "duels": {
+    "bastion": "Riposte dès qu’il passe en assaut, en le regardant bien. Ton équipe le finit pendant ce temps.",
+    "doctrine": "Attends Élan enveloppé, puis Frappe du vent dans sa direction. Il n’a rien d’autre pour fuir.",
+    "hazard": "Ne saute pas près de sa garde, ses pointes te suivent seules jusqu’à 7 m. Attends qu’elle se ferme.",
+    "kiriko": "Lève la riposte quand elle vise ta tête. Poursuis-la après son Pas véloce, elle attend 7 s le suivant.",
+    "lifeweaver": "Force-le à utiliser son élan, puis frappe. Ses épines se renvoient bien.",
+    "moira": "Son drain ne se renvoie pas. N’y va que si elle vient d’utiliser Volatilité et qu’un allié tire aussi.",
+    "winston": "Ta riposte ne bloque pas son canon Tesla. Monte ou pars en Frappe du vent hors de ses 8 m.",
+    "wrecking-ball": "Ignore-le, il a 725 PV. Occupe-toi de ses soutiens pendant qu’il roule loin d’eux."
+  },
+  "etiquettes": [
+    "grande-mobilite",
+    "anti-projectile"
+  ]
+}

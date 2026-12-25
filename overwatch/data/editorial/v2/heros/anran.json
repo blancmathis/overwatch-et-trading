@@ -1,0 +1,107 @@
+{
+  "id": "anran",
+  "empreinte": "fe343cb7e2df",
+  "essentiel": {
+    "plan": "Mets le feu avec tes éventails, puis finis au Soufflet sur les cibles qui brûlent.",
+    "force": "Le Soufflet passe de 36 à 72 dégâts sur un ennemi en feu.",
+    "erreur": "Entrer avec les deux ruées d’un coup : il ne t’en reste aucune pour ressortir."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "Le duo brûlure puis Soufflet est simple, mais tu te bats à courte distance avec 250 PV."
+  },
+  "jeu": {
+    "placement": "Avance avec ton tank et attends à un angle, à moins de 10 m de ta cible. C’est la portée du Soufflet.",
+    "cibles": "Va sur les soutiens isolés et sur les petits groupes serrés. Évite les gros tanks tant qu’ils ont tous leurs PV.",
+    "ultime": "Ascension vermillon sert à ouvrir : elle enflamme le groupe et fait de 90 à 165 dégâts. Si tu meurs avec l’ultime prêt, Résurrection vermillon te ramène ; le garder est donc aussi un vrai choix."
+  },
+  "enchainements": [
+    {
+      "nom": "Feu puis souffle",
+      "etapes": [
+        "Éventails du Zhuque",
+        "Soufflet"
+      ],
+      "but": "Deux volées complètes mettent le feu, puis le Soufflet frappe à dégâts doublés."
+    },
+    {
+      "nom": "Entrée et sortie",
+      "etapes": [
+        "Ruée ardente",
+        "Soufflet",
+        "Flambée ondoyante",
+        "Ruée ardente"
+      ],
+      "but": "Tu touches en ruée, tu souffles, tu esquives la réponse, puis tu repars avec la seconde charge."
+    },
+    {
+      "nom": "Ouverture d’ultime",
+      "etapes": [
+        "Ascension vermillon",
+        "Soufflet",
+        "Soufflet"
+      ],
+      "but": "L’explosion enflamme tout le groupe, et chaque Soufflet compte double."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Commence toujours par eux : ils allument la cible à distance. Compte deux volées complètes pour mettre le feu, trois sur un tank.",
+      "erreur": "Rester sur les éventails quand la cible brûle déjà à moins de 10 m."
+    },
+    {
+      "usage": "Approche-toi à moins de 10 m d’une cible en feu et souffle. Le cône peut toucher plusieurs ennemis alignés.",
+      "erreur": "L’utiliser sur une cible qui ne brûle pas : tu perds la moitié des dégâts."
+    },
+    {
+      "usage": "Garde-la pour le moment où l’ennemi te répond, car elle esquive tout pendant 0,8 s. Le premier ennemi touché te rend 50 PV.",
+      "erreur": "L’activer loin de tout ennemi : tu esquives, mais tu ne récupères aucun PV."
+    },
+    {
+      "usage": "Prends la première charge pour entrer et la seconde pour sortir. Traverse ta cible pour la blesser au passage.",
+      "erreur": "Foncer sur un angle que tu ne vois pas, sans mur pour te cacher à l’arrivée."
+    },
+    {
+      "usage": "Vise le milieu d’un groupe : plus tu es près du centre, plus l’explosion frappe. Enchaîne tout de suite au Soufflet.",
+      "erreur": "Partir de face sous le regard des cinq ennemis, sans allié derrière toi."
+    },
+    {
+      "usage": "Active-la dans les 5 s qui suivent ta mort. Reviens en soufflant sur ceux que l’explosion vient de brûler.",
+      "erreur": "Compter dessus au milieu de cinq ennemis : tu renais au même endroit qu’eux."
+    },
+    {
+      "usage": "C’est la brûlure que posent tes attaques de feu : 10 dégâts par seconde pendant 3 s. Le Soufflet la fait passer à 20.",
+      "erreur": "Changer de cible sans cesse : tu laisses la brûlure s’éteindre avant d’en profiter."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu enflammes souvent : la brûlure dure 1,5 s de plus.",
+      "Utile si tu ouvres les combats avec ton ultime et que tu meurs juste après."
+    ],
+    "major": [
+      "Utile si tu touches souvent avec tes ruées : elles reviennent 1 s plus tôt.",
+      "Utile si tu touches souvent plusieurs ennemis avec la flambée : chacun, après le premier coup, te rend 25 PV."
+    ]
+  },
+  "contre": [
+    "Compte ses ruées : après la deuxième, elle ne peut plus fuir pendant quelques secondes.",
+    "Ne tire pas pendant sa flambée tournoyante, attends la fin pour placer tes gros coups.",
+    "Tiens-la à plus de 10 m, là où son Soufflet ne porte pas."
+  ],
+  "duels": {
+    "ana": "Ruée d’abord, flambée dès qu’elle vise la fléchette. Une fois la fléchette partie, elle attend 14 s la suivante.",
+    "dmon": "Ne reste pas à 4 m, la portée de son sabre. Contourne son écran avec un allié, ou va chercher ses soutiens.",
+    "doctrine": "Fais-lui utiliser Élan enveloppé avec ta première ruée. Rattrape-le avec la seconde.",
+    "genji": "Souffle quand il lève sa riposte : elle ne renvoie pas ton Soufflet. Garde la flambée pour sa Frappe du vent.",
+    "illari": "Brûle le pylône en passant : il n’a que 125 PV, bouclier compris. Colle-la ensuite, car son fusil veut de la distance.",
+    "moira": "Attends qu’elle utilise Volatilité avant de ruer. Si elle te draine avec tous ses PV, repars.",
+    "winston": "Sa bulle et ses 625 PV durent plus que toi. Sors de la bulle avec une ruée et laisse ton tank le finir.",
+    "wrecking-ball": "Ne le poursuis pas, il roule plus vite que toi. Brûle-le quand il s’arrête pour tirer et garde la flambée pour esquiver son Pilonnage."
+  },
+  "etiquettes": [
+    "grande-mobilite",
+    "degats-zone",
+    "auto-soin"
+  ]
+}

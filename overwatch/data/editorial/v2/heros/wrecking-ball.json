@@ -1,0 +1,102 @@
+{
+  "id": "wrecking-ball",
+  "empreinte": "a7f55bb68883",
+  "essentiel": {
+    "plan": "Prends de l’élan avec la griffe, traverse leur ligne, pilonne et repars vers un kit.",
+    "force": "À pleine vitesse, tu fonces à 20 m/s et tu bouscules tout sur ton trajet.",
+    "erreur": "T’arrêter pour tirer en pleine vue de l’équipe."
+  },
+  "difficulte": {
+    "note": 3,
+    "raison": "Garder ton élan, viser tes points d’accroche et choisir quand t’arrêter s’apprend sur la durée."
+  },
+  "jeu": {
+    "placement": "Tourne autour de leur équipe, pas devant la tienne. Repère les plafonds bas et les poteaux où accrocher la griffe.",
+    "cibles": "Bouscule les soutiens et les snipers sur leurs hauteurs. Contre un héros isolé, pilonne puis finis aux canons.",
+    "ultime": "Champ de mines ferme l’objectif ou une sortie pendant 16 s. Pose-le près du sol au milieu d’un groupe, ou pour garder un point conquis."
+  },
+  "enchainements": [
+    {
+      "nom": "Percuter et pilonner",
+      "etapes": [
+        "Griffe-crampon",
+        "Pilonnage",
+        "Batterie de canons"
+      ],
+      "but": "Tu les cognes en passant, tu lâches la griffe en hauteur, tu retombes sur eux et tu tires."
+    },
+    {
+      "nom": "Se protéger puis sortir",
+      "etapes": [
+        "Bouclier dynamique",
+        "Griffe-crampon"
+      ],
+      "but": "Le bouclier grandit avec les ennemis autour, puis la griffe t’emmène."
+    },
+    {
+      "nom": "Prison de mines",
+      "etapes": [
+        "Pilonnage",
+        "Champ de mines"
+      ],
+      "but": "Ils retombent près de mines qui s’arment en 1,25 s."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Tire après un pilonnage, sur la cible encore en l’air. Sinon recharge en roulant.",
+      "erreur": "Tirer de loin comme un tireur normal."
+    },
+    {
+      "usage": "Accroche-toi au-dessus d’un coin et lâche au bon angle. À pleine vitesse, l’impact fait 60 dégâts.",
+      "erreur": "Tourner en rond à la vue de tous, on te vise."
+    },
+    {
+      "usage": "Reste en boule entre deux actions : tu vas plus vite et on ne peut plus te toucher à la tête.",
+      "erreur": "Marcher à découvert vers un kit."
+    },
+    {
+      "usage": "Monte au-dessus d’eux avant de tomber. Ceux que tu soulèves ne contrôlent plus leur chute pendant 0,75 s.",
+      "erreur": "L’essayer trop bas : il faut au moins 3,5 m de hauteur."
+    },
+    {
+      "usage": "Active-le avec plusieurs ennemis dans 13 m. Donne-en une partie à tes alliés au contact.",
+      "erreur": "L’activer seul dans un couloir vide."
+    },
+    {
+      "usage": "Vise un sol où ils doivent passer. Les mines s’arment en 1,25 s.",
+      "erreur": "Le lancer haut dans les airs : les mines se dispersent."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu passes souvent par les kits de soins : ils te rendent 100 PV de plus.",
+      "Utile si tu te sers du champ de mines pour garder l’objectif."
+    ],
+    "major": [
+      "Utile si tu rates souvent Pilonnage : tu diriges ta chute et tu fais jusqu’à 50 % de dégâts en plus.",
+      "Utile si le tank adverse est ton obstacle principal."
+    ]
+  },
+  "contre": [
+    "Garde un contrôle pour l’instant où il s’arrête ou où il monte.",
+    "Prends les kits près du combat, ils le font vivre.",
+    "Ne le suis pas : reste loin des bords et aide à finir son équipe."
+  ],
+  "duels": {
+    "genji": "Il a peu de dégâts contre tes 725 PV. Prends-le sur tes passages et protège tes soutiens.",
+    "hudson": "Il te voit sur l’objectif. Passe vite, pilonne et repars avant Castagne.",
+    "lifeweaver": "Pousse-le hors de sa position deux fois de suite. Il n’a qu’un élan toutes les 5 s pour revenir.",
+    "mauga": "Ne passe pas devant ses canons. Contourne et va sur ses soutiens, il est lent sans sa charge.",
+    "mercy": "Sépare-la de son tireur, puis reviens sur le tireur.",
+    "roadhog": "Garde ton élan loin de lui et passe pendant les 6 s après son crochet. S’il t’attrape, active Bouclier dynamique dès que tu peux bouger.",
+    "symmetra": "Deux tourelles te ralentissent de 30 % : ta griffe ne prend plus son élan. Fais-les casser ou prends l’autre entrée.",
+    "widowmaker": "Percute-la sur son perchoir, puis pilonne avant le grappin. Reviens dès que ta griffe est prête."
+  },
+  "etiquettes": [
+    "grande-mobilite",
+    "repousse",
+    "degats-zone",
+    "controle"
+  ]
+}

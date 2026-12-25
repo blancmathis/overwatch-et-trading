@@ -1,0 +1,57 @@
+bot,periode,trade,paire,date,action,prix,quantite,quantite_apres,montant_usdt,raison
+A,etude,1,ETH/USDT,2018-04-24,acheter,644.58,1.5358,1.5358,989.95,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,1,ETH/USDT,2018-04-26,vendre,617.73,1.5358,0.0,948.71,Tendance : cours sous la moyenne 200 j
+A,etude,2,ETH/USDT,2018-04-27,acheter,661.51,1.4606,1.4606,966.2,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,2,ETH/USDT,2018-05-18,vendre,667.62,1.4606,0.0,975.13,Tendance : cours sous la moyenne 200 j
+A,etude,3,ETH/USDT,2018-05-19,acheter,693.26,1.3952,1.3952,967.24,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,3,ETH/USDT,2018-05-23,vendre,640.86,1.3952,0.0,894.13,Tendance : cours sous la moyenne 200 j
+A,etude,4,BTC/USDT,2019-04-03,acheter,4857.19,0.19103,0.19103,927.87,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,4,BTC/USDT,2019-09-27,vendre,8063.49,0.19103,0.0,1540.37,Tendance : cours sous la moyenne 200 j
+A,etude,5,ETH/USDT,2019-04-03,acheter,163.26,5.6833,5.6833,927.86,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,5,ETH/USDT,2019-08-15,vendre,187.08,5.6833,0.0,1063.23,Tendance : cours sous la moyenne 200 j
+A,etude,6,ETH/USDT,2019-08-20,acheter,202.24,4.9022,4.9022,991.42,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,6,ETH/USDT,2019-08-21,vendre,196.55,4.9022,0.0,963.53,Tendance : cours sous la moyenne 200 j
+A,etude,7,ETH/USDT,2019-09-18,acheter,207.85,4.6872,4.6872,974.23,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,7,ETH/USDT,2019-09-24,vendre,201.25,4.6872,0.0,943.3,Tendance : cours sous la moyenne 200 j
+A,etude,8,BTC/USDT,2019-10-27,acheter,9230.0,0.13591,0.13591,1254.45,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,8,BTC/USDT,2019-11-09,vendre,8773.74,0.13591,0.0,1192.44,Tendance : cours sous la moyenne 200 j
+A,etude,9,BTC/USDT,2020-01-29,acheter,9375.34,0.13008,0.13008,1219.54,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,9,BTC/USDT,2020-02-29,vendre,8690.8,0.13008,0.0,1130.5,Tendance : cours sous la moyenne 200 j
+A,etude,10,ETH/USDT,2020-01-31,acheter,184.71,6.6026,6.6026,1219.57,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,10,ETH/USDT,2020-03-12,vendre,147.77,6.6026,0.0,975.67,Stop de sécurité -20 %
+A,etude,11,BTC/USDT,2020-03-03,acheter,8911.18,0.12605,0.12605,1123.25,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,11,BTC/USDT,2020-03-09,vendre,8034.76,0.12605,0.0,1012.78,Tendance : cours sous la moyenne 200 j
+A,etude,12,ETH/USDT,2020-04-09,acheter,173.15,5.7089,5.7089,988.5,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,12,ETH/USDT,2020-04-10,vendre,169.56,5.7089,0.0,968.0,Tendance : cours sous la moyenne 200 j
+A,etude,13,ETH/USDT,2020-04-17,acheter,172.31,5.6582,5.6582,974.96,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,13,ETH/USDT,2020-04-18,vendre,170.61,5.6582,0.0,965.35,Tendance : cours sous la moyenne 200 j
+A,etude,14,ETH/USDT,2020-04-19,acheter,187.4,5.1593,5.1593,966.85,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,14,ETH/USDT,2020-04-21,vendre,170.21,5.1593,0.0,878.16,Tendance : cours sous la moyenne 200 j
+A,etude,15,ETH/USDT,2020-04-23,acheter,182.7,5.0342,5.0342,919.75,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,15,ETH/USDT,2021-06-26,vendre,1808.97,5.0342,0.0,9106.72,Tendance : cours sous la moyenne 200 j
+A,etude,16,BTC/USDT,2020-04-30,acheter,8778.58,0.10477,0.10477,919.73,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,16,BTC/USDT,2021-05-20,vendre,36671.23,0.10477,0.0,3842.04,Tendance : cours sous la moyenne 200 j
+A,etude,17,BTC/USDT,2021-05-21,acheter,40525.39,0.05818,0.05818,2357.77,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,17,BTC/USDT,2021-05-22,vendre,37263.35,0.05818,0.0,2167.98,Tendance : cours sous la moyenne 200 j
+A,etude,18,ETH/USDT,2021-06-28,acheter,1982.27,3.1738,3.1738,6291.33,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,18,ETH/USDT,2021-07-14,vendre,1940.44,3.1738,0.0,6158.57,Tendance : cours sous la moyenne 200 j
+A,etude,19,ETH/USDT,2021-07-24,acheter,2124.26,2.9206,2.9206,6204.11,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,19,ETH/USDT,2022-01-08,vendre,3198.68,2.9206,0.0,9342.06,Tendance : cours sous la moyenne 200 j
+A,etude,20,BTC/USDT,2021-08-10,acheter,46248.87,0.13414,0.13414,6203.82,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,20,BTC/USDT,2021-08-13,vendre,44400.06,0.13414,0.0,5955.82,Tendance : cours sous la moyenne 200 j
+A,etude,21,BTC/USDT,2021-08-14,acheter,47799.99,0.12377,0.12377,5916.2,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,21,BTC/USDT,2021-08-18,vendre,44695.95,0.12377,0.0,5532.02,Tendance : cours sous la moyenne 200 j
+A,etude,22,BTC/USDT,2021-08-20,acheter,46760.62,0.11754,0.11754,5496.24,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,22,BTC/USDT,2021-09-11,vendre,44842.2,0.11754,0.0,5270.75,Tendance : cours sous la moyenne 200 j
+A,etude,23,BTC/USDT,2021-09-13,acheter,46025.23,0.11376,0.11376,5235.83,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,23,BTC/USDT,2021-09-14,vendre,44940.72,0.11376,0.0,5112.46,Tendance : cours sous la moyenne 200 j
+A,etude,24,BTC/USDT,2021-09-15,acheter,47103.28,0.1078,0.1078,5077.73,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,24,BTC/USDT,2021-09-21,vendre,43016.64,0.1078,0.0,4637.19,Tendance : cours sous la moyenne 200 j
+A,etude,25,BTC/USDT,2021-10-02,acheter,48141.6,0.09572,0.09572,4608.11,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,25,BTC/USDT,2021-12-14,vendre,46702.76,0.09572,0.0,4470.39,Tendance : cours sous la moyenne 200 j
+A,etude,26,BTC/USDT,2021-12-15,acheter,48336.95,0.09186,0.09186,4440.23,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,26,BTC/USDT,2021-12-18,vendre,46133.83,0.09186,0.0,4237.85,Tendance : cours sous la moyenne 200 j
+A,etude,27,BTC/USDT,2021-12-22,acheter,48887.59,0.08611,0.08611,4209.71,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,27,BTC/USDT,2021-12-29,vendre,47543.74,0.08611,0.0,4093.99,Tendance : cours sous la moyenne 200 j
+A,etude,28,ETH/USDT,2022-04-04,acheter,3521.9,1.8915,1.8915,6661.67,Tendance : cours au-dessus de la moyenne 200 j
+A,etude,28,ETH/USDT,2022-04-06,vendre,3407.0,1.8915,0.0,6444.34,Tendance : cours sous la moyenne 200 j

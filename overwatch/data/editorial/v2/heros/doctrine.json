@@ -1,0 +1,97 @@
+{
+  "id": "doctrine",
+  "empreinte": "7bede9dd6be1",
+  "essentiel": {
+    "plan": "Soigne au sceptre à moyenne distance et imprègne la capacité dont ton équipe a besoin.",
+    "force": "Tes drones donnent 30 % de vitesse d’attaque et 100 PV à l’allié qui frappe le plus.",
+    "erreur": "Imprégner au hasard : les deux charges manquent quand il faut fuir ou soigner."
+  },
+  "difficulte": {
+    "note": 3,
+    "raison": "Tu dois viser, choisir quoi imprégner et surveiller les plongeurs avec une seule fuite."
+  },
+  "jeu": {
+    "placement": "Reste derrière un tank solide, à moins de 30 m de ton tireur pour les drones. Garde un trajet libre dans ton dos pour Élan enveloppé.",
+    "cibles": "Donne les drones à l’allié qui a une cible devant lui. Tire le projectile imprégné quand un allié blessé et un ennemi sont sur la même ligne.",
+    "ultime": "Lance Délivrance sur un combat groupé : chaque drone retire 5 % des PV maximum adverses, jusqu’à 50 %, et donne du surplus à tes alliés. L’essaim dure 6 s, donc il faut que l’ennemi reste dedans."
+  },
+  "enchainements": [
+    {
+      "nom": "Duo de tir",
+      "etapes": [
+        "Imprégnation",
+        "Drones revigorants",
+        "Sceptre éternel"
+      ],
+      "but": "Avec l’imprégnation, ton allié et toi recevez les drones : vous tirez tous les deux plus vite."
+    },
+    {
+      "nom": "Fuite en vol",
+      "etapes": [
+        "Imprégnation",
+        "Élan enveloppé"
+      ],
+      "but": "L’élan imprégné te fait voler, donc un héros de mêlée ne te suit plus."
+    },
+    {
+      "nom": "Gros soin",
+      "etapes": [
+        "Imprégnation",
+        "Sceptre éternel"
+      ],
+      "but": "Le projectile imprégné rend 110 PV et traverse les cibles."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Tire en continu : 55 PV pour un allié, 60 dégâts pour un ennemi. Reste à moins de 30 m, sinon les valeurs baissent.",
+      "erreur": "Soigner de très loin : le tir ne rend plus que 17 PV."
+    },
+    {
+      "usage": "Décide avant : sceptre pour un gros soin, drones pour te soigner aussi, élan pour voler. Garde une charge en réserve.",
+      "erreur": "Dépenser les deux charges sur des tirs quand un plongeur approche."
+    },
+    {
+      "usage": "Pose-les sur un allié à grosse cadence de tir au début de l’engagement. Ils le suivent partout.",
+      "erreur": "Les donner à un allié qui n’a personne à frapper."
+    },
+    {
+      "usage": "Pars tôt, car tu subis 30 % de dégâts en moins pendant l’élan. Dirige-toi vers ton équipe.",
+      "erreur": "L’utiliser pour avancer, puis attendre 8 s sans sortie."
+    },
+    {
+      "usage": "Vise l’objectif ou un tank bloqué dans un couloir. L’essaim part à 10 m de toi au plus, donc avance avec ton tank.",
+      "erreur": "La lancer sur une équipe qui peut tout de suite sortir des 10 m."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tes alliés tombent d’un coup : les drones rendent 40 PV dès leur arrivée.",
+      "Utile si l’on te prend souvent pour cible, car tes tirs imprégnés te soignent."
+    ],
+    "major": [
+      "Utile si tu tires beaucoup : tes dégâts ramènent Imprégnation plus vite.",
+      "Utile si ton équipe manque de soins et que personne ne vient te chercher."
+    ]
+  },
+  "contre": [
+    "Fais-lui utiliser Élan enveloppé, puis engage : il n’a plus de fuite pendant 8 s.",
+    "Sors du cercle de son essaim au lieu de t’y battre : il retire jusqu’à 50 % de tes PV maximum.",
+    "Étourdis ou repousse l’allié qui porte ses drones : le bonus ne dure que 5 s."
+  ],
+  "duels": {
+    "anran": "Pars en vol après sa deuxième ruée, pas avant. Si elle a encore une charge, elle te rattrape.",
+    "bastion": "Quand il passe en assaut, soigne sa cible avec un tir imprégné de 110 PV. L’assaut ne dure que 5 s : contre-attaque juste après, avec tes drones sur un tireur.",
+    "genji": "Garde ton élan tant qu’il a sa Frappe du vent, qui te rattrape jusqu’à 15 m. Reste près d’un allié dont le rayon ignore sa riposte.",
+    "hudson": "Garde plus de 3,5 m entre vous, la portée de Castagne. S’il te ralentit, demande à un allié de le repousser.",
+    "ramattra": "Recule dès qu’il change de forme. Un élan imprégné te sort de sa portée, puis garde la distance pendant ses 8 s.",
+    "roadhog": "Reste au-delà de 20 m tant qu’il a son crochet. Quand il l’a raté, approche à 10 m et lance Délivrance : elle retire jusqu’à la moitié de ses PV maximum.",
+    "tracer": "N’utilise pas l’élan à sa première approche, elle a trois transferts. Colle un allié et imprègne tes drones pour te soigner.",
+    "zarya": "Tiens-toi à plus de 15 m. Ne tire pas dans ses bulles, soigne pendant ce temps."
+  },
+  "etiquettes": [
+    "soin-cible",
+    "amplification",
+    "tir-instantane"
+  ]
+}

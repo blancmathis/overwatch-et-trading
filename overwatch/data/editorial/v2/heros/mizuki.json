@@ -1,0 +1,104 @@
+{
+  "id": "mizuki",
+  "empreinte": "c2b3ec5c2a55",
+  "essentiel": {
+    "plan": "Reste au cœur du groupe, frappe pour nourrir ton aura et bloque les fuites avec la chaîne.",
+    "force": "Ton aura grandit quand tu fais des dégâts ou des soins : l’activité soigne.",
+    "erreur": "T’arrêter de tirer et de lancer : ton aura tombe à 5 PV par seconde."
+  },
+  "difficulte": {
+    "note": 2,
+    "raison": "Le chapeau rebondit seul, mais la chaîne doit toucher et le retour doit être prêt."
+  },
+  "jeu": {
+    "placement": "Tiens-toi à moins de 12 m de tes alliés, jamais loin derrière. Active Retour de katashiro depuis un endroit sûr, car tu y reviendras.",
+    "cibles": "Lance le chapeau sur l’allié blessé qui a d’autres alliés à côté. La chaîne vise un plongeur ou un héros en vol.",
+    "ultime": "Le Sanctuaire absorbe les projectiles, pas les rayons ni les coups de mêlée. Pose-le sur le groupe qui reçoit une pluie de tirs : 100 PV d’un coup puis 40 par seconde."
+  },
+  "enchainements": [
+    {
+      "nom": "Attraper",
+      "etapes": [
+        "Entrave spirituelle",
+        "Glaive spirituel",
+        "Glaive spirituel"
+      ],
+      "but": "La cible est entravée jusqu’à 1,6 s et ton glaive la touche plusieurs fois."
+    },
+    {
+      "nom": "Aller-retour",
+      "etapes": [
+        "Retour de katashiro",
+        "Entrave spirituelle",
+        "Retour de katashiro"
+      ],
+      "but": "Tu avances pour enchaîner, puis tu reviens à l’abri."
+    },
+    {
+      "nom": "Tenir sous le feu",
+      "etapes": [
+        "Sanctuaire kekkai",
+        "Kasa guérisseur"
+      ],
+      "but": "Le sanctuaire bloque, le chapeau passe d’allié en allié."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Joue avec les murs, le glaive rebondit. Touche régulièrement, même un tank, pour garder l’aura haute.",
+      "erreur": "Attendre une cible parfaite sans tirer."
+    },
+    {
+      "usage": "Lance-le vers un groupe : le premier reçoit 90 PV, le suivant 70, puis 50. Garde une charge.",
+      "erreur": "Le lancer sur un allié seul : les rebonds sont perdus."
+    },
+    {
+      "usage": "Attends que la cible ait utilisé son esquive ou qu’elle soit au milieu d’un saut. Elle porte à 20 m.",
+      "erreur": "La lancer au début, à travers tout un groupe."
+    },
+    {
+      "usage": "Active-le avant d’avancer. Réactive dès que tu perds la moitié de tes PV.",
+      "erreur": "Oublier de revenir et finir tes 5,5 s au front."
+    },
+    {
+      "usage": "Active-le quand les tirs arrivent. Reste dedans, il ne dure que 6 s.",
+      "erreur": "Le poser contre un héros de mêlée."
+    },
+    {
+      "usage": "Garde tes alliés dans les 12 m. Place-toi entre ton tank et tes tireurs.",
+      "erreur": "Suivre seulement le tank quand le reste est de l’autre côté."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu te bats tout le temps : ton aura monte plus vite.",
+      "Utile si ton équipe tire sur la cible que tu enchaînes : tu lui fais 30 % de dégâts en plus pendant 2 s."
+    ],
+    "major": [
+      "Utile si tes alliés jouent proches : le chapeau rebondit une fois de plus et soigne 10 PV de plus à chaque rebond.",
+      "Utile si ton équipe avance ensemble derrière toi."
+    ]
+  },
+  "contre": [
+    "Utilise des dégâts de zone : ses alliés restent groupés dans les 12 m de son aura.",
+    "Sa chaîne met 12 s à revenir : engage-toi juste après.",
+    "Pendant le sanctuaire, utilise un rayon ou la mêlée, ou attends 6 s."
+  ],
+  "duels": {
+    "domina": "Contourne son écran avant de lancer la chaîne, car il l’arrête. Une fois Domina entravée, ton équipe peut la rejoindre.",
+    "genji": "Il renvoie le glaive, et sa riposte bloque ta chaîne. Active ton retour quand il arrive et soigne depuis l’arrière.",
+    "hanzo": "Il vise ton groupe serré. Reste derrière un angle et garde tes alliés écartés, mais à moins de 12 m de toi.",
+    "hudson": "Attrape-le avant qu’il lance son grappin, car l’entrave bloque ses déplacements. Il reste alors coincé près de l’objectif.",
+    "jetpack-cat": "Lance la chaîne quand elle descend à moins de 20 m pour soigner. Si tu la touches, tu la ramènes au sol.",
+    "mauga": "Pose le sanctuaire quand il ouvre le feu, il absorbe ses balles. Garde la chaîne pour la fin de sa charge : avant, rien ne l’arrête.",
+    "pharah": "Ses roquettes blessent plusieurs alliés serrés à la fois. Pose le sanctuaire sur ton équipe pendant Barrage, il les absorbe.",
+    "tracer": "Garde la chaîne pour elle, pas pour le tank. Entravée, elle perd ses transferts et ses 175 PV tombent vite."
+  },
+  "etiquettes": [
+    "soin-zone",
+    "controle",
+    "anti-projectile",
+    "soin-cible",
+    "anti-air"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "hanzo",
+  "empreinte": "83aea92482f0",
+  "essentiel": {
+    "plan": "Surveille un passage étroit et place une flèche à la tête quand l’ennemi y entre.",
+    "force": "Une flèche chargée fait 125 dégâts au corps et 250 à la tête.",
+    "erreur": "Tirer au hasard dans la foule sans flèche sonique pour te guider."
+  },
+  "difficulte": {
+    "note": 3,
+    "raison": "Les flèches mettent du temps à arriver : tu dois deviner où ira la cible."
+  },
+  "jeu": {
+    "placement": "Grimpe sur un rebord avec vue sur un couloir. Change d’angle après chaque élimination.",
+    "cibles": "Vise les héros au trajet prévisible : tanks, soutiens immobiles, tireurs à la lunette. Oublie ceux qui sautent partout.",
+    "ultime": "La Frappe du dragon traverse les murs et les écrans. Lance-la là où l’ennemi est coincé ou retenu, sinon il fait un pas de côté."
+  },
+  "enchainements": [
+    {
+      "nom": "Repérer et tuer",
+      "etapes": [
+        "Flèche sonique",
+        "Arc tempête"
+      ],
+      "but": "La flèche sonique montre le trajet, tu charges et tu attends la tête."
+    },
+    {
+      "nom": "Rafale de près",
+      "etapes": [
+        "Impulsion",
+        "Rafale"
+      ],
+      "but": "L’impulsion te sort du corps à corps, cinq flèches rapides répondent."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Charge à fond avant de tirer, 0,72 s suffisent. Place le viseur à hauteur de tête et laisse venir la cible.",
+      "erreur": "Relâcher trop tôt : la flèche ne fait que 25 dégâts au minimum."
+    },
+    {
+      "usage": "Tire-les vite sur un tank ou dans un petit couloir, où elles ricochent.",
+      "erreur": "L’utiliser à longue distance sur une cible fine."
+    },
+    {
+      "usage": "Plante-la sur un coin que l’ennemi doit passer. Elle le montre 6 s dans un rayon de 9 m.",
+      "erreur": "La garder tout le match : elle revient en 12 s."
+    },
+    {
+      "usage": "Saute de côté après un tir ou pour franchir un vide. Elle revient en 4 s.",
+      "erreur": "Sauter en avant vers un héros de mêlée."
+    },
+    {
+      "usage": "Tire à travers un mur pour surprendre. Le centre du dragon fait deux fois plus que le bord.",
+      "erreur": "L’envoyer de loin, bien en vue de tous."
+    },
+    {
+      "usage": "Sors d’un combat par le haut. Reviens d’un autre côté du toit.",
+      "erreur": "Grimper avec une flèche prête et quelqu’un derrière toi."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si l’ennemi compte sur les kits de soins : la flèche sonique pirate les plus proches pendant 30 s.",
+      "Utile si tu touches souvent, car tu tires alors 20 % plus vite."
+    ],
+    "major": [
+      "Utile si tes cibles bougent trop pour toi : la flèche de givre les ralentit de 35 % pendant 2 s.",
+      "Utile si l’ennemi se regroupe dans des couloirs où les flèches ricochent."
+    ]
+  },
+  "contre": [
+    "Casse ton rythme de marche : change de direction à chaque pas dans un couloir.",
+    "Mets un écran ou un mur entre vous dès que la flèche sonique tombe.",
+    "Approche-le de près : hors Rafale, il lui faut plus d’une seconde entre deux flèches pleines."
+  ],
+  "duels": {
+    "ashe": "Tire quand elle est à la lunette, elle bouge à peine. Cache-toi avant sa dynamite.",
+    "cassidy": "Reste au-delà de sa bonne portée. S’il s’approche, Impulsion en arrière avant la grenade flash.",
+    "doomfist": "Il arrive plus vite que ta flèche. Garde Impulsion et Rafale pour lui, et reste près d’un allié.",
+    "genji": "Une flèche renvoyée peut te tuer. Baisse l’arc pendant sa riposte et fais-le poursuivre par un allié.",
+    "mizuki": "Il soigne au milieu des siens : vise ce groupe. Arrête de tirer dans son sanctuaire.",
+    "sigma": "Ne donne pas ta Rafale à sa captation. Tire d’un autre angle que celui de son écran flottant.",
+    "tracer": "Garde Rafale pour elle : une flèche à la tête et une au corps dépassent ses 175 PV. Vise l’endroit où finit son transfert.",
+    "zarya": "Ne tire pas dans une bulle, tu charges son arme. Attends 2,25 s puis lâche la flèche."
+  },
+  "etiquettes": [
+    "elimine-un-tir",
+    "degats-zone"
+  ]
+}

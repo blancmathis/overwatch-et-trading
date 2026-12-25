@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Modèle, pas installé : remplacer __RACINE__ par le dossier du projet et __MAISON__ par le dossier personnel. -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>Label</key><string>local.bot-trading.a-toi</string>
+  <key>ProgramArguments</key><array>
+    <string>__RACINE__/.venv/bin/python</string><string>scripts/a_toi.py</string>
+  </array>
+  <key>WorkingDirectory</key><string>__RACINE__</string>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>ThrottleInterval</key><integer>60</integer>
+  <key>ProcessType</key><string>Background</string>
+  <key>StandardOutPath</key><string>/dev/null</string>
+  <key>StandardErrorPath</key><string>__MAISON__/Library/Logs/local.bot-trading.a-toi.err.log</string>
+</dict></plist>

@@ -1,0 +1,29 @@
+variante,periode,paire,date_entree,date_sortie,prix_entree,prix_sortie,quantite,mise_usdt,gain_net_usdt,gain_net_pct,duree_jours,raison_entree,raison_sortie
+A tendance,etude,ETH/USDT,2018-04-24,2018-04-26,644.58,617.73,1.5358,989.95,-48.02,-4.83,2,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,ETH/USDT,2018-04-27,2018-05-18,661.51,667.62,1.4606,966.2,2.13,0.22,21,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,ETH/USDT,2018-05-19,2018-05-23,693.26,640.86,1.3952,967.24,-79.62,-8.2,4,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,BTC/USDT,2019-04-03,2019-09-27,4857.19,8063.49,0.19103,927.87,603.86,64.85,177,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,ETH/USDT,2019-04-03,2019-08-15,163.26,187.08,5.6833,927.86,128.41,13.79,134,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,ETH/USDT,2019-08-20,2019-08-21,202.24,196.55,4.9022,991.42,-34.74,-3.49,1,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,ETH/USDT,2019-09-18,2019-09-24,207.85,201.25,4.6872,974.23,-37.65,-3.85,6,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,BTC/USDT,2019-10-27,2019-11-09,9230.0,8773.74,0.13591,1254.45,-70.57,-5.61,13,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,BTC/USDT,2020-01-29,2020-02-29,9375.34,8690.8,0.13008,1219.54,-97.27,-7.95,31,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,ETH/USDT,2020-01-31,2020-03-12,184.71,147.77,6.6026,1219.57,-251.58,-20.56,41,Tendance : cours au-dessus de la moyenne 200 j,Stop de sécurité -20 %
+A tendance,etude,BTC/USDT,2020-03-03,2020-03-09,8911.18,8034.76,0.12605,1123.25,-117.95,-10.46,6,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,ETH/USDT,2020-04-09,2020-04-10,173.15,169.56,5.7089,988.5,-27.34,-2.76,1,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,ETH/USDT,2020-04-17,2020-04-18,172.31,170.61,5.6582,974.96,-16.41,-1.68,1,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,ETH/USDT,2020-04-19,2020-04-21,187.4,170.21,5.1593,966.85,-95.15,-9.81,2,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,ETH/USDT,2020-04-23,2021-06-26,182.7,1808.97,5.0342,919.75,8151.88,883.22,429,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,BTC/USDT,2020-04-30,2021-05-20,8778.58,36671.23,0.10477,919.73,2905.65,314.82,385,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,BTC/USDT,2021-05-21,2021-05-22,40525.39,37263.35,0.05818,2357.77,-205.63,-8.69,1,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,ETH/USDT,2021-06-28,2021-07-14,1982.27,1940.44,3.1738,6291.33,-176.33,-2.79,16,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,ETH/USDT,2021-07-24,2022-01-08,2124.26,3198.68,2.9206,6204.11,3083.54,49.53,168,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,BTC/USDT,2021-08-10,2021-08-13,46248.87,44400.06,0.13414,6203.82,-290.56,-4.67,3,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,BTC/USDT,2021-08-14,2021-08-18,47799.99,44695.95,0.12377,5916.2,-424.26,-7.15,4,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,BTC/USDT,2021-08-20,2021-09-11,46760.62,44842.2,0.11754,5496.24,-263.18,-4.77,22,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,BTC/USDT,2021-09-13,2021-09-14,46025.23,44940.72,0.11376,5235.83,-159.59,-3.04,1,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,BTC/USDT,2021-09-15,2021-09-21,47103.28,43016.64,0.1078,5077.73,-474.54,-9.31,6,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,BTC/USDT,2021-10-02,2021-12-14,48141.6,46702.76,0.09572,4608.11,-169.5,-3.67,73,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,BTC/USDT,2021-12-15,2021-12-18,48336.95,46133.83,0.09186,4440.23,-232.75,-5.22,3,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,BTC/USDT,2021-12-22,2021-12-29,48887.59,47543.74,0.08611,4209.71,-144.78,-3.43,7,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j
+A tendance,etude,ETH/USDT,2022-04-04,2022-04-06,3521.9,3407.0,1.8915,6661.67,-263.2,-3.94,2,Tendance : cours au-dessus de la moyenne 200 j,Tendance : cours sous la moyenne 200 j

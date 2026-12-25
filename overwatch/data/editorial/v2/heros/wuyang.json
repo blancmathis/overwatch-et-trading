@@ -1,0 +1,100 @@
+{
+  "id": "wuyang",
+  "empreinte": "56403046e34f",
+  "essentiel": {
+    "plan": "Laisse le courant sur un allié, guide tes orbes derrière les coins et garde la vague.",
+    "force": "Tu soignes une cible sans arrêter d’attaquer avec le bâton.",
+    "erreur": "Lancer la vague pour des dégâts : elle te protège, et elle met 14 s."
+  },
+  "difficulte": {
+    "note": 3,
+    "raison": "Tu guides l’orbe à la main pendant que tu surveilles ton équipe."
+  },
+  "jeu": {
+    "placement": "Reste à moins de 20 m de l’allié que tu soignes, avec un coin pour te cacher. Tes orbes peuvent tourner, toi non.",
+    "cibles": "Laisse le soin passif sur le tank, puis maintiens la visée sur celui qui tombe. Vise les héros lents avec l’orbe chargé.",
+    "ultime": "Vague détonante donne 400 PV en surplus, puis explose après 3,5 s et rend 250 PV à l’allié. Donne-la à un tank qui avance ou à toi si l’on te plonge."
+  },
+  "enchainements": [
+    {
+      "nom": "Soigner et frapper",
+      "etapes": [
+        "Courant vivifiant",
+        "Bâton de Xuanwu",
+        "Bâton de Xuanwu"
+      ],
+      "but": "Le soin passif continue pendant que tes orbes explosent."
+    },
+    {
+      "nom": "Repousser l’assaut",
+      "etapes": [
+        "Vague protectrice",
+        "Courant vivifiant"
+      ],
+      "but": "La vague renvoie l’ennemi et tes soins gagnent 50 % pendant 3 s."
+    },
+    {
+      "nom": "Ultime sur le tank",
+      "etapes": [
+        "Vague détonante",
+        "Vague protectrice",
+        "Bâton de Xuanwu"
+      ],
+      "but": "Ton tank entre protégé, l’explosion renverse les autres."
+    }
+  ],
+  "capacites": [
+    {
+      "usage": "Garde la touche pour diriger l’orbe et le charger, 100 dégâts en tir direct. Fais-le passer au-dessus d’un écran.",
+      "erreur": "Lâcher l’orbe trop tôt : 30 dégâts seulement."
+    },
+    {
+      "usage": "Maintiens la visée quand l’allié prend beaucoup de dégâts, relâche quand il va bien. Le soin passif continue seul.",
+      "erreur": "Vider la ressource sur quelqu’un de plein."
+    },
+    {
+      "usage": "Utilise-la pour changer de hauteur ou éviter un plongeur. Elle dure 3,5 s.",
+      "erreur": "Partir loin de l’allié que tu soignais."
+    },
+    {
+      "usage": "Annonce la cible et le moment : l’explosion arrive après 3,5 s. Les ennemis renversés sont faciles à tuer.",
+      "erreur": "La mettre sur un allié qui recule."
+    },
+    {
+      "usage": "Lance-la à travers tes alliés, vers l’ennemi. Elle porte jusqu’à 30 m.",
+      "erreur": "La lancer dans le dos de ton équipe."
+    }
+  ],
+  "atouts": {
+    "minor": [
+      "Utile si tu manques souvent de ressource ou de munitions.",
+      "Utile si tu attaques pendant que tu soignes : une orbe qui touche augmente ton soin passif de 30 % pendant 2 s."
+    ],
+    "major": [
+      "Utile si ta vague est ton meilleur outil : elle revient vers toi.",
+      "Utile si tu as du mal à toucher : tu guides trois orbes à la fois, mais chacune fait 60 % de dégâts en moins."
+    ]
+  },
+  "contre": [
+    "Avance juste après sa vague, elle met 14 s.",
+    "Bouge toujours, même caché, ses orbes tournent les coins.",
+    "Casse sa vue sur l’allié qu’il soigne : le courant s’arrête après 3 s."
+  ],
+  "duels": {
+    "cassidy": "Reste derrière un angle et guide tes orbes vers lui. Garde la vague pour le repousser avant les 7 m de sa grenade flash.",
+    "jetpack-cat": "Ta vague suit le sol et passe sous elle. Guide un orbe vers elle, ou garde-toi pour les soins si elle reste loin.",
+    "mercy": "Elle est souvent partie quand l’orbe arrive. Vise plutôt son tireur : elle doit revenir le soigner.",
+    "symmetra": "Garde la vague pour quand elle approche à 12 m, la portée de son rayon. Guide tes orbes sur ses tourelles, elles n’ont que 40 PV.",
+    "torbjorn": "Guide tes orbes sur la tourelle sans te montrer. Attaque-le une fois qu’elle est cassée.",
+    "winston": "Il saute par-dessus la vague. Mets l’ultime sur toi ou rejoins ton tank avec la ruée.",
+    "wrecking-ball": "La vague ne l’arrête pas longtemps. Lance Ruée torrentielle quand il pilonne, puis colle un mur.",
+    "zenyatta": "Il est lent : garde l’orbe sur lui jusqu’au bout. Lance depuis un coin, sa discorde a besoin de te voir."
+  },
+  "etiquettes": [
+    "soin-cible",
+    "amplification",
+    "repousse",
+    "degats-zone",
+    "controle"
+  ]
+}

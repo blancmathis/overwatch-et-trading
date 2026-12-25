@@ -1,0 +1,110 @@
+/* « À toi d'abord » : ce qui s'ajoute au style de « Dans sa tête ». Toi : encre. Le bot : bleu. */
+.marche { display: flex; gap: 6px; padding-bottom: 14px; }
+.marche li { flex: 1; padding-top: 8px; border-top: 4px solid var(--trait); font-size: .9375rem; color: var(--encre-2); }
+.marche .fait { border-color: color-mix(in oklch, var(--bot) 45%, var(--trait)); }
+.marche [aria-current] { border-color: var(--bot); color: var(--encre); font-weight: 650; }
+.voix .commandes { display: flex; gap: 8px; flex: none; }
+#pensee:focus { outline: none; }
+#erreur { margin-top: 10px; padding: 10px 14px; border-radius: 8px; background: var(--avis); color: var(--avis-encre); }
+#toile.pose { cursor: copy; }
+.legende { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 8px; font-size: .875rem; color: var(--encre-2); }
+.legende i { display: inline-block; width: 22px; margin-right: 7px; vertical-align: middle; border-top: 2.5px solid var(--encre); }
+.legende .lui { border-color: var(--bot); }
+
+/* Le panneau : réglages, puis une question à la fois, puis la comparaison */
+.reglages { display: grid; gap: 18px; }
+fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+legend { padding: 0 0 8px; font-weight: 650; }
+.panneau .options span { padding-inline: 8px; }
+.reglages + p { margin-top: 18px; color: var(--encre-2); }
+.question { display: flex; flex-direction: column; gap: 14px; }
+.question .rang { font-size: .875rem; color: var(--encre-2); }
+.question h2 { margin-top: 2px; }
+.question .consigne { color: var(--encre-2); }
+.reponses { display: grid; gap: 8px; }
+.reponses.deux { grid-template-columns: 1fr 1fr; }
+.reponses button { justify-content: flex-start; gap: 12px; min-height: 50px; padding: 6px 14px; background: var(--feuille); box-shadow: inset 0 0 0 1px var(--trait); text-align: left; line-height: 1.25; transition: background .15s; }
+.reponses button:hover { background: var(--creux); }
+.reponses button[aria-pressed="true"] { background: var(--bot-voile); box-shadow: inset 0 0 0 2px var(--bot); }
+.reponses .figurine { width: 44px; height: 28px; }
+.reponses .figurine .creuse { fill: var(--feuille); }
+.reponses .doute { font-weight: 500; color: var(--encre-2); background: none; }
+.question details, .point { border: 0; }
+.question details { border-radius: 8px; background: var(--creux); }
+.question summary { padding: 11px 14px; color: var(--bot); }
+.methode-aide { padding: 0 14px 14px; font-size: .9375rem; }
+.methode-aide p + p { margin-top: 8px; }
+.schemas { display: flex; gap: 14px; margin-bottom: 10px; }
+.schemas figure { flex: 1; margin: 0; font-size: .8125rem; line-height: 1.3; color: var(--encre-2); text-align: center; }
+.schemas .figurine { width: 100%; max-width: 88px; height: 52px; }
+.poses { display: flex; flex-wrap: wrap; gap: 6px; }
+.poses button { min-height: 44px; padding: 0 12px; background: var(--encre); color: var(--feuille); }
+.poses svg { width: 16px; height: 16px; }
+.a-la-main { display: flex; gap: 8px; }
+.a-la-main input, textarea { width: 100%; min-width: 0; min-height: 44px; padding: 8px 12px; border: 1px solid var(--trait); border-radius: 8px; background: var(--feuille); color: inherit; font: inherit; }
+textarea { display: block; min-height: 96px; resize: vertical; }
+.avance { display: flex; justify-content: space-between; gap: 8px; }
+.appel { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--trait); }
+.appel .principal { width: 100%; }
+.appel p { margin-top: 8px; font-size: .875rem; color: var(--encre-2); }
+
+.face { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding-bottom: 14px; border-bottom: 1px solid var(--trait); }
+.face p:first-child { font-size: .875rem; color: var(--encre-2); }
+.face .bot p:first-child { color: var(--bot); }
+.point > summary { display: grid; grid-template-columns: 22px 1fr 1fr; gap: 2px 10px; padding: 10px 0; font-weight: 400; font-size: .9375rem; line-height: 1.35; list-style: none; }
+.point > summary::-webkit-details-marker { display: none; }
+.point + .point { border-top: 1px solid var(--trait); }
+.point h3 { grid-column: 2 / 4; font-size: .9375rem; }
+.point h3 span { font-weight: 400; color: var(--encre-2); }
+.point .marque { grid-row: 1 / 3; width: 20px; height: 20px; margin-top: 1px; color: var(--encre-2); }
+.point .oui { color: var(--gain); }
+.point .non { color: var(--perte); }
+.point .qui { display: block; }
+.point > p { padding: 0 0 12px 32px; font-size: .9375rem; }
+
+.vus li + li { margin-top: 2px; }
+.vus li > p, .pensees li > p, .pensees button, .vus button { width: 100%; padding: 8px; }
+.vus button, .pensees button { display: block; min-height: 44px; font-weight: 400; font-size: 1rem; line-height: 1.45; text-align: left; }
+.vus button:hover, .pensees button:hover { background: var(--creux); }
+.avenir [aria-pressed="true"] { background: var(--bot-voile); }
+.avenir .vus, .avenir .pensees { margin: 8px -8px 0; }
+.avenir h2 + .vus + h2, .avenir .rien + h2 { margin-top: 22px; }
+.pensees b { display: block; font-weight: 650; }
+.avenir .prouve { margin-top: 18px; }
+.avenir .prouve p + p { margin-top: 6px; }
+.rien { margin-top: 8px; color: var(--encre-2); }
+
+.verdicts { display: grid; gap: 14px; }
+.verdicts dt { font-size: .875rem; color: var(--encre-2); }
+.verdicts dd { font-size: 1.125rem; font-weight: 650; }
+.regle { margin-top: 18px; font-size: .9375rem; color: var(--encre-2); }
+
+.cahier { margin-top: 32px; padding-top: 28px; border-top: 1px solid var(--trait); }
+.avenir:not([hidden]) + .cahier { margin-top: 0; border-top: 0; }
+#bilan > p { margin-top: 6px; }
+.comptes { display: flex; flex-wrap: wrap; gap: 14px 44px; margin-top: 16px; }
+.comptes dt { font-size: .875rem; color: var(--encre-2); }
+.comptes dd { font-size: 1.25rem; font-weight: 650; }
+#essais { margin-top: 18px; }
+.essai { display: grid; grid-template-columns: 1.3fr 1.2fr 1fr 1fr 1.5fr; gap: 4px 20px; align-items: baseline; justify-content: stretch; width: 100%; padding: 12px 8px; border-radius: 0; border-top: 1px solid var(--trait); text-align: left; font-weight: 400; line-height: 1.35; }
+.essai:hover { background: var(--creux); }
+.essai small { display: block; font-size: .8125rem; color: var(--encre-2); }
+.essai .note { grid-column: 1 / -1; padding: 0; }
+.essai b { font-weight: 650; }
+
+@media (min-width: 1081px) {
+  .panneau { overflow-y: auto; overscroll-behavior: contain; margin-inline: -8px; padding-inline: 8px; }
+  .cadre { height: clamp(360px, 100vh - 400px, 600px); }
+  /* L'en-tête Toi / Le bot est juste au-dessus : pas besoin de le redire à chaque ligne. */
+  .point .qui { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+@media (max-width: 1080px) {
+  .panneau { margin-top: 18px; }
+  .avenir > :last-child { grid-column: auto; }
+}
+@media (max-width: 640px) {
+  .marche li { font-size: .8125rem; line-height: 1.25; }
+  .voix .commandes { flex-wrap: wrap; }
+  .voix .commandes button { flex: 1 1 auto; }
+  .essai { grid-template-columns: 1fr 1fr; }
+}
